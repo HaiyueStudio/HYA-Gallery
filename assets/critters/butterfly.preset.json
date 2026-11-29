@@ -1,0 +1,11 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/butterfly",
+  "parameters": {
+    "color": "#d38ce8",
+    "span": 29,
+    "motes": 20,
+    "seed": 7
+  }
+}

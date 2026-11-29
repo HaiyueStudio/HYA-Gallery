@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "fire/spirit-flame",
+  "parameters": {
+    "light": 1,
+    "palette0": "#040a16",
+    "palette1": "#08203a",
+    "palette2": "#0b3a52",
+    "palette3": "#0f5e6e",
+    "palette4": "#16908e",
+    "palette5": "#2cc4b4",
+    "palette6": "#7ef0dc",
+    "palette7": "#c8fff2",
+    "palette8": "#ffffff",
+    "seed": 7
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/cherry-blossoms",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1832",
+    "palette1": "#8e3460",
+    "palette2": "#d26a94",
+    "palette3": "#f2a2c0",
+    "palette4": "#ffd2e2",
+    "palette5": "#fff4f8",
+    "seed": 12
+  }
+}

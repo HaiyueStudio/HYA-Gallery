@@ -1,0 +1,13 @@
+// Reviewable, guarded staging for the single-format HYA cleanup requested by the user.
+import {readFileSync,writeFileSync,mkdirSync,existsSync} from 'node:fs';
+import {resolve,dirname,sep} from 'node:path';
+import {createHash} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+const galleryRoot=fileURLToPath(new URL('../',import.meta.url));
+export const engineRoot=resolve(galleryRoot,'../Engine'),stageRoot=resolve(galleryRoot,'.artifacts/hya-current-format');
+const manifestPath=resolve(stageRoot,'files.json'),digest=b=>createHash('sha256').update(b).digest('hex');
+function manifest(){return existsSync(manifestPath)?JSON.parse(readFileSync(manifestPath,'utf8')):{};}
+function target(path,root){const full=resolve(root,path);if(!full.startsWith(root+sep)||path.split(/[\\/]/).some(p=>p==='..'||p==='.git'||p==='AGENTS.md'))throw Error('Invalid Engine patch path');return full;}
+export function stage(path,content){const files=manifest(),original=target(path,engineRoot),output=target(path,resolve(stageRoot,'staged'));if(!Object.hasOwn(files,path))files[path]={original:existsSync(original)?digest(readFileSync(original)):null};if(files[path].staged&&existsSync(original)&&digest(readFileSync(original))===files[path].staged)files[path].applied=files[path].staged;mkdirSync(dirname(output),{recursive:true});writeFileSync(output,content);files[path].staged=digest(readFileSync(output));mkdirSync(stageRoot,{recursive:true});writeFileSync(manifestPath,JSON.stringify(files,null,2)+'\n');}
+export function source(path){const staged=target(path,resolve(stageRoot,'staged'));return readFileSync(existsSync(staged)?staged:target(path,engineRoot),'utf8');}
+if(process.argv[2]==='apply'){const files=manifest();for(const[path,hashes]of Object.entries(files)){const output=target(path,engineRoot),observed=existsSync(output)?digest(readFileSync(output)):null;if(observed!==hashes.original&&observed!==hashes.staged&&observed!==hashes.applied)throw Error('Concurrent Engine edit: '+path);if(digest(readFileSync(target(path,resolve(stageRoot,'staged'))))!==hashes.staged)throw Error('Unreviewed staging edit: '+path);}for(const[path,hashes]of Object.entries(files)){const output=target(path,engineRoot);if(existsSync(output)&&digest(readFileSync(output))===hashes.staged)continue;mkdirSync(dirname(output),{recursive:true});writeFileSync(output,readFileSync(target(path,resolve(stageRoot,'staged'))));}for(const h of Object.values(files))h.applied=h.staged;writeFileSync(manifestPath,JSON.stringify(files,null,2)+'\n');console.log('Applied '+Object.keys(files).length+' guarded Engine files');}

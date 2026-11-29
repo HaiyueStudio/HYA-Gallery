@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/barrel-explosion",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#c9281f",
+    "palette2": "#f2561d",
+    "palette3": "#ff8a2a",
+    "palette4": "#ffc23d",
+    "palette5": "#ffe26b",
+    "palette6": "#fff3a6",
+    "palette7": "#ffffff",
+    "barrel0": "#1c0a0e",
+    "barrel1": "#4a1218",
+    "barrel2": "#7c1a1e",
+    "barrel3": "#b02a26",
+    "barrel4": "#d8483a",
+    "barrel5": "#f08a70",
+    "seed": 8
+  }
+}

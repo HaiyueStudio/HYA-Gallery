@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "lightning/zap-hit",
+  "parameters": {
+    "light": 1,
+    "palette0": "#120a33",
+    "palette1": "#2a1b78",
+    "palette2": "#4630c0",
+    "palette3": "#5a62f0",
+    "palette4": "#58a6ff",
+    "palette5": "#9ed8ff",
+    "palette6": "#e4f6ff",
+    "palette7": "#ffffff",
+    "seed": 3
+  }
+}

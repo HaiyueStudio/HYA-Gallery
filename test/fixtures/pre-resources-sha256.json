@@ -1,0 +1,427 @@
+[
+  {
+    "id": "fire/campfire",
+    "sha256": "c5a328bee729b03651b366a76078e47489f838d85f9ca5957e2e97deee7185f0",
+    "bytes": 47276
+  },
+  {
+    "id": "fire/torch",
+    "sha256": "fbd7f795d34337af392ab1015caf229744295ef46c31b76155cc40892666bd2a",
+    "bytes": 42980
+  },
+  {
+    "id": "fire/candle",
+    "sha256": "4fc15ec723c77ee816959a47dd2b60c1dca294ae9848b74d2b5100db56b01f16",
+    "bytes": 38140
+  },
+  {
+    "id": "fire/brazier",
+    "sha256": "dc7cf616859cb910684fd1c0b742188ce50314edac6c6bf843856999acd20db8",
+    "bytes": 46416
+  },
+  {
+    "id": "fire/spirit-flame",
+    "sha256": "18e717baca2a2c8a436653f9807625db1a73ac60989bcc46cff053a7d54925d0",
+    "bytes": 34324
+  },
+  {
+    "id": "fire/fireball",
+    "sha256": "5b598419b4862f642cf7eea32449fae7dcdf9bb0951b504c9eab40d3235008b7",
+    "bytes": 43016
+  },
+  {
+    "id": "fire/fire-breath",
+    "sha256": "41351d46c47b1dba13900b366e961869a2da96c7e2a31d3365364bb9850f1e86",
+    "bytes": 41420
+  },
+  {
+    "id": "fire/flamethrower",
+    "sha256": "61baee5680c9b6ba50bb62142dce428294b8f9c011c7931de658d6d31c5e6cbb",
+    "bytes": 42772
+  },
+  {
+    "id": "fire/fire-tornado",
+    "sha256": "022ec5b690b9f90dba01410c1eb2bb2a192f34dc00ee7ab2e5d16ba3ab2a0339",
+    "bytes": 38712
+  },
+  {
+    "id": "fire/fire-ring",
+    "sha256": "1570915725e7ab7fcdde2457200bb4f3136a546a4d7c28f2dbc5fe9e3ede0bf0",
+    "bytes": 90096
+  },
+  {
+    "id": "fire/flame-pillar",
+    "sha256": "d2b14b73b4039fd0be2eb4e0c79bfe4b08eaa14a67039fa18c284e8dd702436d",
+    "bytes": 54128
+  },
+  {
+    "id": "fire/meteor",
+    "sha256": "66116c4d22a2cf831dc4e2e80fa5d06abedd938003ea7ff65681aa0fff1fe2f8",
+    "bytes": 55008
+  },
+  {
+    "id": "ice/freeze",
+    "sha256": "40dba56d67f5bf829b2d9ba2a1ad941d64fc590008c8c074161a20d04eac8564",
+    "bytes": 80500
+  },
+  {
+    "id": "ice/frost-nova",
+    "sha256": "6ff4c1cf5e9b649063280efd2c39c3679632c818cafbc6199654b6da2e03d707",
+    "bytes": 55292
+  },
+  {
+    "id": "ice/ice-spikes",
+    "sha256": "d4128ef3060c76b1b6307d1c04fb7cfe87c78c69d48f09783a12b4bf84593840",
+    "bytes": 64948
+  },
+  {
+    "id": "ice/ice-shatter",
+    "sha256": "b6c74aae8b596ff584cb07d172c5290efb8b7d5ed650aa3baf393a861584d8ed",
+    "bytes": 67656
+  },
+  {
+    "id": "ice/icicle-fall",
+    "sha256": "90f946109434d4f77b158464f3fb15171881ef20630a21091c4f036e613738aa",
+    "bytes": 63356
+  },
+  {
+    "id": "ice/snowflake-burst",
+    "sha256": "7f18908151e1559029f61b66362e99fc87a59a75e5ea7679dfcf210f8191d39d",
+    "bytes": 48968
+  },
+  {
+    "id": "ice/ice-crystal",
+    "sha256": "bb7b552252b14acb26d8c417a601b3d15f436bede412cb1cf636d16cba1f7d4b",
+    "bytes": 39320
+  },
+  {
+    "id": "ice/ice-lance",
+    "sha256": "601513744ed4d831de7d33093f3ce21269b8db58defe272afc8ca18eaec1de7a",
+    "bytes": 37808
+  },
+  {
+    "id": "ice/frost-breath",
+    "sha256": "e69cf19bff33cedd945810e6db79883b43953364da629f3903c0709efee1e1be",
+    "bytes": 40772
+  },
+  {
+    "id": "ice/blizzard-vortex",
+    "sha256": "9efc88b4cc7c7e1c75de3bfd8fc37dda79f419f4f098de5b3ab7ab1c673f6b41",
+    "bytes": 36776
+  },
+  {
+    "id": "lightning/ball-lightning",
+    "sha256": "96a76a80f196df9b03b49974344fd4e087cac69fffcb913e72bab150da866278",
+    "bytes": 40532
+  },
+  {
+    "id": "lightning/chain-lightning",
+    "sha256": "314eb12cb80f77ac0da777f1ebee36a2184f8c21030eece955c8f96fd835c9fc",
+    "bytes": 56192
+  },
+  {
+    "id": "lightning/charge-up",
+    "sha256": "2f501f65af108e45d3a1772e2cedee673ea8481f448894e0de3d7defa0c3e162",
+    "bytes": 58700
+  },
+  {
+    "id": "lightning/electrified",
+    "sha256": "993b7ffdbcc2ffb3667cb9f1ed15e9bbced1fc80d5989ced4571dc8ddd0396b6",
+    "bytes": 42344
+  },
+  {
+    "id": "lightning/lightning-strike",
+    "sha256": "e8de3be1323e0d405de2b727a54255babaf05343bdff16e15cf07b5a244a377e",
+    "bytes": 61576
+  },
+  {
+    "id": "lightning/plasma-ball",
+    "sha256": "254bf1c93f66b478eceb6aed2e7536b6468e5f11f04aa84227a65befeeb8c128",
+    "bytes": 38476
+  },
+  {
+    "id": "lightning/spark-arc",
+    "sha256": "50c98a4612a31bf790d4b2928be8192b72e240cf9719f18ddf09379c992e297f",
+    "bytes": 44280
+  },
+  {
+    "id": "lightning/storm-cloud",
+    "sha256": "5ecd82d7fc87c3e26a403fe1310a488fb7a9917f47606b6a183d38b7bc9c11ab",
+    "bytes": 48148
+  },
+  {
+    "id": "lightning/tesla-coil",
+    "sha256": "e371e0fbe6ce5db104098b1c2baf82ded6c63e60ecc31e13a5fb184baa4e996f",
+    "bytes": 50300
+  },
+  {
+    "id": "lightning/thunderclap",
+    "sha256": "f1129c151e937afc68a71242c1dc4ff485043c3a1907f9281f70250c191c2de8",
+    "bytes": 59060
+  },
+  {
+    "id": "lightning/zap-hit",
+    "sha256": "96081f0a06b3624fdb7aa6a41ff98dcf67feef59db0df5008320ea0ae1dfe5fd",
+    "bytes": 52284
+  },
+  {
+    "id": "shadow/black-hole",
+    "sha256": "4e884c36ef7da74c137ab0201a9711da16e12f1354d0d20311fba671581716df",
+    "bytes": 38836
+  },
+  {
+    "id": "shadow/curse",
+    "sha256": "04429f6e72a8a041768b0c988c3e04d038dcbd4f478afde52476644183333550",
+    "bytes": 69284
+  },
+  {
+    "id": "shadow/dark-explosion",
+    "sha256": "4337467f551ad449ebdca61619d284557d4165e70b4d6a72a0ef1d8dc88741e7",
+    "bytes": 70140
+  },
+  {
+    "id": "shadow/eclipse",
+    "sha256": "df6bfbe93855f5adadf4047111ee02ac7354ce5b29f371e917d557cb4fe9a472",
+    "bytes": 34832
+  },
+  {
+    "id": "shadow/grasping-hands",
+    "sha256": "0ca3c0445cb8b245216fac17074556881097fe29c6c6cb0e18e2488f6778ab73",
+    "bytes": 60344
+  },
+  {
+    "id": "shadow/hex-sigil",
+    "sha256": "22eef2ab693cd8b10413a219536b4a8c85f47c5d14191292bbe932391f0712e8",
+    "bytes": 56844
+  },
+  {
+    "id": "shadow/life-steal",
+    "sha256": "33f174952436459b67f773d4793d524b2d04d10db31c127dd8ac10bfc798b23f",
+    "bytes": 52400
+  },
+  {
+    "id": "shadow/necro-skulls",
+    "sha256": "6dad4fc886b42dbb46edb587ffb734f079b36c2009782e2b646cab74a42226c2",
+    "bytes": 37500
+  },
+  {
+    "id": "shadow/shadow-flames",
+    "sha256": "957eb993cddbf1a03c4ec28261330bbd805d52eefb21d1652787e349491f28ce",
+    "bytes": 36184
+  },
+  {
+    "id": "shadow/shadow-tendrils",
+    "sha256": "e091294440664bf10cef5b581ef3d0dbca8c6f9a1c51dedda5975bf1f487f07e",
+    "bytes": 59740
+  },
+  {
+    "id": "shadow/soul-drain",
+    "sha256": "c05f87d0c9b02001e2b362af81cf1ba90c6d0116e9aae099dff5e444be8a0fe1",
+    "bytes": 37444
+  },
+  {
+    "id": "shadow/void-orb",
+    "sha256": "8d7a4fbf4bdc81e8b70cc1ebe3383755d0741ebf06fd57683ba10b8ff4ad1fb8",
+    "bytes": 41148
+  },
+  {
+    "id": "explosions/barrel-explosion",
+    "sha256": "9349276a3034316c0cecd0b4268509b208b42ff7b568f0600ba97ccd77a6535a",
+    "bytes": 59960
+  },
+  {
+    "id": "explosions/big-explosion",
+    "sha256": "f81dbc036b18012d77d6a6a7108a32e2080ad1e1ae3d6b42b8a0b63ed5a122c7",
+    "bytes": 76356
+  },
+  {
+    "id": "explosions/cartoon-pow",
+    "sha256": "ce071eef481311ba4a03f50b106050948727445e717cf2d90124b51360c1eb58",
+    "bytes": 56360
+  },
+  {
+    "id": "explosions/dirt-explosion",
+    "sha256": "7b6b7966a526a6b55ff5c5005704d707802863c122d3d10863d0d8f70e69f62d",
+    "bytes": 53580
+  },
+  {
+    "id": "explosions/firework-burst",
+    "sha256": "107f435e66d87eb7c9dd20d3daea467d276062d97ee937402a1846b32f834577",
+    "bytes": 47996
+  },
+  {
+    "id": "explosions/firework-rocket",
+    "sha256": "21bf4e13d224ce01c719eaefc29db949cb0133ce505a395882d3c15d8839f561",
+    "bytes": 50304
+  },
+  {
+    "id": "explosions/grenade",
+    "sha256": "1767e0803e6f7623e75de053dd6ffba64730001e2b421a46ea97ebdb06d12dd5",
+    "bytes": 57748
+  },
+  {
+    "id": "explosions/implosion",
+    "sha256": "a8b1c1f61427c33c5542bc7d53848de48d7d6d8ca8e272a645aa6a5c103a6d7d",
+    "bytes": 47924
+  },
+  {
+    "id": "explosions/nuke",
+    "sha256": "33f0736f1cf8521704957830fa2addee98160cdf253d61ac772c0d00f122f366",
+    "bytes": 67280
+  },
+  {
+    "id": "explosions/plasma-explosion",
+    "sha256": "fa5be2cc5ce4a19d848198b7418ddb8cb0dd8ada51c2d5c85415c1344355860a",
+    "bytes": 50916
+  },
+  {
+    "id": "explosions/small-explosion",
+    "sha256": "5554a85ceafa5049d2499d21d124d18e29c1c7aba8340d0cb18f624f4cfb06ad",
+    "bytes": 55028
+  },
+  {
+    "id": "explosions/smoke-bomb",
+    "sha256": "436a80853fcf137814b1d82801e37c790702e7ed6adbf3777c44426e3ae6217e",
+    "bytes": 54940
+  },
+  {
+    "id": "actors/ice-caster",
+    "sha256": "43bfe69ef5d75e8454eb5c6ac22b27c6ea8723e6eeae6e53f57e842101543811",
+    "bytes": 27360
+  },
+  {
+    "id": "actors/training-dummy",
+    "sha256": "1f4afd05acffee412a0bbbbfdc9cff144cdf7c498525ef219e4774fa7ef8d875",
+    "bytes": 29352
+  },
+  {
+    "id": "weather/rain",
+    "sha256": "25690f6efc3362e1305dae05b9aa5c6095a3dafca158d181ad07ee5dcbf21a3f",
+    "bytes": 42776
+  },
+  {
+    "id": "weather/snow",
+    "sha256": "d3a282eba89ddb40a232490c502efb3f66060ca35b6cfe3ad852114c2cee7c0e",
+    "bytes": 32032
+  },
+  {
+    "id": "weather/blizzard",
+    "sha256": "05936a7a86edcfcfb58471417a67db7939ade186bb36399bab860d9b79bdef7e",
+    "bytes": 39776
+  },
+  {
+    "id": "weather/storm",
+    "sha256": "6b9053489ece747e08ee465d4edd79f72cd71b4d210c3cce68a3b01a14201750",
+    "bytes": 57460
+  },
+  {
+    "id": "weather/fog",
+    "sha256": "1ea061f4a4cac5c859f4ad5d0a17c2bdaaf1251ead76db9d069caa8288780081",
+    "bytes": 37740
+  },
+  {
+    "id": "weather/clouds",
+    "sha256": "a60e9f92af3962e7b6ae6e54a5bf422f5b37f90872b6754504992ae4b4cda30b",
+    "bytes": 31484
+  },
+  {
+    "id": "weather/aurora",
+    "sha256": "aae8cfa0b9b8ddb89f21d609f71ad29447af0ee8fd697e3004e1cf36a31eb4dc",
+    "bytes": 43176
+  },
+  {
+    "id": "weather/shooting-stars",
+    "sha256": "82a453ab016a2f8959149a178ea3b85ab35e2457615dd6a86b77bdbfaba81203",
+    "bytes": 33360
+  },
+  {
+    "id": "weather/god-rays",
+    "sha256": "fa3669c48c24015f54e7741678cb65e5a993fd495fecf42f62b4ab04d0062bbc",
+    "bytes": 31008
+  },
+  {
+    "id": "weather/fireflies",
+    "sha256": "33008baef99adc2eab99e701f102555de8fd097cf2e23b2c5469ce597dacee58",
+    "bytes": 33632
+  },
+  {
+    "id": "weather/cherry-blossoms",
+    "sha256": "002feb3de1f0b1c7c6f255b741cc460d063674228bee2ef778ca891010704000",
+    "bytes": 30980
+  },
+  {
+    "id": "weather/falling-leaves",
+    "sha256": "00bd78b29d1a725acd1ce3c4d174c191a2e90af3bbace37012586f158183fd13",
+    "bytes": 31960
+  },
+  {
+    "id": "ui/damage-number",
+    "sha256": "95b9639da9ac7798006035c994f1e9ec72520c1d69fead9dc156d5cead801731",
+    "bytes": 28548
+  },
+  {
+    "id": "transitions/burn-away",
+    "sha256": "a8951af2d88b743c9fac3f046b1fe95e768bc2916116b4c832bc9d05dda6c296",
+    "bytes": 232724
+  },
+  {
+    "id": "moves/fireball-throw",
+    "sha256": "40c99360aec4685414a5060e1e7570ea6f60ed2c04d8c1c9303547c966b47672",
+    "bytes": 104132
+  },
+  {
+    "id": "water/fountain",
+    "sha256": "05c09feab8e0be3b27e7c9d767d4b3d0e03aee2f7b8de3d98b8949de1f92d07a",
+    "bytes": 81500
+  },
+  {
+    "id": "scifi/force-field",
+    "sha256": "705db064730199ce72115e76a4560aaed26fdbb9c3128654c6e3f3f6e75eab7c",
+    "bytes": 34800
+  },
+  {
+    "id": "impacts/parry",
+    "sha256": "d227ea47a5cf783435268ad31f2b24c761f459fd43b79a351f730e9fbe53f58a",
+    "bytes": 36256
+  },
+  {
+    "id": "projectiles/laser-bolt",
+    "sha256": "e05f3a6deea29df4863651813ec0e6cac1d197b673aa39cfb05594ac2cd810a5",
+    "bytes": 29528
+  },
+  {
+    "id": "spawn/respawn-beam",
+    "sha256": "a7c987d01d5918f926491eb201f1bbc6d582746ce1ab7a779ab3bdb8c0615ef2",
+    "bytes": 22812
+  },
+  {
+    "id": "arcane/rune-circle",
+    "sha256": "2c28d3120afe1f455fdf74fb9a1dd0cc0f850583613a7c1ee51a81d6ea604a19",
+    "bytes": 33832
+  },
+  {
+    "id": "holy/heal",
+    "sha256": "8a172aeaf0b4fe3066f2e670670693a90a95eb59b4d7094c89e2e297d214bc86",
+    "bytes": 20952
+  },
+  {
+    "id": "status/poisoned",
+    "sha256": "197e3907bde79d186577e025b603a452801e97bbf85432451ba2ac073a83bf75",
+    "bytes": 64556
+  },
+  {
+    "id": "nature/leaf-storm",
+    "sha256": "329b10e581706e068f27eff5900a8aa46974026f1ba07007e4b5c7fc6c4a9205",
+    "bytes": 112876
+  },
+  {
+    "id": "pickups/coin-spin",
+    "sha256": "763bcdc8603b953bd5f18f686447f029709ecb258766d6f6ce5bbfed39b85b40",
+    "bytes": 12836
+  },
+  {
+    "id": "critters/butterfly",
+    "sha256": "18677863229eef9980cffbea5963d265283a986af1ce187eeceb707214020cb0",
+    "bytes": 31068
+  }
+]

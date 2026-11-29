@@ -1,0 +1,11 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "impacts/parry",
+  "parameters": {
+    "color": "#ffd979",
+    "radius": 33,
+    "sparks": 36,
+    "seed": 7
+  }
+}

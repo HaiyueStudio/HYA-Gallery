@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/snow",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0c1020",
+    "palette1": "#161d36",
+    "palette2": "#24304f",
+    "palette3": "#3a4a72",
+    "palette4": "#5f74a3",
+    "palette5": "#93abd6",
+    "palette6": "#cfe0fa",
+    "palette7": "#ffffff",
+    "seed": 6
+  }
+}

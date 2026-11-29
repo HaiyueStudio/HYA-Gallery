@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/respawn-beam",
+  "parameters": {
+    "color": "#a3baff",
+    "height": 111,
+    "rays": 14,
+    "actor": true,
+    "seed": 7
+  }
+}

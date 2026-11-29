@@ -1,0 +1,16 @@
+import {mkdir,mkdtemp,readFile,writeFile,copyFile} from 'node:fs/promises';
+import {resolve,dirname,sep,isAbsolute} from 'node:path';
+import {spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+const output=resolve('.artifacts/resources/npm-clean');await mkdir(output,{recursive:true});
+const policy=JSON.parse(await readFile('../Engine/config/engine-package-budget.json','utf8'));
+const report={scope:'Dist-only local candidate sizes using the existing Engine allowlist; no publication or formal release qualification',packages:[]};
+function manifest(value){return Array.isArray(value)?value[0]:value.id?value:Object.values(value)[0];}
+function glob(pattern,path){const escaped=pattern.replace(/[.+^${}()|[\]\\]/g,'\\$&').replaceAll('**/','@DIR@').replaceAll('*','[^/]*').replaceAll('@DIR@','(?:.*/)?');return new RegExp('^'+escaped+'$').test(path);}
+function pack(cwd,destination){const result=spawnSync('npm.cmd',['pack','--offline','--ignore-scripts','--json','--pack-destination',destination,'--cache',resolve('.artifacts/resources/npm-cache')],{cwd,shell:true,encoding:'utf8',windowsHide:true});if(result.status!==0)throw Error(result.stderr);return manifest(JSON.parse(result.stdout));}
+for(const [id,name]of [['spec','@haiyue/animation-spec'],['extensions','@haiyue/extensions']]){
+ const rules=policy.publicPackages[name],raw=manifest(JSON.parse(await readFile('.artifacts/resources/pack-'+id+'.json','utf8'))),workspace=resolve('../Engine',rules.workspace),stage=await mkdtemp(resolve(output,id+'-')),excluded=[];
+ for(const file of raw.files){if(file.path.endsWith('.map')){excluded.push(file.path);continue;}if(!rules.allowedFilePatterns.some(pattern=>glob(pattern,file.path)))throw Error('Unexpected package file '+file.path);if(isAbsolute(file.path)||file.path.split('/').includes('..'))throw Error('Unsafe package path');const target=resolve(stage,file.path);if(!target.startsWith(stage+sep))throw Error('Unsafe staging target');await mkdir(dirname(target),{recursive:true});let bytes=await readFile(resolve(workspace,file.path));if(rules.metadataLineEndings?.[file.path]==='crlf')bytes=Buffer.from(bytes.toString('utf8').replace(/\r?\n/g,'\n').replaceAll('\n','\r\n'));await writeFile(target,bytes);}
+ const a=resolve(stage,'../'+id+'-packed-a'),b=resolve(stage,'../'+id+'-packed-b');await mkdir(a,{recursive:true});await mkdir(b,{recursive:true});const first=pack(stage,a),second=pack(stage,b),bytes=await readFile(resolve(a,first.filename)),other=await readFile(resolve(b,second.filename)),hash=v=>createHash('sha256').update(v).digest('hex');if(hash(bytes)!==hash(other))throw Error('Non-deterministic package '+name);if(first.size>rules.maxPackedBytes||first.unpackedSize>rules.maxUnpackedBytes)throw Error('Existing byte budget exceeded: '+name+' '+first.size+'/'+first.unpackedSize);report.packages.push({name,bytes:first.size,unpackedBytes:first.unpackedSize,files:first.entryCount,sha256:hash(bytes),deterministic:true,excludedDevelopmentMaps:excluded,maxPackedBytes:rules.maxPackedBytes,maxUnpackedBytes:rules.maxUnpackedBytes});
+}
+await writeFile('.artifacts/resources/package-clean-measure.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));

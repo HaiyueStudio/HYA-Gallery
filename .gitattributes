@@ -1,0 +1,9 @@
+# Native manifests and pinned upstream sources hash exact file bytes.
+# Preserve those bytes across Git checkout configurations.
+* -text
+
+*.hya binary
+*.hyap binary
+*.wasm binary
+*.zip binary
+*.png binary

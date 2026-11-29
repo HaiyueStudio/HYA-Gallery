@@ -1,0 +1,32 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "lightning/storm-cloud",
+  "parameters": {
+    "light": 1,
+    "palette0": "#120a33",
+    "palette1": "#2a1b78",
+    "palette2": "#4630c0",
+    "palette3": "#5a62f0",
+    "palette4": "#58a6ff",
+    "palette5": "#9ed8ff",
+    "palette6": "#e4f6ff",
+    "palette7": "#ffffff",
+    "sparks0": "#ffffff",
+    "sparks1": "#c8f8ff",
+    "sparks2": "#7ff3ff",
+    "sparks3": "#1ab8e6",
+    "cloud0": "#09070f",
+    "cloud1": "#120f1e",
+    "cloud2": "#1b182e",
+    "cloud3": "#252640",
+    "cloud4": "#323758",
+    "cloud5": "#464d78",
+    "cloud6": "#646b9c",
+    "rain0": "#2b3250",
+    "rain1": "#46527a",
+    "rain2": "#6d7cab",
+    "rain3": "#a5b5e0",
+    "seed": 8
+  }
+}

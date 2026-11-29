@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "projectiles/laser-bolt",
+  "parameters": {
+    "color": "#5de4ff",
+    "distance": 184,
+    "width": 5,
+    "sparks": 24,
+    "seed": 7
+  }
+}

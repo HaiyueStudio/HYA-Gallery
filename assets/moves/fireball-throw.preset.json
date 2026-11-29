@@ -1,0 +1,13 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "moves/fireball-throw",
+  "parameters": {
+    "color": "#ff994b",
+    "radius": 12,
+    "sparks": 40,
+    "distance": 146,
+    "actor": true,
+    "seed": 7
+  }
+}

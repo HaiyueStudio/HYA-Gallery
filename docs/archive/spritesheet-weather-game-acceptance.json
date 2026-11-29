@@ -1,0 +1,155 @@
+{
+  "startedAt": "2026-11-28T12:55:05.967Z",
+  "base": "http://127.0.0.1:63106",
+  "effects": 63,
+  "categories": 21,
+  "batchTwo": [
+    "explosions/firework-burst",
+    "water/fountain",
+    "lightning/lightning-strike",
+    "scifi/force-field",
+    "impacts/parry",
+    "projectiles/laser-bolt",
+    "spawn/respawn-beam",
+    "arcane/rune-circle",
+    "holy/heal",
+    "shadow/black-hole",
+    "status/poisoned",
+    "nature/leaf-storm",
+    "pickups/coin-spin",
+    "critters/butterfly"
+  ],
+  "checks": [
+    {
+      "name": "built static entry assets and Live Server root configuration",
+      "status": "passed",
+      "durationMs": 59,
+      "detail": [
+        {
+          "path": "/",
+          "status": 200,
+          "mime": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/ui-theme.css",
+          "status": 200,
+          "mime": "text/css"
+        },
+        {
+          "path": "/style.css",
+          "status": 200,
+          "mime": "text/css"
+        },
+        {
+          "path": "/gallery.js",
+          "status": 200,
+          "mime": "text/javascript"
+        },
+        {
+          "path": "/consumer.js",
+          "status": 200,
+          "mime": "text/javascript"
+        }
+      ]
+    },
+    {
+      "name": "standalone consumer loads all HYA, custom export and two instances",
+      "status": "passed",
+      "durationMs": 17589,
+      "detail": {
+        "weatherBytes": 25375716,
+        "weatherPixels": {
+          "visible": 29239,
+          "colors": 5621
+        },
+        "customHyaSha256": "6d8bb1e0626ffd510b90db583cfd4d400ca30e10df72c20e627594c0c75b1387",
+        "instancesReleased": true,
+        "errorRecovery": true
+      }
+    }
+  ],
+  "screenshots": [
+    "game-weather-two-instances.png",
+    "game-custom-actor.png",
+    "game-consumer-two-instances.png"
+  ],
+  "consoleErrors": [],
+  "sourceHashes": {
+    ".artifacts/weather-game-qa.mjs": "b45e23a0167efb8f7aa099a43db0a9e02975eb42f3392201f0bfd2159985162a",
+    "src/app.ts": "c49a1321b25a9f7b4c6de653953f2f249afcb3386e0b101d9af10fab546be34e",
+    "src/preview.ts": "cbdba47045048db03bc16c12e9c16a381f5d072bc707b585f887c8d47d81dd8f",
+    "src/consumer.ts": "1cc7c1628e4abeffc58b7db06c36aaab599946e53ee5919cfb709c026a49d387",
+    "src/gallery.html": "41e0f7a7c9534eea99c6187fe81a2cbade9d7532a90c6897774deab714575bd2",
+    "src/consumer.html": "056bdd440189b61f069b2e1503253d98bc972b7c9bd510dcec511c2c95ade751",
+    "src/style.css": "50e829ddcf44ee7019014bdbdf0f88528d2315b299da2f6097c1ec81df61e92f",
+    "src/catalog.ts": "c6798f2afe6574774301052b3da88805c5bb6815f78487dd965e29408d3cbfb7",
+    "src/compiler/actor.ts": "8b379aae7ce81e1fb7432ee341b3504b1a085e46d57a5961aa8716e2bcfa821d",
+    "src/compiler/index.ts": "3a735314c9f511fd7ef58f52688144a9532c156a6bbcf6eccfbdfd67b744f4e6",
+    "src/compiler/builder.ts": "e060acbcec7f35fd8d2326b14e792dd51bae15c606d8ec3757f2d18d6584e2ec",
+    "src/compiler/recipes.ts": "5a329f3c8d1f08befa0e18c2f0e186409e43e0ead5dd74b3f58b00c078907968",
+    "src/compiler/next-recipes.ts": "128a3cf28fcd9ee80c08f218fb32af8501f013d45f50fc22325edc20dc43d4c8",
+    "src/compiler/thumbnail.ts": "7cdcc6ac49e9ca1480a0a022ace4291375a0be7f51bb8ea562a58f69afb0a32f",
+    "src/export.ts": "d6595f1b653b63820c0800ffde3abd916e5ad28e03c9e7a89483b637377be638",
+    "src/compiler/melee.ts": "efa9264fbd6e1be98ab9e5679ae2b0e87e12d157b98e73a85d0e89c9cd949edf",
+    "src/compiler/melee-source.js": "321362f4b80cbe2d34e6e1642143fedc38fc8cb04ab51a467af77ed5492461f5",
+    "src/compiler/png.ts": "4c74f96acbecdb99a3106f53f541760f56a8e3670fc17143df471ab5e8aa05ef",
+    "src/compiler/fire.ts": "eeaf5b2334d823746b034be8c09885ee05c20709817fcb7eea77b29a195f1d45",
+    "src/compiler/fire-source.js": "46728a60dc2e2133d235a739a882d2b7e4d1351796b29d61649e040e2be57709",
+    "src/compiler/refinements/flamethrower.js": "f6b5505f380a03508938adb0993ba84d8978fc565a305bd5421e6a257f2076f1",
+    "src/compiler/frame-atlas.ts": "808ae863ea262f7f557410e6b540b0b970470d0b1868043f64fe9442fcf27c63",
+    "src/fire-catalog.ts": "13652036c48b43c57b01cbc49e5675ec2359149a57935072178ba40f0e35b249",
+    "src/ice-catalog.ts": "db9b589243042dec98129c072b772092d7d80bbbd71a5d3cc19530721cb7b863",
+    "src/compiler/ice.ts": "851dcd37afd0f1637f0613685132e8b887adc52e182c54b2f078f686aa98875c",
+    "src/compiler/ice-source.js": "1a7924446782e92968147a713080e9c1d2dd88c27293a895155394360145a484",
+    "src/compiler/ice-actor.js": "c5f4ff28e9e16ce82a8f7840ac7db32561a855ee3d7d8ea4668779d6f1f06e2a",
+    "vendor/pixelfx/UPSTREAM.json": "30cb264ef0075b503a32aa6604dc9e4b68fe809e1c0589837d5e8e3b5f3fb962",
+    "src/melee-catalog.ts": "7f422e00ecda41885262a358aac862cb26dc573537995cc74458b31bea4d31cf",
+    "src/self-contained.ts": "90508f4ffbac0fbb4958bdadb7401fa85bb0740eeb2e880702be34999dc5d592",
+    "src/third-party.ts": "9900236bc8972c100028371cb65dfebf02055e548d0df8ef61d7845c14631c90",
+    "src/hya-format.ts": "3e10b85da13c566f5f56b43557a521776c0a79cab0ae6b466bc6a649c6d4c057",
+    "src/compile-async.ts": "e68b2b3df7570be15cc8ec7e7ca7316874c5c42ae26f3a9e8ab81170aeb095c5",
+    "src/compiler-worker.ts": "560ea426e1f257497186064c67a10702aa1e622a3dd940dc1610fb5906cf6dbe",
+    "src/weather-catalog.ts": "4bfbee526fef5b3299252e10583d5fd82291cf413b693191739baebd0ef6474f",
+    "src/compiler/weather.ts": "5921ab684f57057bea87b2048735e68dd36feca86e86f7432b8a369d9273777d",
+    "src/compiler/weather-source.js": "1cc35164ab65415fe2598a86d20507823cc99e56f3bd23e1a88758439db13cac",
+    "index.html": "15c582465facf23552e90a686031ddd19616a48024d3fb92970e123d79f110c0",
+    "examples/game-consumer/index.html": "8defd4a001312af0f7ce3c6a72f20df7d4cb83d8c2f9d55643fc9da9cd82799c",
+    "scripts/build.mjs": "ccc7994a6968301679d746d305f46e43ddfcafbeed4a92bc8668250bb6107c94",
+    "scripts/browser-qa.mjs": "c5ea06e970d00454e78fa94bf203744f3f7b219a1f51ab3b4ac712e1c2179995",
+    ".vscode/settings.json": "07b5a8da14b878a72c549ac7565327604c2f83b418ef6b1bdeb9930392af1282"
+  },
+  "bundleHashes": {
+    "chunks/index-D3GmnyEf.js": "138b6bca4ed81fe6345feb12f0c750f283a0e58ff8aaeac29c125ebe9a8ea91b",
+    "chunks/opentype.module-Bm-G2bxo.js": "f52fbfe0b9dbd11c6b85738863923d4d0488eb0158b0619f62c946dc8e024089",
+    "chunks/preview-B-889q-H.js": "93c505c26bbb4bd4b2682020f37b2cb555651b89d1594f48b40f32c88e03752b",
+    "chunks/preview-BJFPU9Kf.js": "543751aa08cd76c5035509c7dc784f85010da49fe3ce58deed1e1cdd0b025a88",
+    "chunks/preview-BeYNtUxo.js": "254d41a0d1cd707331800da32871a86982db93cc32e68fc4207c2dbbdcb0a9df",
+    "chunks/preview-CJvBSog4.js": "eb673cb023a316461f4cc7230422ee109a4cc6c7d049614749bcda9f3c089cc1",
+    "chunks/preview-CUUd_lQD.js": "c59e35b27413387aa9b12230420eb2eec4a26d3133738207355fd8f03771e858",
+    "chunks/preview-ChXwyI1C.js": "fd27b74cfa2c7a38af1a6fd677c29637e7f5a0ba50deff86b27aeb30e13a338f",
+    "chunks/preview-CsiadiWq.js": "cae868ef7bd1419bf16ef2e8dc3e174b2ee4a608050e08a7b655bbfd25cab8f3",
+    "chunks/preview-Cu97AQOI.js": "dd4d82b50acb3a27f777f3b41178c1a1f908d4a127a03e42aad4c790a89707be",
+    "chunks/preview-DGMliMNF.js": "b51bc042229d697b497800ce52d06ea85aaadb2421e28b347639c0e64a151856",
+    "chunks/preview-DMvCymXT.js": "2ebfe655bb53cabc113268fda144d020d5cc368ead1fac592ff529b081e5cb25",
+    "chunks/preview-Dl1lZn0M.js": "96cb8f148f13b6331e39ae8fed75dae9673b0eb6ea2c52374831b216805e8c6d",
+    "chunks/preview-J-gBWQG9.js": "cc98a52b31978446f9d854d0c7d6446f1b8a11d593392fc68c3306cf63ce1c29",
+    "chunks/preview-g64Vz1GD.js": "b51dd2edc2e8adbc76cfce6f7e7ee76695066dd37a4c9253bca1aeb407db0c1c",
+    "chunks/self-contained-Dg88eYF4.js": "211ed3f627c9768c4fa05e1441b0efce0d7e72c78330ffc9cc55d157917e878b",
+    "compiler-worker.js": "9c80222abbb3d8f8b9eec14313025aa5f48cab9e5625bbe454d8bec8935c21d5",
+    "consumer.html": "056bdd440189b61f069b2e1503253d98bc972b7c9bd510dcec511c2c95ade751",
+    "consumer.js": "9a525745e5afdad5a3ab1c4d182e869e1ec0949a38f3857cf8a67fb91e880b97",
+    "gallery.js": "d5bdc09362ed5d5f574b5777b4c366951066cd086f1474985ae44bc89bb1cd45",
+    "index.html": "41e0f7a7c9534eea99c6187fe81a2cbade9d7532a90c6897774deab714575bd2",
+    "style.css": "50e829ddcf44ee7019014bdbdf0f88528d2315b299da2f6097c1ec81df61e92f",
+    "ui-theme.css": "6597f6ba7b35318b9a38f266ad54faccd3fe240c374bae240a42ea01551490bd"
+  },
+  "browser": "158.0.8127.37",
+  "adapter": {
+    "vendor": "nvidia",
+    "architecture": "pascal",
+    "device": "",
+    "description": ""
+  },
+  "status": "passed",
+  "finishedAt": "2026-11-28T12:55:27.364Z"
+}

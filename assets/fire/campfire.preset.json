@@ -1,0 +1,25 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "fire/campfire",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#8a1f17",
+    "palette2": "#c9281f",
+    "palette3": "#f2561d",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#ffe26b",
+    "palette7": "#fff3a6",
+    "palette8": "#ffffff",
+    "wood0": "#0e080a",
+    "wood1": "#24130f",
+    "wood2": "#3b2216",
+    "wood3": "#5a3520",
+    "wood4": "#8a5a34",
+    "wood5": "#b9884f",
+    "height": 22,
+    "seed": 3
+  }
+}

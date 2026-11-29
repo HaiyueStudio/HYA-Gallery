@@ -1,0 +1,11 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "arcane/rune-circle",
+  "parameters": {
+    "color": "#b78aff",
+    "radius": 54,
+    "runes": 12,
+    "seed": 7
+  }
+}

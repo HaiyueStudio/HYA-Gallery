@@ -1,0 +1,2619 @@
+{
+  "upstream": "5294518ce7c72e48b6100a744596e0acf57f2826",
+  "startedAt": "2026-11-28T09:30:19.803Z",
+  "checks": [
+    {
+      "id": "melee/sword-slash",
+      "mode": "performance",
+      "sha256": "1810f1f5f69707fc5d7e90a7afd08f1e6ae26654330f55262c7a89c3e4757918",
+      "samples": [
+        {
+          "index": 0,
+          "width": 154,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 19,
+          "width": 154,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 26,
+          "width": 154,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 33,
+          "width": 154,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 47,
+          "width": 154,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/sword-slash",
+      "mode": "effect",
+      "sha256": "a42021e9ac3d3bbd91a3eac5846a25efd6d22ca250a8cf591a0e286850bf0c62",
+      "samples": [
+        {
+          "index": 0,
+          "width": 152,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 152,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 152,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 152,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 22,
+          "width": 152,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/spin-slash",
+      "mode": "performance",
+      "sha256": "e90a2fb3d3981c5e92a788ce8af20def78ea5cd214cdd7d7b2fc9d50312327b9",
+      "samples": [
+        {
+          "index": 0,
+          "width": 224,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 19,
+          "width": 224,
+          "height": 120,
+          "different": 1,
+          "max": 1,
+          "mean": 0.000009300595238095239,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 23,
+          "width": 224,
+          "height": 120,
+          "different": 1,
+          "max": 1,
+          "mean": 0.000009300595238095239,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 30,
+          "width": 224,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 45,
+          "width": 224,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/spin-slash",
+      "mode": "effect",
+      "sha256": "73d82f73e5d3dc9301fe2524347756f4630d3b6fbddc1c26946a9c06291337f4",
+      "samples": [
+        {
+          "index": 0,
+          "width": 224,
+          "height": 120,
+          "different": 1,
+          "max": 1,
+          "mean": 0.000009300595238095239,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 224,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 224,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 224,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 23,
+          "width": 224,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/double-slash",
+      "mode": "performance",
+      "sha256": "1db9a8bed492662ead3f2abed000465384ab60629768f8cfb6b8d88cb13c8565",
+      "samples": [
+        {
+          "index": 0,
+          "width": 180,
+          "height": 124,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 15,
+          "width": 180,
+          "height": 124,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 20,
+          "width": 180,
+          "height": 124,
+          "different": 2,
+          "max": 1,
+          "mean": 0.000022401433691756272,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 22,
+          "width": 180,
+          "height": 124,
+          "different": 2,
+          "max": 1,
+          "mean": 0.000022401433691756272,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 31,
+          "width": 180,
+          "height": 124,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 47,
+          "width": 180,
+          "height": 124,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/double-slash",
+      "mode": "effect",
+      "sha256": "2e95ffd2deb4eb942ab6d137fb45fbca2078f7e47490cf663a80a8256966e9d5",
+      "samples": [
+        {
+          "index": 0,
+          "width": 180,
+          "height": 124,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 180,
+          "height": 124,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 180,
+          "height": 124,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 180,
+          "height": 124,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 23,
+          "width": 180,
+          "height": 124,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/thrust",
+      "mode": "performance",
+      "sha256": "2a53324c24ad6d376cb42a31268b5328c09d1d430a96b6b9c9bb4eea4cf87a54",
+      "samples": [
+        {
+          "index": 0,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 16,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 23,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 30,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 40,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/thrust",
+      "mode": "effect",
+      "sha256": "461447335aeeee13e3dd19a92cfa11063636c555520f024897c06baa43d868d5",
+      "samples": [
+        {
+          "index": 0,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 22,
+          "width": 212,
+          "height": 92,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/claw-swipe",
+      "mode": "performance",
+      "sha256": "84ead455f6599dc92a4a69b4a17b03c6f6a8fa7a9adea93e113ea7d4709534b8",
+      "samples": [
+        {
+          "index": 0,
+          "width": 146,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 16,
+          "width": 146,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 18,
+          "width": 146,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 20,
+          "width": 146,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 23,
+          "width": 146,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 31,
+          "width": 146,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 45,
+          "width": 146,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/claw-swipe",
+      "mode": "effect",
+      "sha256": "f34460ddf2b67c7e1d75025c6f6038ca0c536f8b9ff451f76e3f6a4956f2e6f3",
+      "samples": [
+        {
+          "index": 0,
+          "width": 144,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 144,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 144,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 144,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 26,
+          "width": 144,
+          "height": 112,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/dagger-flurry",
+      "mode": "performance",
+      "sha256": "3bda4e66786134985a032f2ef21f781cd2d2b0268302ecbbe173342b02c42a47",
+      "samples": [
+        {
+          "index": 0,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 14,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 17,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 19,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 22,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 25,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 27,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 31,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 21,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 53,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/dagger-flurry",
+      "mode": "effect",
+      "sha256": "830d3b33ccc8e89a535d60f97042cd8bdcb388a180551858530fde749239496d",
+      "samples": [
+        {
+          "index": 0,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 28,
+          "width": 164,
+          "height": 120,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/hammer-smash",
+      "mode": "performance",
+      "sha256": "68e3d75a76c5b1a08bd649ef400790359169ed71f4676d1390fd4f09533afcee",
+      "samples": [
+        {
+          "index": 0,
+          "width": 224,
+          "height": 128,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 27,
+          "width": 224,
+          "height": 128,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 31,
+          "width": 224,
+          "height": 128,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 40,
+          "width": 224,
+          "height": 128,
+          "different": 30,
+          "max": 1,
+          "mean": 0.00026157924107142856,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 88,
+          "width": 224,
+          "height": 128,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/hammer-smash",
+      "mode": "effect",
+      "sha256": "1456b058e4de8f74ccb3a7f00d919fa6ec8f87842ffed76d643bd230f93c0059",
+      "samples": [
+        {
+          "index": 0,
+          "width": 224,
+          "height": 128,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 224,
+          "height": 128,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 224,
+          "height": 128,
+          "different": 32,
+          "max": 1,
+          "mean": 0.00027901785714285713,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 224,
+          "height": 128,
+          "different": 71,
+          "max": 1,
+          "mean": 0.0006190708705357143,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 59,
+          "width": 224,
+          "height": 128,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/heavy-cleave",
+      "mode": "performance",
+      "sha256": "deccbe535e118c8ce150434c8f9bffd55e7c35bd0a1a273bca76a9f656966fad",
+      "samples": [
+        {
+          "index": 0,
+          "width": 224,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 23,
+          "width": 224,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 22,
+          "width": 224,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 31,
+          "width": 224,
+          "height": 132,
+          "different": 4,
+          "max": 1,
+          "mean": 0.00003382034632034632,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 76,
+          "width": 224,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/heavy-cleave",
+      "mode": "effect",
+      "sha256": "cddd5d1cc74bd581677c1cfb4a72b73306e5fd6e173e4622b91681695559c67c",
+      "samples": [
+        {
+          "index": 0,
+          "width": 224,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 224,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 224,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 224,
+          "height": 132,
+          "different": 18,
+          "max": 1,
+          "mean": 0.00015219155844155844,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 56,
+          "width": 224,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/scythe-reap",
+      "mode": "performance",
+      "sha256": "877e21fb6aace88792200415c612383ea929ee620e337633cc151e8f4bb4a091",
+      "samples": [
+        {
+          "index": 0,
+          "width": 202,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 22,
+          "width": 202,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 26,
+          "width": 202,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 33,
+          "width": 202,
+          "height": 132,
+          "different": 3,
+          "max": 1,
+          "mean": 0.000028127812781278127,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 83,
+          "width": 202,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/scythe-reap",
+      "mode": "effect",
+      "sha256": "4622da61abfabcc1bb4d811d456148e60b58b07d0159d723bcfdd532f00f9e51",
+      "samples": [
+        {
+          "index": 0,
+          "width": 200,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 200,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 200,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 200,
+          "height": 132,
+          "different": 10,
+          "max": 1,
+          "mean": 0.0000946969696969697,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 62,
+          "width": 200,
+          "height": 132,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/spear-sweep",
+      "mode": "performance",
+      "sha256": "59999ea3e56f54bd145f0b7433bf6f0724aa2d33225695aa65cec7bad097b749",
+      "samples": [
+        {
+          "index": 0,
+          "width": 232,
+          "height": 100,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 20,
+          "width": 232,
+          "height": 100,
+          "different": 34,
+          "max": 1,
+          "mean": 0.0003663793103448276,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 26,
+          "width": 232,
+          "height": 100,
+          "different": 55,
+          "max": 1,
+          "mean": 0.0005926724137931034,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 33,
+          "width": 232,
+          "height": 100,
+          "different": 140,
+          "max": 1,
+          "mean": 0.0015086206896551724,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 65,
+          "width": 232,
+          "height": 100,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/spear-sweep",
+      "mode": "effect",
+      "sha256": "7c777d222242a036c0d73e9dbd7ee3252b4427365c033779770532e497f04561",
+      "samples": [
+        {
+          "index": 0,
+          "width": 232,
+          "height": 100,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 232,
+          "height": 100,
+          "different": 27,
+          "max": 1,
+          "mean": 0.00029094827586206894,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 232,
+          "height": 100,
+          "different": 88,
+          "max": 1,
+          "mean": 0.0009482758620689655,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 232,
+          "height": 100,
+          "different": 105,
+          "max": 1,
+          "mean": 0.0011314655172413794,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 44,
+          "width": 232,
+          "height": 100,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/uppercut",
+      "mode": "performance",
+      "sha256": "5f1ab18de4b7a59cb0bc1d458f1759f1a85ab2ba4c02482e216e4c202f24bb60",
+      "samples": [
+        {
+          "index": 0,
+          "width": 148,
+          "height": 144,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 15,
+          "width": 148,
+          "height": 144,
+          "different": 1,
+          "max": 1,
+          "mean": 0.00001173048048048048,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 22,
+          "width": 148,
+          "height": 144,
+          "different": 11,
+          "max": 1,
+          "mean": 0.00012903528528528528,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 29,
+          "width": 148,
+          "height": 144,
+          "different": 40,
+          "max": 1,
+          "mean": 0.0004692192192192192,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 46,
+          "width": 148,
+          "height": 144,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/uppercut",
+      "mode": "effect",
+      "sha256": "b5f693029f34c4b054f9bd749340080b612e4f835943d5fb08bc7869e00a1bef",
+      "samples": [
+        {
+          "index": 0,
+          "width": 148,
+          "height": 144,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 148,
+          "height": 144,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 148,
+          "height": 144,
+          "different": 11,
+          "max": 1,
+          "mean": 0.00012903528528528528,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 148,
+          "height": 144,
+          "different": 23,
+          "max": 1,
+          "mean": 0.00026980105105105104,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 25,
+          "width": 148,
+          "height": 144,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/whip-crack",
+      "mode": "performance",
+      "sha256": "075c343f1270cfa5fbbcd4d02c725033ef85b0f9772144d345b51a825098948f",
+      "samples": [
+        {
+          "index": 0,
+          "width": 208,
+          "height": 96,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 21,
+          "width": 208,
+          "height": 96,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 23,
+          "width": 208,
+          "height": 96,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 29,
+          "width": 208,
+          "height": 96,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 45,
+          "width": 208,
+          "height": 96,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    },
+    {
+      "id": "melee/whip-crack",
+      "mode": "effect",
+      "sha256": "5424a0791218458d1d70b1d8a0276705f9041348c026e26ae746726395d947b8",
+      "samples": [
+        {
+          "index": 0,
+          "width": 208,
+          "height": 96,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 3,
+          "width": 208,
+          "height": 96,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 9,
+          "width": 208,
+          "height": 96,
+          "different": 2,
+          "max": 1,
+          "mean": 0.000025040064102564102,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 13,
+          "width": 208,
+          "height": 96,
+          "different": 5,
+          "max": 1,
+          "mean": 0.00006260016025641025,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        },
+        {
+          "index": 25,
+          "width": 208,
+          "height": 96,
+          "different": 0,
+          "max": 0,
+          "mean": 0,
+          "stats": {
+            "nodeCount": 1,
+            "visualCount": 1,
+            "unsupportedComponentCount": 0,
+            "pendingResourceCount": 0,
+            "failedResourceCount": 0,
+            "textCount": 0,
+            "particleCount": 0,
+            "audioCount": 0
+          },
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "sourceHashes": {
+    "src/preview.ts": "0fe0b65273ef8c38e46248a1c8ed465f4d6d942309b066571c73765856b3224f",
+    "src/self-contained.ts": "282054fd294f549284fd648a610efeb82f54ae180ddaac7263c9a3d4cc2cf35d",
+    "src/compiler/melee.ts": "efa9264fbd6e1be98ab9e5679ae2b0e87e12d157b98e73a85d0e89c9cd949edf",
+    "src/compiler/melee-source.js": "321362f4b80cbe2d34e6e1642143fedc38fc8cb04ab51a467af77ed5492461f5",
+    "src/compiler/png.ts": "a63367baf0347d2640705fa3595c71c526c681b10b8fc5409c4c73c4d7d13098",
+    "src/melee-catalog.ts": "7f422e00ecda41885262a358aac862cb26dc573537995cc74458b31bea4d31cf",
+    "vendor/pixelfx/UPSTREAM.json": "36e92b2a8fa122760dedd0cb21c7001b64d3d73b007345f3b2927e84519fc71f",
+    "scripts/melee-browser-entry.ts": "0a4bcd0fbadf6235008e8512d4f973d4ffea99d0cf6ed7a048aa2dcf758dbcbe",
+    "scripts/melee-qa.mjs": "dc63548a602e055cd2d0ccf0cd530f4107727b96614981daecf9b037c7dad2a6"
+  },
+  "status": "passed"
+}

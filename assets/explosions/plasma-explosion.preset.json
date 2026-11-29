@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/plasma-explosion",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0a0828",
+    "palette1": "#1a1c6e",
+    "palette2": "#2c3cc0",
+    "palette3": "#4a7cf0",
+    "palette4": "#7cc0ff",
+    "palette5": "#c8ecff",
+    "palette6": "#ffffff",
+    "accent0": "#1c0a30",
+    "accent1": "#4a1a8c",
+    "accent2": "#8a3ce0",
+    "accent3": "#c48cff",
+    "accent4": "#f0d8ff",
+    "seed": 7
+  }
+}

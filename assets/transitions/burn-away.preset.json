@@ -1,0 +1,11 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "transitions/burn-away",
+  "parameters": {
+    "color": "#ff9d48",
+    "roughness": 20,
+    "embers": 48,
+    "seed": 7
+  }
+}

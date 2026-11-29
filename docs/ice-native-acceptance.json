@@ -1,0 +1,1238 @@
+{
+  "status": "passed",
+  "qualifiedAt": "2026-11-29T02:07:43.166Z",
+  "scope": "10 source-faithful pure native ice effects + 2 separate reusable subjects. Standard local Engine playback, Gallery, custom silhouettes and game composition. Not a frozen HYA 0.2.2 production-corpus qualification.",
+  "upstream": {
+    "repository": "https://github.com/patch-gg/pixelfx",
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "verifiedGitBlobs": 66
+  },
+  "production": {
+    "active": 53,
+    "sourceFaithfulNativeEffects": 34,
+    "standaloneSubjects": 2,
+    "nativeGeometryPrototypes": 17,
+    "pendingNativeMigration": 12,
+    "pendingCategories": [
+      "melee"
+    ],
+    "unchangedPreviousBinaries": 41,
+    "iceImageResources": 0,
+    "iceTracks": 0,
+    "representation": "WASM algorithms and parameters; static silhouette inputs only, no stored animation frames",
+    "zip": {
+      "entries": 110,
+      "bytes": 2771364,
+      "sha256": "16bc365df3abb39556ee448ebabc76047a6069b83f55e063be1c7f74826c5e5b"
+    }
+  },
+  "checks": {
+    "typecheck": "passed",
+    "build": "passed",
+    "unitTests": {
+      "passed": 231,
+      "failed": 0
+    },
+    "cpu": {
+      "defaultFrames": 786,
+      "editedFrames": 786,
+      "totalFrames": 1572,
+      "differentChannels": 0,
+      "defaultReport": {
+        "startedAt": "2026-11-29T01:39:25.579Z",
+        "effects": [
+          {
+            "id": "ice/freeze",
+            "parameters": {},
+            "frames": 121,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 13.345407438016517,
+            "memoryBytes": 4194304,
+            "wasmBytes": 46916
+          },
+          {
+            "id": "ice/frost-nova",
+            "parameters": {},
+            "frames": 103,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 11.989763106796126,
+            "memoryBytes": 2097152,
+            "wasmBytes": 28148
+          },
+          {
+            "id": "ice/ice-spikes",
+            "parameters": {},
+            "frames": 91,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 10.998135164835091,
+            "memoryBytes": 2097152,
+            "wasmBytes": 35333
+          },
+          {
+            "id": "ice/ice-shatter",
+            "parameters": {},
+            "frames": 85,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 10.161322352941095,
+            "memoryBytes": 4194304,
+            "wasmBytes": 37405
+          },
+          {
+            "id": "ice/icicle-fall",
+            "parameters": {},
+            "frames": 79,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 3.842720253164575,
+            "memoryBytes": 2097152,
+            "wasmBytes": 34181
+          },
+          {
+            "id": "ice/snowflake-burst",
+            "parameters": {},
+            "frames": 97,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 4.391947422680365,
+            "memoryBytes": 2097152,
+            "wasmBytes": 23403
+          },
+          {
+            "id": "ice/ice-crystal",
+            "parameters": {},
+            "frames": 90,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 2.53912888888895,
+            "memoryBytes": 2097152,
+            "wasmBytes": 16246
+          },
+          {
+            "id": "ice/ice-lance",
+            "parameters": {},
+            "frames": 24,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 4.080170833333265,
+            "memoryBytes": 2097152,
+            "wasmBytes": 15114
+          },
+          {
+            "id": "ice/frost-breath",
+            "parameters": {},
+            "frames": 36,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 14.479566666666718,
+            "memoryBytes": 2097152,
+            "wasmBytes": 17321
+          },
+          {
+            "id": "ice/blizzard-vortex",
+            "parameters": {},
+            "frames": 60,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 7.406106666666619,
+            "memoryBytes": 2097152,
+            "wasmBytes": 14334
+          }
+        ],
+        "status": "passed",
+        "finishedAt": "2026-11-29T01:39:38.328Z"
+      },
+      "editedReport": {
+        "startedAt": "2026-11-29T01:39:44.097Z",
+        "effects": [
+          {
+            "id": "ice/freeze",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 121,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 12.224393388429753,
+            "memoryBytes": 4194304,
+            "wasmBytes": 46916
+          },
+          {
+            "id": "ice/frost-nova",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 103,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 14.074035922330085,
+            "memoryBytes": 2097152,
+            "wasmBytes": 28148
+          },
+          {
+            "id": "ice/ice-spikes",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 91,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 11.662440659340653,
+            "memoryBytes": 2097152,
+            "wasmBytes": 35333
+          },
+          {
+            "id": "ice/ice-shatter",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 85,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 11.826863529411767,
+            "memoryBytes": 4194304,
+            "wasmBytes": 37405
+          },
+          {
+            "id": "ice/icicle-fall",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 79,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 4.6578924050632455,
+            "memoryBytes": 2097152,
+            "wasmBytes": 34181
+          },
+          {
+            "id": "ice/snowflake-burst",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 97,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 4.088398969072363,
+            "memoryBytes": 2097152,
+            "wasmBytes": 23403
+          },
+          {
+            "id": "ice/ice-crystal",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 90,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 2.380798888888886,
+            "memoryBytes": 2097152,
+            "wasmBytes": 16246
+          },
+          {
+            "id": "ice/ice-lance",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 24,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 3.798987500000218,
+            "memoryBytes": 2097152,
+            "wasmBytes": 15114
+          },
+          {
+            "id": "ice/frost-breath",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 36,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 12.2276611111113,
+            "memoryBytes": 2097152,
+            "wasmBytes": 17321
+          },
+          {
+            "id": "ice/blizzard-vortex",
+            "parameters": {
+              "seed": 73,
+              "light": 0.65,
+              "palette4": "#ff66bb"
+            },
+            "frames": 60,
+            "differentChannels": 0,
+            "maxChannelError": 0,
+            "firstDifference": null,
+            "meanRuntimeMs": 6.702580000000004,
+            "memoryBytes": 2097152,
+            "wasmBytes": 14334
+          }
+        ],
+        "status": "passed",
+        "finishedAt": "2026-11-29T01:39:56.963Z"
+      }
+    },
+    "gpu": {
+      "qualified": true,
+      "fullDefaultTimelines": 12,
+      "fullCustomSilhouetteTimelines": 1,
+      "editedVariants": 12,
+      "samples": 1087,
+      "maxChannelError": 0,
+      "maxFrameMeanError": 0,
+      "report": "ice-native-gpu-acceptance.json",
+      "reportSha256": "6f86709d774c2272de44446bac8a208f2e5a9bbfacb498089fe69637f32701bb"
+    },
+    "browser": {
+      "status": "passed",
+      "distinctScenarios": 23,
+      "baselineChecks": 22,
+      "postFixChecks": 3,
+      "record": "native-acceptance.json"
+    },
+    "paths": {
+      "status": "passed",
+      "scenarios": 5,
+      "record": "native-path-acceptance.json"
+    },
+    "weatherScaleRegression": {
+      "status": "passed",
+      "checks": 50,
+      "record": "weather-preview-scale-regression.json"
+    },
+    "dependencies": {
+      "modifiedEngineUI": false,
+      "interfaces": "Public local Engine/UI packages; reuse existing procedural-raster ABI",
+      "packages": {
+        "dependencies": [
+          {
+            "name": "@haiyue/engine",
+            "version": "0.2.4",
+            "source": {
+              "sha256": "5406ba5daefa386563f4ff40af8cc59fecc7bf88642bcabf39aa64c7ef97ea91",
+              "files": 677
+            },
+            "dist": {
+              "sha256": "2c642bb76c083e543515b25badfc055ea3d40d1d4d441355d278d46449e8581a",
+              "files": 165
+            }
+          },
+          {
+            "name": "@haiyue/animation-spec",
+            "version": "0.2.2",
+            "source": {
+              "sha256": "bf9d45d095127d6bf1f643ffc07e96d47d5341357fd0b4a9985dfe8c6b9fdd1a",
+              "files": 95
+            },
+            "dist": {
+              "sha256": "fedef9be4b8bd954b3bffc5fd1b3e168cde292093313112ca66adb57e07a05a0",
+              "files": 14
+            }
+          },
+          {
+            "name": "@haiyue/extensions",
+            "version": "0.2.4",
+            "source": {
+              "sha256": "3ff05db906abe03edeae46f3aefe7e02656d059efb1d8a07f3fa5f9dfc5f2512",
+              "files": 511
+            },
+            "dist": {
+              "sha256": "5c740a7a08b139b759dd5804b5c70b39da39d033ed19dfe7736e72e589c588d1",
+              "files": 101
+            }
+          },
+          {
+            "name": "@haiyue/ui",
+            "version": "0.4.1",
+            "source": {
+              "sha256": "bbb785145d4b0aa7db58c627887d1fb80e7faadc623070af5da392d7bd9c10bc",
+              "files": 114
+            },
+            "dist": {
+              "sha256": "fd6f9b949b7f5ccfc9f0f6e3ac4cbcb69dfd2c55b3afb8fadc4b9dcd8afda68f",
+              "files": 114
+            }
+          }
+        ]
+      }
+    }
+  },
+  "sourceHashes": {
+    "src/compiler/ice-native.ts": "c6302b62591adfda99cca2794476ae54c8e36bba83043ecda46c9c979c6a7182",
+    "src/compiler/ice-input.ts": "67227e6269bfcafe05f4eb78b43c9ac4c13dbad03b5463e966c41edba81c2272",
+    "src/compiler/actor-native.ts": "718560d58c4f6cd43bec573858a4624ce91d875c69e9d207888c0ac6446a1e4c",
+    "src/compiler/ice-programs.ts": "e09afc3bf1c7bb3b7e631e0aa9cabc9296c31480f1c93ca9f5c260074a24932d",
+    "src/compiler/actor-programs.ts": "f7ed3f49a145c15270d5575a42b59d7df0f363e39cd2033413b26b55f9ddee8e",
+    "src/ice-meta.ts": "4ab5becd45f32b6e7548735214fa1fa3617f5bc0e571ff06b8be94c097787197",
+    "src/ice-catalog.ts": "de2d2ee3422e694658f9609b25424772c6813af636632535d0c484aa3c485483",
+    "src/actor-catalog.ts": "d9e202792dffc3ab8fb3eb75a3c44ef50796cc0b3cc76319294e3eb359bdb4e0",
+    "src/catalog.ts": "df48c21393f6f7b03259199fb6f3bdc9d27ace61e6111fb77b47ebba27bae85d",
+    "src/compiler/index.ts": "59bf7d444314aad572326775d61e9a77a7589900ce09022be3072ef0ccb6d945",
+    "src/preview.ts": "9f9262d8e316598298ad6ef23e8e94281e052e05c4e0e239a747637d3b080fa4",
+    "src/consumer.ts": "505cb1f040e4cb97359cf31521879fe5774fa0677bd139efb3ed3f4dc9222a64",
+    "src/app.ts": "84ee4c7ac9ff67c1c2ce2494d17948276ab336de8811ddf5b2e2c108bac0f64e",
+    "src/gallery.html": "8c4f6ec75ef6bd46456ee3791cb4a3faefb42d62ae81e3c962070dd0fd61b0df",
+    "src/consumer.html": "931c391ff5f11ea4232cbd0b66c7e3c4d68037814a88d7df3d5f20afb3402331",
+    "src/export.ts": "8c0e18b351f91c19bb201bdcbd2e835039637e22d11a0f54e8a2f328e18de11e",
+    "native/ice/manifest.json": "be85ebb52fc0386a4e2f802604c3a1cdbaad18452557f5bb3b1df8af278c5840",
+    "native/actors/manifest.json": "0f4d3601d7c30cfc1b6e444562b757e02f5af4ca659b31fe5bb528a7bc7c3b51",
+    "scripts/build-ice-programs.mjs": "cd4ee5279e47506d80e9b79351b3412defdec6d6fd601e378ac8a233b35cecaf",
+    "scripts/build-actor-programs.mjs": "880331b6308af8e8063d8466797484ba373473d9016f428aa7bef351404b4e7b",
+    "scripts/native-ice-reference.mjs": "206191657ae4a7eafeb5aa5bf0675b95ec170e5ae0dfffae6f8b3cdf129a058d",
+    "scripts/native-ice-compare.mjs": "f2d2c95e6be0e716acf2b77467ac29a72f04162bd1cbb504432b462a2e47beb3",
+    "scripts/native-actor-reference.mjs": "80813bcc2fc9cac67c22a77f38a1fdaa0d8fd78171c3d04e5f56b518c52dfe6c",
+    "scripts/native-ice-gpu-qa.mjs": "9799f445fc17e7e26a3ddb87a91481c9ee40f214e262086215c74eae74103e1a",
+    "scripts/native-ice-browser-entry.ts": "b9a32dd21e5e791901f07793e3f36b2b27e2109f3a6f3b5ee2dcacf50f4ebddf",
+    "scripts/native-browser-qa.mjs": "7429480fc66b942a37464e05646ebda9a4a0eaf20eb4243f29d435538882a6bd",
+    "test/ice-native.test.ts": "bba3b22e923aa00f501b3b2f44d83cd37da553285ffdad1fcc0cc29c3f829cad",
+    "package.json": "13cdbccff96d6a8b4e5a0f52d11ee583933f0694df3d14068e50b48edc9c2ed3"
+  },
+  "effects": [
+    {
+      "id": "ice/freeze",
+      "bytes": 80500,
+      "sha256": "40dba56d67f5bf829b2d9ba2a1ad941d64fc590008c8c074161a20d04eac8564",
+      "duration": 4.033333333333333,
+      "loop": false,
+      "canvas": [
+        192,
+        144
+      ],
+      "origin": [
+        96,
+        116
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "2824feab7f7025c1230e68d9df214a413fb87aac8e39d0e16fc55f7e8074a1db",
+      "wasmBytes": 46916,
+      "cpu": {
+        "id": "ice/freeze",
+        "parameters": {},
+        "frames": 121,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 13.345407438016517,
+        "memoryBytes": 4194304,
+        "wasmBytes": 46916
+      },
+      "editedCpu": {
+        "id": "ice/freeze",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 121,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 12.224393388429753,
+        "memoryBytes": 4194304,
+        "wasmBytes": 46916
+      },
+      "gpu": {
+        "samples": 246,
+        "maxChannelError": 0,
+        "firstFrameMs": 655.2999999523163,
+        "linearMemoryBytes": [
+          2097152,
+          4194304
+        ]
+      }
+    },
+    {
+      "id": "ice/frost-nova",
+      "bytes": 55292,
+      "sha256": "6ff4c1cf5e9b649063280efd2c39c3679632c818cafbc6199654b6da2e03d707",
+      "duration": 3.433333333333333,
+      "loop": false,
+      "canvas": [
+        388,
+        234
+      ],
+      "origin": [
+        194,
+        171
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "34ae47c3c5381af5353d4c81673daf369f0fad9080e5cc9b698a8f3b00458dd9",
+      "wasmBytes": 28148,
+      "cpu": {
+        "id": "ice/frost-nova",
+        "parameters": {},
+        "frames": 103,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 11.989763106796126,
+        "memoryBytes": 2097152,
+        "wasmBytes": 28148
+      },
+      "editedCpu": {
+        "id": "ice/frost-nova",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 103,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 14.074035922330085,
+        "memoryBytes": 2097152,
+        "wasmBytes": 28148
+      },
+      "gpu": {
+        "samples": 107,
+        "maxChannelError": 0,
+        "firstFrameMs": 193.5,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "ice/ice-spikes",
+      "bytes": 64948,
+      "sha256": "d4128ef3060c76b1b6307d1c04fb7cfe87c78c69d48f09783a12b4bf84593840",
+      "duration": 3.033333333333333,
+      "loop": false,
+      "canvas": [
+        349,
+        150
+      ],
+      "origin": [
+        32,
+        126
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "4a734407c4fa5c4777ad0fc7e29824be2dda2353c5a8df3c3849e75faafbdad5",
+      "wasmBytes": 35333,
+      "cpu": {
+        "id": "ice/ice-spikes",
+        "parameters": {},
+        "frames": 91,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 10.998135164835091,
+        "memoryBytes": 2097152,
+        "wasmBytes": 35333
+      },
+      "editedCpu": {
+        "id": "ice/ice-spikes",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 91,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 11.662440659340653,
+        "memoryBytes": 2097152,
+        "wasmBytes": 35333
+      },
+      "gpu": {
+        "samples": 95,
+        "maxChannelError": 0,
+        "firstFrameMs": 91.39999985694885,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "ice/ice-shatter",
+      "bytes": 67656,
+      "sha256": "b6c74aae8b596ff584cb07d172c5290efb8b7d5ed650aa3baf393a861584d8ed",
+      "duration": 2.833333333333333,
+      "loop": false,
+      "canvas": [
+        240,
+        128
+      ],
+      "origin": [
+        76,
+        98
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "696dbbedbb28a1b39e19c7fb7bc1333ae9693a50f1c2bdbdeb49362d3f3d3bb4",
+      "wasmBytes": 37405,
+      "cpu": {
+        "id": "ice/ice-shatter",
+        "parameters": {},
+        "frames": 85,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 10.161322352941095,
+        "memoryBytes": 4194304,
+        "wasmBytes": 37405
+      },
+      "editedCpu": {
+        "id": "ice/ice-shatter",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 85,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 11.826863529411767,
+        "memoryBytes": 4194304,
+        "wasmBytes": 37405
+      },
+      "gpu": {
+        "samples": 89,
+        "maxChannelError": 0,
+        "firstFrameMs": 89.59999990463257,
+        "linearMemoryBytes": [
+          2097152,
+          4194304
+        ]
+      }
+    },
+    {
+      "id": "ice/icicle-fall",
+      "bytes": 63356,
+      "sha256": "90f946109434d4f77b158464f3fb15171881ef20630a21091c4f036e613738aa",
+      "duration": 2.6333333333333333,
+      "loop": false,
+      "canvas": [
+        168,
+        136
+      ],
+      "origin": [
+        84,
+        108
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "29c92b67d0f09b11df5e7163984c8491e9ed1a4d328b86154f1be0861ad666bb",
+      "wasmBytes": 34181,
+      "cpu": {
+        "id": "ice/icicle-fall",
+        "parameters": {},
+        "frames": 79,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 3.842720253164575,
+        "memoryBytes": 2097152,
+        "wasmBytes": 34181
+      },
+      "editedCpu": {
+        "id": "ice/icicle-fall",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 79,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 4.6578924050632455,
+        "memoryBytes": 2097152,
+        "wasmBytes": 34181
+      },
+      "gpu": {
+        "samples": 83,
+        "maxChannelError": 0,
+        "firstFrameMs": 92,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "ice/snowflake-burst",
+      "bytes": 48968,
+      "sha256": "7f18908151e1559029f61b66362e99fc87a59a75e5ea7679dfcf210f8191d39d",
+      "duration": 3.2333333333333334,
+      "loop": false,
+      "canvas": [
+        156,
+        136
+      ],
+      "origin": [
+        78,
+        114
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "ce4a98cbc6ad4404a1f7b29e872fd488ff112564654310b83017891225fcd760",
+      "wasmBytes": 23403,
+      "cpu": {
+        "id": "ice/snowflake-burst",
+        "parameters": {},
+        "frames": 97,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 4.391947422680365,
+        "memoryBytes": 2097152,
+        "wasmBytes": 23403
+      },
+      "editedCpu": {
+        "id": "ice/snowflake-burst",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 97,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 4.088398969072363,
+        "memoryBytes": 2097152,
+        "wasmBytes": 23403
+      },
+      "gpu": {
+        "samples": 101,
+        "maxChannelError": 0,
+        "firstFrameMs": 86.5,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "ice/ice-crystal",
+      "bytes": 39320,
+      "sha256": "bb7b552252b14acb26d8c417a601b3d15f436bede412cb1cf636d16cba1f7d4b",
+      "duration": 3,
+      "loop": true,
+      "canvas": [
+        112,
+        130
+      ],
+      "origin": [
+        56,
+        114
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "3065af73b6691d8d451da01435da32aa96b8808193aeaf117209802e63c68a4d",
+      "wasmBytes": 16246,
+      "cpu": {
+        "id": "ice/ice-crystal",
+        "parameters": {},
+        "frames": 90,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 2.53912888888895,
+        "memoryBytes": 2097152,
+        "wasmBytes": 16246
+      },
+      "editedCpu": {
+        "id": "ice/ice-crystal",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 90,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 2.380798888888886,
+        "memoryBytes": 2097152,
+        "wasmBytes": 16246
+      },
+      "gpu": {
+        "samples": 96,
+        "maxChannelError": 0,
+        "firstFrameMs": 89.20000004768372,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "ice/ice-lance",
+      "bytes": 37808,
+      "sha256": "601513744ed4d831de7d33093f3ce21269b8db58defe272afc8ca18eaec1de7a",
+      "duration": 0.8,
+      "loop": true,
+      "canvas": [
+        208,
+        80
+      ],
+      "origin": [
+        170,
+        40
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "1de49309594940cfb689d09b9ae3d1e4ee5a2d17927b52104a72583475c9015b",
+      "wasmBytes": 15114,
+      "cpu": {
+        "id": "ice/ice-lance",
+        "parameters": {},
+        "frames": 24,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 4.080170833333265,
+        "memoryBytes": 2097152,
+        "wasmBytes": 15114
+      },
+      "editedCpu": {
+        "id": "ice/ice-lance",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 24,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 3.798987500000218,
+        "memoryBytes": 2097152,
+        "wasmBytes": 15114
+      },
+      "gpu": {
+        "samples": 30,
+        "maxChannelError": 0,
+        "firstFrameMs": 85.10000014305115,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "ice/frost-breath",
+      "bytes": 40772,
+      "sha256": "e69cf19bff33cedd945810e6db79883b43953364da629f3903c0709efee1e1be",
+      "duration": 1.2,
+      "loop": true,
+      "canvas": [
+        200,
+        120
+      ],
+      "origin": [
+        20,
+        58
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "6603095141e67502c72a247f93dd281e7695c565cf5b6b3c74da31cf5e20935a",
+      "wasmBytes": 17321,
+      "cpu": {
+        "id": "ice/frost-breath",
+        "parameters": {},
+        "frames": 36,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 14.479566666666718,
+        "memoryBytes": 2097152,
+        "wasmBytes": 17321
+      },
+      "editedCpu": {
+        "id": "ice/frost-breath",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 36,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 12.2276611111113,
+        "memoryBytes": 2097152,
+        "wasmBytes": 17321
+      },
+      "gpu": {
+        "samples": 42,
+        "maxChannelError": 0,
+        "firstFrameMs": 173.79999995231628,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "ice/blizzard-vortex",
+      "bytes": 36776,
+      "sha256": "9efc88b4cc7c7e1c75de3bfd8fc37dda79f419f4f098de5b3ab7ab1c673f6b41",
+      "duration": 2,
+      "loop": true,
+      "canvas": [
+        144,
+        164
+      ],
+      "origin": [
+        72,
+        142
+      ],
+      "mode": "effect",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "c0d496b8de428b647e57a11d68889a1b43679114f07cf1bab239c4aa7eae9588",
+      "wasmBytes": 14334,
+      "cpu": {
+        "id": "ice/blizzard-vortex",
+        "parameters": {},
+        "frames": 60,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 7.406106666666619,
+        "memoryBytes": 2097152,
+        "wasmBytes": 14334
+      },
+      "editedCpu": {
+        "id": "ice/blizzard-vortex",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 60,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 6.702580000000004,
+        "memoryBytes": 2097152,
+        "wasmBytes": 14334
+      },
+      "gpu": {
+        "samples": 66,
+        "maxChannelError": 0,
+        "firstFrameMs": 89.5,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "actors/ice-caster",
+      "bytes": 27360,
+      "sha256": "43bfe69ef5d75e8454eb5c6ac22b27c6ea8723e6eeae6e53f57e842101543811",
+      "duration": 2,
+      "loop": true,
+      "canvas": [
+        80,
+        88
+      ],
+      "origin": [
+        40,
+        76
+      ],
+      "mode": "standalone-subject",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "42904f8a91a2968a0f7f8b7f35ce8839c5d6f6d4d066204e44646282ef50ac88",
+      "wasmBytes": 7479,
+      "gpu": {
+        "samples": 66,
+        "maxChannelError": 0,
+        "firstFrameMs": 93.59999990463257,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "actors/training-dummy",
+      "bytes": 29352,
+      "sha256": "1f4afd05acffee412a0bbbbfdc9cff144cdf7c498525ef219e4774fa7ef8d875",
+      "duration": 2,
+      "loop": true,
+      "canvas": [
+        80,
+        88
+      ],
+      "origin": [
+        40,
+        76
+      ],
+      "mode": "standalone-subject",
+      "imageResources": 0,
+      "tracks": 0,
+      "programSha256": "35d2268578821e7e98f68091221dc884ec4d4cf7e842ac9b6706b71eb770d8ea",
+      "wasmBytes": 8882,
+      "gpu": {
+        "samples": 66,
+        "maxChannelError": 0,
+        "firstFrameMs": 86.90000009536743,
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    }
+  ],
+  "retainedPreviousBinaries": [
+    {
+      "id": "fire/campfire",
+      "sha256": "c5a328bee729b03651b366a76078e47489f838d85f9ca5957e2e97deee7185f0",
+      "bytes": 47276
+    },
+    {
+      "id": "fire/torch",
+      "sha256": "fbd7f795d34337af392ab1015caf229744295ef46c31b76155cc40892666bd2a",
+      "bytes": 42980
+    },
+    {
+      "id": "fire/candle",
+      "sha256": "4fc15ec723c77ee816959a47dd2b60c1dca294ae9848b74d2b5100db56b01f16",
+      "bytes": 38140
+    },
+    {
+      "id": "fire/brazier",
+      "sha256": "dc7cf616859cb910684fd1c0b742188ce50314edac6c6bf843856999acd20db8",
+      "bytes": 46416
+    },
+    {
+      "id": "fire/spirit-flame",
+      "sha256": "18e717baca2a2c8a436653f9807625db1a73ac60989bcc46cff053a7d54925d0",
+      "bytes": 34324
+    },
+    {
+      "id": "fire/fireball",
+      "sha256": "5b598419b4862f642cf7eea32449fae7dcdf9bb0951b504c9eab40d3235008b7",
+      "bytes": 43016
+    },
+    {
+      "id": "fire/fire-breath",
+      "sha256": "41351d46c47b1dba13900b366e961869a2da96c7e2a31d3365364bb9850f1e86",
+      "bytes": 41420
+    },
+    {
+      "id": "fire/flamethrower",
+      "sha256": "61baee5680c9b6ba50bb62142dce428294b8f9c011c7931de658d6d31c5e6cbb",
+      "bytes": 42772
+    },
+    {
+      "id": "fire/fire-tornado",
+      "sha256": "022ec5b690b9f90dba01410c1eb2bb2a192f34dc00ee7ab2e5d16ba3ab2a0339",
+      "bytes": 38712
+    },
+    {
+      "id": "fire/fire-ring",
+      "sha256": "1570915725e7ab7fcdde2457200bb4f3136a546a4d7c28f2dbc5fe9e3ede0bf0",
+      "bytes": 90096
+    },
+    {
+      "id": "fire/flame-pillar",
+      "sha256": "d2b14b73b4039fd0be2eb4e0c79bfe4b08eaa14a67039fa18c284e8dd702436d",
+      "bytes": 54128
+    },
+    {
+      "id": "fire/meteor",
+      "sha256": "66116c4d22a2cf831dc4e2e80fa5d06abedd938003ea7ff65681aa0fff1fe2f8",
+      "bytes": 55008
+    },
+    {
+      "id": "weather/rain",
+      "sha256": "25690f6efc3362e1305dae05b9aa5c6095a3dafca158d181ad07ee5dcbf21a3f",
+      "bytes": 42776
+    },
+    {
+      "id": "weather/snow",
+      "sha256": "d3a282eba89ddb40a232490c502efb3f66060ca35b6cfe3ad852114c2cee7c0e",
+      "bytes": 32032
+    },
+    {
+      "id": "weather/blizzard",
+      "sha256": "05936a7a86edcfcfb58471417a67db7939ade186bb36399bab860d9b79bdef7e",
+      "bytes": 39776
+    },
+    {
+      "id": "weather/storm",
+      "sha256": "6b9053489ece747e08ee465d4edd79f72cd71b4d210c3cce68a3b01a14201750",
+      "bytes": 57460
+    },
+    {
+      "id": "weather/fog",
+      "sha256": "1ea061f4a4cac5c859f4ad5d0a17c2bdaaf1251ead76db9d069caa8288780081",
+      "bytes": 37740
+    },
+    {
+      "id": "weather/clouds",
+      "sha256": "a60e9f92af3962e7b6ae6e54a5bf422f5b37f90872b6754504992ae4b4cda30b",
+      "bytes": 31484
+    },
+    {
+      "id": "weather/aurora",
+      "sha256": "aae8cfa0b9b8ddb89f21d609f71ad29447af0ee8fd697e3004e1cf36a31eb4dc",
+      "bytes": 43176
+    },
+    {
+      "id": "weather/shooting-stars",
+      "sha256": "82a453ab016a2f8959149a178ea3b85ab35e2457615dd6a86b77bdbfaba81203",
+      "bytes": 33360
+    },
+    {
+      "id": "weather/god-rays",
+      "sha256": "fa3669c48c24015f54e7741678cb65e5a993fd495fecf42f62b4ab04d0062bbc",
+      "bytes": 31008
+    },
+    {
+      "id": "weather/fireflies",
+      "sha256": "33008baef99adc2eab99e701f102555de8fd097cf2e23b2c5469ce597dacee58",
+      "bytes": 33632
+    },
+    {
+      "id": "weather/cherry-blossoms",
+      "sha256": "002feb3de1f0b1c7c6f255b741cc460d063674228bee2ef778ca891010704000",
+      "bytes": 30980
+    },
+    {
+      "id": "weather/falling-leaves",
+      "sha256": "00bd78b29d1a725acd1ce3c4d174c191a2e90af3bbace37012586f158183fd13",
+      "bytes": 31960
+    },
+    {
+      "id": "ui/damage-number",
+      "sha256": "95b9639da9ac7798006035c994f1e9ec72520c1d69fead9dc156d5cead801731",
+      "bytes": 28548
+    },
+    {
+      "id": "transitions/burn-away",
+      "sha256": "a8951af2d88b743c9fac3f046b1fe95e768bc2916116b4c832bc9d05dda6c296",
+      "bytes": 232724
+    },
+    {
+      "id": "moves/fireball-throw",
+      "sha256": "40c99360aec4685414a5060e1e7570ea6f60ed2c04d8c1c9303547c966b47672",
+      "bytes": 104132
+    },
+    {
+      "id": "explosions/firework-burst",
+      "sha256": "0b721c6b0f32c4c886daaf6e96ba066310f91cf716d13cf0c31fe8b032d30d81",
+      "bytes": 145260
+    },
+    {
+      "id": "water/fountain",
+      "sha256": "05c09feab8e0be3b27e7c9d767d4b3d0e03aee2f7b8de3d98b8949de1f92d07a",
+      "bytes": 81500
+    },
+    {
+      "id": "lightning/lightning-strike",
+      "sha256": "23fdcda0391290df90e2bd5bd5182f01949d1a30e40fc69555c283339ebbc71f",
+      "bytes": 29908
+    },
+    {
+      "id": "scifi/force-field",
+      "sha256": "705db064730199ce72115e76a4560aaed26fdbb9c3128654c6e3f3f6e75eab7c",
+      "bytes": 34800
+    },
+    {
+      "id": "impacts/parry",
+      "sha256": "d227ea47a5cf783435268ad31f2b24c761f459fd43b79a351f730e9fbe53f58a",
+      "bytes": 36256
+    },
+    {
+      "id": "projectiles/laser-bolt",
+      "sha256": "e05f3a6deea29df4863651813ec0e6cac1d197b673aa39cfb05594ac2cd810a5",
+      "bytes": 29528
+    },
+    {
+      "id": "spawn/respawn-beam",
+      "sha256": "a7c987d01d5918f926491eb201f1bbc6d582746ce1ab7a779ab3bdb8c0615ef2",
+      "bytes": 22812
+    },
+    {
+      "id": "arcane/rune-circle",
+      "sha256": "2c28d3120afe1f455fdf74fb9a1dd0cc0f850583613a7c1ee51a81d6ea604a19",
+      "bytes": 33832
+    },
+    {
+      "id": "holy/heal",
+      "sha256": "8a172aeaf0b4fe3066f2e670670693a90a95eb59b4d7094c89e2e297d214bc86",
+      "bytes": 20952
+    },
+    {
+      "id": "shadow/black-hole",
+      "sha256": "14dfe2bab9881e3a18d40238c497642a32db03b177e09cd1f0981776e61f5b9e",
+      "bytes": 65976
+    },
+    {
+      "id": "status/poisoned",
+      "sha256": "197e3907bde79d186577e025b603a452801e97bbf85432451ba2ac073a83bf75",
+      "bytes": 64556
+    },
+    {
+      "id": "nature/leaf-storm",
+      "sha256": "329b10e581706e068f27eff5900a8aa46974026f1ba07007e4b5c7fc6c4a9205",
+      "bytes": 112876
+    },
+    {
+      "id": "pickups/coin-spin",
+      "sha256": "763bcdc8603b953bd5f18f686447f029709ecb258766d6f6ce5bbfed39b85b40",
+      "bytes": 12836
+    },
+    {
+      "id": "critters/butterfly",
+      "sha256": "18677863229eef9980cffbea5963d265283a986af1ce187eeceb707214020cb0",
+      "bytes": 31068
+    }
+  ]
+}

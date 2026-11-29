@@ -1,0 +1,1297 @@
+{
+  "status": "passed",
+  "qualifiedAt": "2026-11-29T00:23:31.596Z",
+  "scope": "12 native fire effects, 14 complete default/mode GPU timelines, edits, Gallery and standard independent Engine playback; no frozen HYA 0.2.2 production-corpus promotion",
+  "upstream": {
+    "repository": "https://github.com/patch-gg/pixelfx",
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "verifiedGitBlobs": 66
+  },
+  "production": {
+    "active": 41,
+    "sourceFaithfulNativeEffects": 24,
+    "nativeGeometryPrototypes": 17,
+    "pendingNativeMigration": 22,
+    "pendingCategories": [
+      "melee",
+      "ice"
+    ],
+    "unchangedWeatherBinaries": 12,
+    "unchangedPrototypeBinaries": 17,
+    "fireImageResources": 0,
+    "fireTracks": 0,
+    "representation": "compiled algorithm + parameters; no spritesheets, stored frame images or per-frame pixel geometry",
+    "zip": {
+      "entries": 86,
+      "bytes": 2166786,
+      "sha256": "5fdfd6d72afb07f966723a2093ff4f1eaeee659c69d801f3349bca9631b76f37"
+    }
+  },
+  "checks": {
+    "typecheck": "passed",
+    "build": "passed",
+    "unitTests": {
+      "passed": 173,
+      "failed": 0
+    },
+    "cpu": {
+      "frames": 2312,
+      "differentChannels": 0,
+      "defaultFrames": 1073,
+      "editedFrames": 1073,
+      "originalTipFrames": 48,
+      "pureRingFrames": 118,
+      "reports": [
+        {
+          "file": "cpu-report.json",
+          "frames": 1073,
+          "report": {
+            "startedAt": "2026-11-29T00:01:37.017Z",
+            "effects": [
+              {
+                "id": "fire/campfire",
+                "parameters": {},
+                "frames": 90,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 10.455054444444475,
+                "memoryBytes": 2097152,
+                "wasmBytes": 22079
+              },
+              {
+                "id": "fire/torch",
+                "parameters": {},
+                "frames": 60,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 3.90167499999997,
+                "memoryBytes": 2097152,
+                "wasmBytes": 18765
+              },
+              {
+                "id": "fire/candle",
+                "parameters": {},
+                "frames": 120,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 2.3590474999999667,
+                "memoryBytes": 2097152,
+                "wasmBytes": 15072
+              },
+              {
+                "id": "fire/brazier",
+                "parameters": {},
+                "frames": 90,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 8.212078888888856,
+                "memoryBytes": 2097152,
+                "wasmBytes": 21466
+              },
+              {
+                "id": "fire/spirit-flame",
+                "parameters": {},
+                "frames": 90,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 2.819390000000011,
+                "memoryBytes": 2097152,
+                "wasmBytes": 12504
+              },
+              {
+                "id": "fire/fireball",
+                "parameters": {},
+                "frames": 36,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 5.028022222222211,
+                "memoryBytes": 2097152,
+                "wasmBytes": 19003
+              },
+              {
+                "id": "fire/fire-breath",
+                "parameters": {},
+                "frames": 45,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 11.608791111111108,
+                "memoryBytes": 2097152,
+                "wasmBytes": 17798
+              },
+              {
+                "id": "fire/flamethrower",
+                "parameters": {},
+                "frames": 48,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 6.890470833333343,
+                "memoryBytes": 2097152,
+                "wasmBytes": 18666
+              },
+              {
+                "id": "fire/fire-tornado",
+                "parameters": {},
+                "frames": 60,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 8.027588333333249,
+                "memoryBytes": 2097152,
+                "wasmBytes": 15783
+              },
+              {
+                "id": "fire/fire-ring",
+                "parameters": {},
+                "frames": 132,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 9.06816287878782,
+                "memoryBytes": 4194304,
+                "wasmBytes": 53918
+              },
+              {
+                "id": "fire/flame-pillar",
+                "parameters": {},
+                "frames": 151,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 10.234380794702057,
+                "memoryBytes": 2097152,
+                "wasmBytes": 27221
+              },
+              {
+                "id": "fire/meteor",
+                "parameters": {},
+                "frames": 151,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 14.274651655629324,
+                "memoryBytes": 2097152,
+                "wasmBytes": 27853
+              }
+            ],
+            "status": "passed",
+            "finishedAt": "2026-11-29T00:01:54.488Z"
+          }
+        },
+        {
+          "file": "cpu-edited.json",
+          "frames": 1073,
+          "report": {
+            "startedAt": "2026-11-29T00:06:17.124Z",
+            "effects": [
+              {
+                "id": "fire/campfire",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 90,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 7.062886666666675,
+                "memoryBytes": 2097152,
+                "wasmBytes": 22079
+              },
+              {
+                "id": "fire/torch",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 60,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 5.971389999999967,
+                "memoryBytes": 2097152,
+                "wasmBytes": 18765
+              },
+              {
+                "id": "fire/candle",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 120,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 2.0384441666667157,
+                "memoryBytes": 2097152,
+                "wasmBytes": 15072
+              },
+              {
+                "id": "fire/brazier",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 90,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 6.649821111111103,
+                "memoryBytes": 2097152,
+                "wasmBytes": 21466
+              },
+              {
+                "id": "fire/spirit-flame",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 90,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 3.8728122222221826,
+                "memoryBytes": 2097152,
+                "wasmBytes": 12504
+              },
+              {
+                "id": "fire/fireball",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 36,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 5.345211111111035,
+                "memoryBytes": 2097152,
+                "wasmBytes": 19003
+              },
+              {
+                "id": "fire/fire-breath",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 45,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 8.524291111111092,
+                "memoryBytes": 2097152,
+                "wasmBytes": 17798
+              },
+              {
+                "id": "fire/flamethrower",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 48,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 5.401285416666686,
+                "memoryBytes": 2097152,
+                "wasmBytes": 18666
+              },
+              {
+                "id": "fire/fire-tornado",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 60,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 6.826493333333352,
+                "memoryBytes": 2097152,
+                "wasmBytes": 15783
+              },
+              {
+                "id": "fire/fire-ring",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 132,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 8.57448863636368,
+                "memoryBytes": 4194304,
+                "wasmBytes": 53918
+              },
+              {
+                "id": "fire/flame-pillar",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 151,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 11.517703973509972,
+                "memoryBytes": 2097152,
+                "wasmBytes": 27221
+              },
+              {
+                "id": "fire/meteor",
+                "parameters": {
+                  "seed": 73,
+                  "light": 0.65,
+                  "palette4": "#ff66bb"
+                },
+                "frames": 151,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 13.218517880794675,
+                "memoryBytes": 2097152,
+                "wasmBytes": 27853
+              }
+            ],
+            "status": "passed",
+            "finishedAt": "2026-11-29T00:06:32.651Z"
+          }
+        },
+        {
+          "file": "cpu-original-tip.json",
+          "frames": 48,
+          "report": {
+            "startedAt": "2026-11-29T00:08:46.682Z",
+            "effects": [
+              {
+                "id": "fire/flamethrower",
+                "parameters": {
+                  "tipBlend": 0
+                },
+                "frames": 48,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 10.214687500000062,
+                "memoryBytes": 2097152,
+                "wasmBytes": 18666
+              }
+            ],
+            "status": "passed",
+            "finishedAt": "2026-11-29T00:08:47.752Z"
+          }
+        },
+        {
+          "file": "cpu-pure-ring.json",
+          "frames": 118,
+          "report": {
+            "startedAt": "2026-11-29T00:08:50.428Z",
+            "effects": [
+              {
+                "id": "fire/fire-ring",
+                "parameters": {
+                  "performance": false
+                },
+                "frames": 118,
+                "differentChannels": 0,
+                "maxChannelError": 0,
+                "firstDifference": null,
+                "meanRuntimeMs": 11.423755932203385,
+                "memoryBytes": 2097152,
+                "wasmBytes": 53918
+              }
+            ],
+            "status": "passed",
+            "finishedAt": "2026-11-29T00:08:53.001Z"
+          }
+        }
+      ]
+    },
+    "gpu": {
+      "status": "passed",
+      "qualified": true,
+      "fullTimelines": 14,
+      "fullTimelineFrames": 1239,
+      "editedFrameSamples": 48,
+      "loopWrapSamples": 19,
+      "totalSamples": 1306,
+      "maxChannelError": 1,
+      "maxFrameMeanError": 0.00009077705156136529,
+      "crossPlatformChannels": 0,
+      "browser": "158.0.8127.37",
+      "startedAt": "2026-11-29T00:16:28.531Z",
+      "finishedAt": "2026-11-29T00:19:40.533Z",
+      "report": "fire-native-gpu-acceptance.json"
+    },
+    "browser": {
+      "status": "passed",
+      "groups": 18,
+      "effects": 41,
+      "fireColdRoundTrips": 12,
+      "fireIndependentGameTwins": 12,
+      "weatherRegressionTwins": 12,
+      "workersAfterGeometrySwitch": 0,
+      "report": "native-acceptance.json"
+    },
+    "paths": {
+      "status": "passed",
+      "scenarios": [
+        "workspace-root",
+        "workspace-subdirectory",
+        "built-subdirectory",
+        "example-entry",
+        "live-server-package"
+      ],
+      "report": "native-path-acceptance.json"
+    },
+    "engine": {
+      "changedInThisMigration": false,
+      "previousQualification": "weather-native-acceptance.json",
+      "previousRootTestPasses": 3102,
+      "previousTypecheckAndBuild": "passed",
+      "previousApiAndBoundaries": "passed",
+      "allQualifiedSourceHashesUnchanged": true,
+      "sourceHashes": {
+        "animation-spec/src/types.ts": "ae303c0bbf81b6a906a20481e8568c3399350fe37c695efc65a55c042bd72b06",
+        "animation-spec/src/index.ts": "45ef738cd892ce7572f66505e08826d14b6d303344226a790394eeb7dab51482",
+        "animation-spec/src/validation.ts": "b66be812e05ff68eee3d9a72f621349dd19316e554955cf0d7a751031d7a9764",
+        "extensions/src/animation/AnimationVisual2D.ts": "f56a6c29fc24ffec4f9324f0c3afb60653715771330c64e58c06c5ac93b26643",
+        "extensions/src/animation/Animation2DRuntime.ts": "898809cb806182d3659339c46dc94e13d86b2299587e49b94c304474a3d969da",
+        "extensions/src/animation/Animation2DComponent.ts": "8e3309421f5bd32c2b79cfa3f001919477c3b716b7c8b7919e4cef53f92ddb0a",
+        "extensions/src/animation/Animation2DRenderSystem.ts": "88364633e2b9bfcb6e0837ec8fd553e29d3ecdac1dd528b22726b1a02a350bee",
+        "animation-spec/src/procedural-raster.ts": "d6329eb24e37aaaed7265871532ec36d60f57c29f2e9efd410ec463901337d0b",
+        "animation-spec/test/procedural-raster.test.mjs": "3b18267a16f1032dd666c8030360128d47db2a780c53b20f2512c7ab7a319c9c",
+        "extensions/src/animation/AnimationProceduralRaster.ts": "3dc782f44f17e234a738d9dc627f6468ebdaa7be587b5e3cb7261de8ca603358",
+        "extensions/src/animation/AnimationProceduralRasterWorker.ts": "af5d89da3fab38395f0ce47f95ff6332d60f700c681b3f9d4c82e1171511efc0",
+        "extensions/test/helpers/procedural-sample.mjs": "da5916ba96933d2f82b124934226ad81dcbbdd5b007060209151549cf9e202d7",
+        "extensions/test/procedural-raster.test.mjs": "ae3f989770a820001837cae8ee690592d9f23f2c812f0684424f9c3d8ac2ba17",
+        "review/api/procedural-raster-v1.md": "462b85690c759923400e65001da504c1379e90ff91a388b7c034f1640e0c53a9",
+        "config/hya-022-contract.json": "ba228953c2b89fe8cad4baa6a6c1bc5c2e2be0c6135b392689692c1ad1d04f81",
+        "review/baselines/api-surface.json": "46d91fd094e0f17d477cabd631f18145e024d5c8bcdb6b498f1ccc440a651303"
+      }
+    }
+  },
+  "runtime": {
+    "backend": "CPU WASM in instance-owned bounded Worker; one live WebGPU RGBA texture",
+    "frameRate": 30,
+    "simulationHz": 120,
+    "actorPoseHz": 12,
+    "poseCache": "32 original first-write pose INPUT records; native IK, depth rasterization, shading and outlines run at requested time; no pose pictures or mesh snapshots",
+    "memory": "2 MiB linear memory for effects, 4 MiB for full fire-ring actor; excludes JS/Worker/GPU",
+    "performanceQualification": "Timing recorded during correctness QA with concurrent jobs, not an exclusive benchmark or FPS guarantee",
+    "oneShotClock": "One source final frame is held for a complete 1/30 second interval; internal event/simulation times unchanged",
+    "viewports": "Fixed viewport includes the original art bounds and maximum authored height/radius/reach padding; reference uses the same world-space bounds",
+    "gameFix": "Second instance offset scales with canvas width; narrow candle/torch viewports keep it visible; first-frame readiness observed before comparing"
+  },
+  "license": "MIT notices and AssemblyScript Apache-2.0 LICENSE/NOTICE in each HYA and ZIP; fire-ring also includes rehan-remade/Hollow Crown copyright and attribution",
+  "compilerManifest": "../native/fire/manifest.json",
+  "effects": [
+    {
+      "id": "fire/campfire",
+      "name": "余烬篝火",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/campfire.hya",
+      "thumbnail": "fire/campfire.svg",
+      "bytes": 47276,
+      "sha256": "c5a328bee729b03651b366a76078e47489f838d85f9ca5957e2e97deee7185f0",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 3,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "66f15006ce905af8d0753b2c807c4cf01a3673f009a5073e6fd5efa04b465950",
+      "cpu": {
+        "id": "fire/campfire",
+        "parameters": {},
+        "frames": 90,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 10.455054444444475,
+        "memoryBytes": 2097152,
+        "wasmBytes": 22079
+      },
+      "editedCpu": {
+        "id": "fire/campfire",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 90,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 7.062886666666675,
+        "memoryBytes": 2097152,
+        "wasmBytes": 22079
+      },
+      "gpu": {
+        "frames": 90,
+        "maxChannelError": 1,
+        "maxFrameMeanError": 0.00009077705156136529,
+        "loopSamples": 1,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 655.4000000953674,
+        "workerCpuMs": {
+          "median": 4.400000095367432,
+          "p95": 7,
+          "maximum": 8.200000047683716
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/torch",
+      "name": "壁挂火炬",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/torch.hya",
+      "thumbnail": "fire/torch.svg",
+      "bytes": 42980,
+      "sha256": "fbd7f795d34337af392ab1015caf229744295ef46c31b76155cc40892666bd2a",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 2,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "f7376497a5bc307d3149eb4929647e76f4ae4208ced06c9eabd89f2111dd7078",
+      "cpu": {
+        "id": "fire/torch",
+        "parameters": {},
+        "frames": 60,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 3.90167499999997,
+        "memoryBytes": 2097152,
+        "wasmBytes": 18765
+      },
+      "editedCpu": {
+        "id": "fire/torch",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 60,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 5.971389999999967,
+        "memoryBytes": 2097152,
+        "wasmBytes": 18765
+      },
+      "gpu": {
+        "frames": 60,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 1,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 102.70000004768372,
+        "workerCpuMs": {
+          "median": 3.299999952316284,
+          "p95": 6.400000095367432,
+          "maximum": 10.099999904632568
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/candle",
+      "name": "摇曳烛火",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/candle.hya",
+      "thumbnail": "fire/candle.svg",
+      "bytes": 38140,
+      "sha256": "4fc15ec723c77ee816959a47dd2b60c1dca294ae9848b74d2b5100db56b01f16",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 4,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "f0a5d094bb6d4733bab0a3541f53120c5deb88fa9feeda14f2e15082b7104229",
+      "cpu": {
+        "id": "fire/candle",
+        "parameters": {},
+        "frames": 120,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 2.3590474999999667,
+        "memoryBytes": 2097152,
+        "wasmBytes": 15072
+      },
+      "editedCpu": {
+        "id": "fire/candle",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 120,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 2.0384441666667157,
+        "memoryBytes": 2097152,
+        "wasmBytes": 15072
+      },
+      "gpu": {
+        "frames": 120,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 1,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 91.5,
+        "workerCpuMs": {
+          "median": 0.9000000953674316,
+          "p95": 1.2999999523162842,
+          "maximum": 2.700000047683716
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/brazier",
+      "name": "铸铁火盆",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/brazier.hya",
+      "thumbnail": "fire/brazier.svg",
+      "bytes": 46416,
+      "sha256": "dc7cf616859cb910684fd1c0b742188ce50314edac6c6bf843856999acd20db8",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 3,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "77cfd377154ca07b0796c2720b259c6c1cc9207dd2b1f1c37e77b5b979127b12",
+      "cpu": {
+        "id": "fire/brazier",
+        "parameters": {},
+        "frames": 90,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 8.212078888888856,
+        "memoryBytes": 2097152,
+        "wasmBytes": 21466
+      },
+      "editedCpu": {
+        "id": "fire/brazier",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 90,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 6.649821111111103,
+        "memoryBytes": 2097152,
+        "wasmBytes": 21466
+      },
+      "gpu": {
+        "frames": 90,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 1,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 88.70000004768372,
+        "workerCpuMs": {
+          "median": 4.099999904632568,
+          "p95": 5.5,
+          "maximum": 9.099999904632568
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/spirit-flame",
+      "name": "幽蓝灵焰",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/spirit-flame.hya",
+      "thumbnail": "fire/spirit-flame.svg",
+      "bytes": 34324,
+      "sha256": "18e717baca2a2c8a436653f9807625db1a73ac60989bcc46cff053a7d54925d0",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 3,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "f0d02e7b32f903370d37341353becb1ca992b9cf0aebc4a6e6eba9b298235d29",
+      "cpu": {
+        "id": "fire/spirit-flame",
+        "parameters": {},
+        "frames": 90,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 2.819390000000011,
+        "memoryBytes": 2097152,
+        "wasmBytes": 12504
+      },
+      "editedCpu": {
+        "id": "fire/spirit-flame",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 90,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 3.8728122222221826,
+        "memoryBytes": 2097152,
+        "wasmBytes": 12504
+      },
+      "gpu": {
+        "frames": 90,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 1,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 84.89999985694885,
+        "workerCpuMs": {
+          "median": 2.200000047683716,
+          "p95": 4.299999952316284,
+          "maximum": 8.100000143051147
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/fireball",
+      "name": "流焰火球",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/fireball.hya",
+      "thumbnail": "fire/fireball.svg",
+      "bytes": 43016,
+      "sha256": "5b598419b4862f642cf7eea32449fae7dcdf9bb0951b504c9eab40d3235008b7",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 1.2,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "d68eb43b06037f9b0405a7a6a18031ea6b0e0c706fafcb8254626b6463661ef4",
+      "cpu": {
+        "id": "fire/fireball",
+        "parameters": {},
+        "frames": 36,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 5.028022222222211,
+        "memoryBytes": 2097152,
+        "wasmBytes": 19003
+      },
+      "editedCpu": {
+        "id": "fire/fireball",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 36,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 5.345211111111035,
+        "memoryBytes": 2097152,
+        "wasmBytes": 19003
+      },
+      "gpu": {
+        "frames": 36,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 1,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 86.20000004768372,
+        "workerCpuMs": {
+          "median": 2.5999999046325684,
+          "p95": 5.099999904632568,
+          "maximum": 8
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/fire-breath",
+      "name": "龙息吐焰",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/fire-breath.hya",
+      "thumbnail": "fire/fire-breath.svg",
+      "bytes": 41420,
+      "sha256": "41351d46c47b1dba13900b366e961869a2da96c7e2a31d3365364bb9850f1e86",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 1.5,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "c11e1a68b4854eed8239cba3ee7ff632231713c29273660e8ef94ec882724080",
+      "cpu": {
+        "id": "fire/fire-breath",
+        "parameters": {},
+        "frames": 45,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 11.608791111111108,
+        "memoryBytes": 2097152,
+        "wasmBytes": 17798
+      },
+      "editedCpu": {
+        "id": "fire/fire-breath",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 45,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 8.524291111111092,
+        "memoryBytes": 2097152,
+        "wasmBytes": 17798
+      },
+      "gpu": {
+        "frames": 45,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 1,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 94.20000004768372,
+        "workerCpuMs": {
+          "median": 6.699999809265137,
+          "p95": 9.700000047683716,
+          "maximum": 11.099999904632568
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/flamethrower",
+      "name": "炽流喷火器",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/flamethrower.hya",
+      "thumbnail": "fire/flamethrower.svg",
+      "bytes": 42772,
+      "sha256": "61baee5680c9b6ba50bb62142dce428294b8f9c011c7931de658d6d31c5e6cbb",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native-refined",
+      "duration": 1.6,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "f2d2d86cc9226398f768e1df95f5d3d21a946efdf68362a82f8d176f5e3a1d02",
+      "cpu": {
+        "id": "fire/flamethrower",
+        "parameters": {},
+        "frames": 48,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 6.890470833333343,
+        "memoryBytes": 2097152,
+        "wasmBytes": 18666
+      },
+      "editedCpu": {
+        "id": "fire/flamethrower",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 48,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 5.401285416666686,
+        "memoryBytes": 2097152,
+        "wasmBytes": 18666
+      },
+      "gpu": {
+        "frames": 48,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 1,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 86.5,
+        "workerCpuMs": {
+          "median": 5.1000001430511475,
+          "p95": 5.900000095367432,
+          "maximum": 7.300000190734863
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/fire-tornado",
+      "name": "烈焰龙卷",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/fire-tornado.hya",
+      "thumbnail": "fire/fire-tornado.svg",
+      "bytes": 38712,
+      "sha256": "022ec5b690b9f90dba01410c1eb2bb2a192f34dc00ee7ab2e5d16ba3ab2a0339",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 2,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "5cfcf50eaf407b595058b46ed14eb53dd45f1aa1fc7bd15a2fe51a89325004cd",
+      "cpu": {
+        "id": "fire/fire-tornado",
+        "parameters": {},
+        "frames": 60,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 8.027588333333249,
+        "memoryBytes": 2097152,
+        "wasmBytes": 15783
+      },
+      "editedCpu": {
+        "id": "fire/fire-tornado",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 60,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 6.826493333333352,
+        "memoryBytes": 2097152,
+        "wasmBytes": 15783
+      },
+      "gpu": {
+        "frames": 60,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 1,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 90.69999980926514,
+        "workerCpuMs": {
+          "median": 5.900000095367432,
+          "p95": 7.900000095367432,
+          "maximum": 8.400000095367432
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/fire-ring",
+      "name": "焚地火环",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/fire-ring.hya",
+      "thumbnail": "fire/fire-ring.svg",
+      "bytes": 90096,
+      "sha256": "1570915725e7ab7fcdde2457200bb4f3136a546a4d7c28f2dbc5fe9e3ede0bf0",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 4.3999999999999995,
+      "loop": false,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [
+        {
+          "time": 0,
+          "type": "charge",
+          "label": "蓄力"
+        },
+        {
+          "time": 0.3333333333333333,
+          "type": "release",
+          "label": "施放"
+        },
+        {
+          "time": 0.6666666666666666,
+          "type": "hit",
+          "label": "命中停顿",
+          "duration": 0.1
+        },
+        {
+          "time": 1.0666666666666667,
+          "type": "hit",
+          "label": "火环反馈"
+        },
+        {
+          "time": 3.966666666666667,
+          "type": "hit",
+          "label": "火环反馈"
+        }
+      ],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "d74793b22b7e9bf8970342809d92ef0f775953b8ad03efd9245dc4e1c8f00da4",
+      "cpu": {
+        "id": "fire/fire-ring",
+        "parameters": {},
+        "frames": 132,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 9.06816287878782,
+        "memoryBytes": 4194304,
+        "wasmBytes": 53918
+      },
+      "editedCpu": {
+        "id": "fire/fire-ring",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 132,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 8.57448863636368,
+        "memoryBytes": 4194304,
+        "wasmBytes": 53918
+      },
+      "gpu": {
+        "frames": 132,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 126.29999995231628,
+        "workerCpuMs": {
+          "median": 7.700000047683716,
+          "p95": 10.899999856948853,
+          "maximum": 12.299999952316284
+        },
+        "linearMemoryBytes": [
+          4194304
+        ]
+      }
+    },
+    {
+      "id": "fire/flame-pillar",
+      "name": "裂地炎柱",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/flame-pillar.hya",
+      "thumbnail": "fire/flame-pillar.svg",
+      "bytes": 54128,
+      "sha256": "d2b14b73b4039fd0be2eb4e0c79bfe4b08eaa14a67039fa18c284e8dd702436d",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 5.033333333333333,
+      "loop": false,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [
+        {
+          "time": 0.55,
+          "type": "erupt",
+          "label": "喷发"
+        },
+        {
+          "time": 1.95,
+          "type": "collapse",
+          "label": "收束"
+        }
+      ],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "41c5942a6f80ec78dc046bf512dd7450bc5b6397842735eb63e3fb09f861e60d",
+      "cpu": {
+        "id": "fire/flame-pillar",
+        "parameters": {},
+        "frames": 151,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 10.234380794702057,
+        "memoryBytes": 2097152,
+        "wasmBytes": 27221
+      },
+      "editedCpu": {
+        "id": "fire/flame-pillar",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 151,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 11.517703973509972,
+        "memoryBytes": 2097152,
+        "wasmBytes": 27221
+      },
+      "gpu": {
+        "frames": 151,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 93.5,
+        "workerCpuMs": {
+          "median": 10.200000047683716,
+          "p95": 17,
+          "maximum": 18.700000047683716
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "fire/meteor",
+      "name": "陨火坠击",
+      "category": "fire",
+      "batch": 1,
+      "file": "fire/meteor.hya",
+      "thumbnail": "fire/meteor.svg",
+      "bytes": 55008,
+      "sha256": "66116c4d22a2cf831dc4e2e80fa5d06abedd938003ea7ff65681aa0fff1fe2f8",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 5.033333333333333,
+      "loop": false,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [
+        {
+          "time": 0.62,
+          "type": "hit",
+          "label": "撞击"
+        }
+      ],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "440396c37e8cdc13bc6a2487fd8b5cf64cc3b9f4ea8a2d4ed11fd6540e982eef",
+      "cpu": {
+        "id": "fire/meteor",
+        "parameters": {},
+        "frames": 151,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 14.274651655629324,
+        "memoryBytes": 2097152,
+        "wasmBytes": 27853
+      },
+      "editedCpu": {
+        "id": "fire/meteor",
+        "parameters": {
+          "seed": 73,
+          "light": 0.65,
+          "palette4": "#ff66bb"
+        },
+        "frames": 151,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 13.218517880794675,
+        "memoryBytes": 2097152,
+        "wasmBytes": 27853
+      },
+      "gpu": {
+        "frames": 151,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "loopSamples": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 86.09999990463257,
+        "workerCpuMs": {
+          "median": 13.400000095367432,
+          "p95": 16.199999809265137,
+          "maximum": 17.799999952316284
+        },
+        "linearMemoryBytes": [
+          2097152
+        ]
+      }
+    }
+  ]
+}

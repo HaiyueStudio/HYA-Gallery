@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/firework-burst",
+  "parameters": {
+    "light": 1,
+    "palette0": "#3d0a33",
+    "palette1": "#701560",
+    "palette2": "#b0228f",
+    "palette3": "#f53cd1",
+    "palette4": "#ff86e6",
+    "palette5": "#ffd2f6",
+    "palette6": "#ffffff",
+    "core0": "#4a2c08",
+    "core1": "#86520c",
+    "core2": "#c48412",
+    "core3": "#f0b424",
+    "core4": "#ffe066",
+    "core5": "#fff6c4",
+    "core6": "#ffffff",
+    "seed": 9
+  }
+}

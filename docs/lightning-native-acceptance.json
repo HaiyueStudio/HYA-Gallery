@@ -1,0 +1,396 @@
+{
+  "startedAt": "2026-11-29T02:42:49.875Z",
+  "upstream": "5294518ce7c72e48b6100a744596e0acf57f2826",
+  "checks": [
+    {
+      "id": "lightning/ball-lightning",
+      "variant": "default",
+      "frames": 120,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 3.1327133333333412,
+      "binaryBytes": 40532,
+      "samples": [
+        0,
+        60,
+        63,
+        119
+      ]
+    },
+    {
+      "id": "lightning/ball-lightning",
+      "variant": "edited",
+      "frames": 120,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 2.226255833333316,
+      "binaryBytes": 40540,
+      "samples": [
+        0,
+        60,
+        63,
+        119
+      ]
+    },
+    {
+      "id": "lightning/chain-lightning",
+      "variant": "default",
+      "frames": 55,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.110849090909109,
+      "binaryBytes": 56192,
+      "samples": [
+        0,
+        12,
+        27,
+        54
+      ]
+    },
+    {
+      "id": "lightning/chain-lightning",
+      "variant": "edited",
+      "frames": 55,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 6.104420000000077,
+      "binaryBytes": 56200,
+      "samples": [
+        0,
+        12,
+        27,
+        54
+      ]
+    },
+    {
+      "id": "lightning/charge-up",
+      "variant": "default",
+      "frames": 82,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 9.367984146341502,
+      "binaryBytes": 58700,
+      "samples": [
+        0,
+        41,
+        50,
+        81
+      ]
+    },
+    {
+      "id": "lightning/charge-up",
+      "variant": "edited",
+      "frames": 82,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 7.024725609756066,
+      "binaryBytes": 58708,
+      "samples": [
+        0,
+        41,
+        50,
+        81
+      ]
+    },
+    {
+      "id": "lightning/charge-up",
+      "variant": "custom-silhouette",
+      "frames": 82,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 8.86404024390242,
+      "binaryBytes": 63864,
+      "samples": [
+        0,
+        41,
+        50,
+        81
+      ]
+    },
+    {
+      "id": "lightning/electrified",
+      "variant": "default",
+      "frames": 60,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 2.317256666666708,
+      "binaryBytes": 42344,
+      "samples": [
+        0,
+        3,
+        30,
+        59
+      ]
+    },
+    {
+      "id": "lightning/electrified",
+      "variant": "edited",
+      "frames": 60,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 1.6232116666669147,
+      "binaryBytes": 42352,
+      "samples": [
+        0,
+        3,
+        30,
+        59
+      ]
+    },
+    {
+      "id": "lightning/electrified",
+      "variant": "custom-silhouette",
+      "frames": 60,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 3.012078333333284,
+      "binaryBytes": 47516,
+      "samples": [
+        0,
+        3,
+        30,
+        59
+      ]
+    },
+    {
+      "id": "lightning/lightning-strike",
+      "variant": "default",
+      "frames": 91,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 12.486099999999999,
+      "binaryBytes": 61576,
+      "samples": [
+        0,
+        24,
+        45,
+        90
+      ]
+    },
+    {
+      "id": "lightning/lightning-strike",
+      "variant": "edited",
+      "frames": 91,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 9.358541758241579,
+      "binaryBytes": 61584,
+      "samples": [
+        0,
+        24,
+        45,
+        90
+      ]
+    },
+    {
+      "id": "lightning/plasma-ball",
+      "variant": "default",
+      "frames": 90,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 3.5537899999997737,
+      "binaryBytes": 38476,
+      "samples": [
+        0,
+        15,
+        45,
+        89
+      ]
+    },
+    {
+      "id": "lightning/plasma-ball",
+      "variant": "edited",
+      "frames": 90,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.00830555555557,
+      "binaryBytes": 38484,
+      "samples": [
+        0,
+        15,
+        45,
+        89
+      ]
+    },
+    {
+      "id": "lightning/spark-arc",
+      "variant": "default",
+      "frames": 60,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 3.830006666666365,
+      "binaryBytes": 44280,
+      "samples": [
+        0,
+        24,
+        30,
+        59
+      ]
+    },
+    {
+      "id": "lightning/spark-arc",
+      "variant": "edited",
+      "frames": 60,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 2.7772499999999125,
+      "binaryBytes": 44288,
+      "samples": [
+        0,
+        24,
+        30,
+        59
+      ]
+    },
+    {
+      "id": "lightning/storm-cloud",
+      "variant": "default",
+      "frames": 90,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 11.58197777777746,
+      "binaryBytes": 48148,
+      "samples": [
+        0,
+        45,
+        54,
+        89
+      ]
+    },
+    {
+      "id": "lightning/storm-cloud",
+      "variant": "edited",
+      "frames": 90,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 8.90771666666648,
+      "binaryBytes": 48156,
+      "samples": [
+        0,
+        45,
+        54,
+        89
+      ]
+    },
+    {
+      "id": "lightning/tesla-coil",
+      "variant": "default",
+      "frames": 72,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 15.783894444444286,
+      "binaryBytes": 50300,
+      "samples": [
+        0,
+        15,
+        36,
+        71
+      ]
+    },
+    {
+      "id": "lightning/tesla-coil",
+      "variant": "edited",
+      "frames": 72,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 13.288866666666662,
+      "binaryBytes": 50308,
+      "samples": [
+        0,
+        15,
+        36,
+        71
+      ]
+    },
+    {
+      "id": "lightning/thunderclap",
+      "variant": "default",
+      "frames": 58,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 8.75653448275876,
+      "binaryBytes": 59060,
+      "samples": [
+        0,
+        6,
+        29,
+        57
+      ]
+    },
+    {
+      "id": "lightning/thunderclap",
+      "variant": "edited",
+      "frames": 58,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 6.806736206896638,
+      "binaryBytes": 59068,
+      "samples": [
+        0,
+        6,
+        29,
+        57
+      ]
+    },
+    {
+      "id": "lightning/thunderclap",
+      "variant": "custom-silhouette",
+      "frames": 58,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 6.792162068965714,
+      "binaryBytes": 64228,
+      "samples": [
+        0,
+        6,
+        29,
+        57
+      ]
+    },
+    {
+      "id": "lightning/zap-hit",
+      "variant": "default",
+      "frames": 28,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 3.6223642857146063,
+      "binaryBytes": 52284,
+      "samples": [
+        0,
+        3,
+        14,
+        27
+      ]
+    },
+    {
+      "id": "lightning/zap-hit",
+      "variant": "edited",
+      "frames": 28,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 2.5401571428570344,
+      "binaryBytes": 52292,
+      "samples": [
+        0,
+        3,
+        14,
+        27
+      ]
+    }
+  ],
+  "sourceHashes": {
+    "native/lightning/manifest.json": "5b6c74d4abaa2956060a722b418f5a3cc69d2c1e5bdf857226025f3fce23ae23",
+    "src/compiler/lightning-native.ts": "5fde383950b9bde66d620b5b15b2686c09dc67fb006d1b644528382508bfe3d1",
+    "src/compiler/lightning-programs.ts": "1fb5d90b0db3d1fb7efcb2b2042a2808fec7bd6b46da954b16b5b8b77a3abb39",
+    "src/lightning-meta.ts": "946690e4990e5ccb602a5033e69deb6645c9126813aa811c7b246259b753c07b",
+    "src/compiler/lightning-source.js": "872e7619ea60a7f51d836ad148c9931aa5b56982c5d4a69a18db38805485e765",
+    "scripts/native-lightning-reference.mjs": "09f2f4af33c11ac90cf63bfe5a973cb9d9e9ca7150a6ddb0d1d10c69d6a57975",
+    "scripts/native-lightning-acceptance.mjs": "1c1fba8704a03f7c00fda335cc94346a9d281fba44ea6d37466d6caab384133c",
+    "src/compiler/ice-input.ts": "67227e6269bfcafe05f4eb78b43c9ac4c13dbad03b5463e966c41edba81c2272",
+    "src/compiler/ice-actor.js": "c5f4ff28e9e16ce82a8f7840ac7db32561a855ee3d7d8ea4668779d6f1f06e2a",
+    "vendor/pixelfx/UPSTREAM.json": "dfa1bb9595948dda2682e1e97c03b4237d0de26a273373a1bb96cb9d53c867e9"
+  },
+  "frames": 1812,
+  "status": "passed",
+  "finishedAt": "2026-11-29T02:43:19.032Z"
+}

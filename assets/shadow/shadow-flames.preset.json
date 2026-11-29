@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "shadow/shadow-flames",
+  "parameters": {
+    "light": 1,
+    "palette0": "#06040b",
+    "palette1": "#150c26",
+    "palette2": "#2a1150",
+    "palette3": "#461a84",
+    "palette4": "#6f2cc0",
+    "palette5": "#9d5cec",
+    "palette6": "#cfa6ff",
+    "palette7": "#f6eaff",
+    "seed": 12
+  }
+}

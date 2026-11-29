@@ -1,0 +1,11 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/coin-spin",
+  "parameters": {
+    "color": "#ffd35e",
+    "radius": 18,
+    "glints": 16,
+    "seed": 7
+  }
+}

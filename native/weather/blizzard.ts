@@ -1,0 +1,15 @@
+// Port of pinned pixelfx weather/blizzard.js. MIT, Copyright (c) 2026 Patch, Hugo Duprez.
+import {P,WHITE,TAU,W,Field,Row,reset,composite,palette,rand,wrap,mix,smooth,sin,hypot,field,sample,trips,rows,glow,px,line,fp32} from './core';
+export {parameters,output,dimensions} from './core';
+let C:Uint32Array=new Uint32Array(8),S:f64=0,time:f64=0,near:i32=0,layerIndex:i32=0,F:Field=new Field(1,1);
+const GX=new Float32Array(320),WV=new Float32Array(320);
+function gust(x:f64):f64{return .5+.5*sin(TAU*((x+160)/400-2*time/8)+.8);}
+function bank(x:f64):f64{return -2+1.2*sin(x*.05+2)+.8*sin(x*.15+1);}
+const ns:StaticArray<i32>=[240,130,34],m0s:StaticArray<f64>=[3,4,6],m1s:StaticArray<f64>=[4,5,7],len0:StaticArray<f64>=[2,5,10],len1:StaticArray<f64>=[4,8,16],drop0:StaticArray<f64>=[10,20,30],drop1:StaticArray<f64>=[40,60,70],cols:StaticArray<i32>=[3,4,5,4,5,6,4,6,7];
+function particle(u:f64,k:f64,m:f64,i:i32):void{const L=layerIndex,sd=S*17+L,j=wrap(k,m),drop=drop0[L]+rand(sd,i,j,3)*(drop1[L]-drop0[L]),x=-190+380*u,y=-178+rand(sd,i,j,1)*182+drop*u+3*sin(u*TAU*(1+rand(sd,i,j,5))+rand(sd,i,j,6)*6);if(y>bank(x)-1)return;const g=gust(x);if(L!=2&&rand(sd,i,j,7)>.45+.75*g)return;const len=(len0[L]+rand(sd,i,j,2)*(len1[L]-len0[L]))*(.7+.6*g),dx=380/(8/m),dy=drop/(8/m),l=hypot(dx,dy),ux=dx/l,uy=dy/l;line(x-ux*len,y-uy*len,x-ux*len*.45,y-uy*len*.45,C[cols[L*3]],1,.3);line(x-ux*len*.45,y-uy*len*.45,x-ux,y-uy,C[cols[L*3+1]]);px(x,y,g>.6&&L==2?WHITE:C[cols[L*3+2]]);if(L==2)glow(x,y,5,C[5],.12+.12*g);}
+function streaks(n:i32):void{layerIndex=n;trips(time,8,ns[n],S*17+n,m0s[n],m1s[n],particle);}
+function sheetRow(y:f64,R:Row):void{const fade=near!=0?smooth(-110,-40,y):1,shift=256*(near!=0?3:2)*time/8,sy=near!=0?4.5:3.2,th=near!=0?.58:.54,c=near!=0?C[6]:C[5],haze=mix(C[2],C[3],.5);for(let i=0;i<W;i++){const g=f64(GX[i]),n=sample(F,(i-160)*.16-shift,(y+f64(WV[i]))*sy+40),d=(n-th)*2.2*(.35+g)*fade;if(near!=0){if(d<=.02)continue;R.c[i]=c;R.a[i]=fp32(Math.min(.5,d));}else{R.c[i]=d>.08?c:haze;R.a[i]=fp32(.3+.12*g+Math.min(.42,Math.max(0,d)));}R.b[i]=1;if(d>.05){R.l[i]=C[5];R.k[i]=fp32(d*.08);}}}
+function sheets(n:i32):void{near=n;F=field(S*3+7+n);for(let i=0;i<320;i++){GX[i]=fp32(gust(i-160+.5));WV[i]=fp32(5*sin((i-160)*.021-TAU*time/8+n*2));}rows(n!=0?-110:-170,4,sheetRow);}
+function groundRow(y:f64,R:Row):void{const shift=256*4*time/8;for(let i=0;i<320;i++){const x=i-160+.5,top=f64(WV[i]),d=y-top;if(d>=0){R.c[i]=d<1?WHITE:d<2?C[6]:d<4?C[5]:C[4];if(d<1){R.l[i]=C[6];R.k[i]=.1;}continue;}if(y< -14)continue;const n=sample(F,x*.5-shift,y*3+9),s=(n-.5)*3*smooth(-14,-1,y)*(.4+f64(GX[i]));if(s>.02){R.c[i]=C[6];R.a[i]=fp32(Math.min(.55,s));R.b[i]=1;}}}
+function grain(u:f64,k:f64,m:f64,i:i32):void{const j=wrap(k,m),x=-175+350*u,y=bank(x)-1-rand(S,i,j,1)*6*Math.abs(sin(u*9+i));px(x,y,rand(S,i,j,2)<.5?WHITE:C[6]);px(x-1,y,C[5]);}
+export function render(t:f64):void{time=t;S=P[1];C=palette(4,8);reset();sheets(0);streaks(0);streaks(1);F=field(S*5+1);for(let i=0;i<320;i++){GX[i]=fp32(gust(i-160+.5));WV[i]=fp32(bank(i-160+.5));}rows(-16,9,groundRow);trips(t,8,40,S*23,8,10,grain);sheets(1);streaks(2);composite();}

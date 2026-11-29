@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/clouds",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0c0c18",
+    "palette1": "#16172a",
+    "palette2": "#232540",
+    "palette3": "#363a5a",
+    "palette4": "#545a80",
+    "palette5": "#8088ae",
+    "palette6": "#bcc4e2",
+    "palette7": "#f2f4ff",
+    "seed": 7
+  }
+}

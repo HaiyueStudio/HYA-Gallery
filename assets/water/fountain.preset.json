@@ -1,0 +1,11 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "water/fountain",
+  "parameters": {
+    "color": "#69cffa",
+    "height": 72,
+    "droplets": 42,
+    "seed": 7
+  }
+}

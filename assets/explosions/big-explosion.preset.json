@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/big-explosion",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#c9281f",
+    "palette2": "#f2561d",
+    "palette3": "#ff8a2a",
+    "palette4": "#ffc23d",
+    "palette5": "#ffe26b",
+    "palette6": "#fff3a6",
+    "palette7": "#ffffff",
+    "stone": "#4a3f69",
+    "seed": 11
+  }
+}

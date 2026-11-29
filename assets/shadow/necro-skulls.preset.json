@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "shadow/necro-skulls",
+  "parameters": {
+    "light": 1,
+    "palette0": "#040e10",
+    "palette1": "#0a2228",
+    "palette2": "#0f3d44",
+    "palette3": "#16615f",
+    "palette4": "#23907f",
+    "palette5": "#45c4a0",
+    "palette6": "#9af0c8",
+    "palette7": "#e8fff4",
+    "bone0": "#0c1a1c",
+    "bone1": "#2c4a4a",
+    "bone2": "#5c847c",
+    "bone3": "#a6cdb8",
+    "bone4": "#e4fff0",
+    "seed": 6
+  }
+}

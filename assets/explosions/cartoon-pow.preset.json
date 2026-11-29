@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/cartoon-pow",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a0e14",
+    "palette1": "#6e1a12",
+    "palette2": "#c8361a",
+    "palette3": "#f47a24",
+    "palette4": "#ffc23c",
+    "palette5": "#fff07a",
+    "palette6": "#ffffff",
+    "text": "POW!",
+    "seed": 5
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/leaf-storm",
+  "parameters": {
+    "color": "#86c86e",
+    "radius": 62,
+    "leaves": 36,
+    "seed": 7
+  }
+}

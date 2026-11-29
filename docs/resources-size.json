@@ -1,0 +1,28 @@
+{
+  "effects": 85,
+  "oldStandaloneBytes": 4283180,
+  "v3StandaloneBytes": 3749896,
+  "sharedPackBytes": 3748444,
+  "sharedBlobs": 71,
+  "embeddedBytes": 1630236,
+  "zipBytes": 3860030,
+  "oldZipBytes": 4393314,
+  "standaloneReduction": 0.12450655821142231,
+  "obsoleteGalleryChunkBytesRemoved": 33047969,
+  "largeImagePreset": {
+    "presetBytes": 33570018,
+    "hyaBytes": 12629354,
+    "imageBytes": 12588351,
+    "imageSha256": "8c78a625f2fc22f57801e3c2275bffb9313918d923e7e686e446175f4aeee8e4",
+    "images": 2,
+    "physicalImageBlobs": 1,
+    "editable": true
+  },
+  "currentFormatVersion": 3,
+  "currentFormatDocumentsByteIdentical": 85,
+  "historicalComparisonOnly": {
+    "containerVersion": 2,
+    "standaloneBytes": 4283180,
+    "zipBytes": 4393314
+  }
+}

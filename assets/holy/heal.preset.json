@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "holy/heal",
+  "parameters": {
+    "color": "#80efba",
+    "rise": 65,
+    "motes": 32,
+    "actor": true,
+    "seed": 7
+  }
+}

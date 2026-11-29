@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/storm",
+  "parameters": {
+    "light": 1,
+    "palette0": "#09080f",
+    "palette1": "#121120",
+    "palette2": "#1b1a30",
+    "palette3": "#262541",
+    "palette4": "#363a5c",
+    "palette5": "#4f5d8c",
+    "palette6": "#7790c6",
+    "palette7": "#c2d6ff",
+    "bolt0": "#2a1a6e",
+    "bolt1": "#4835c2",
+    "bolt2": "#6a6cff",
+    "bolt3": "#78b8ff",
+    "bolt4": "#c6ebff",
+    "bolt5": "#ffffff",
+    "seed": 5
+  }
+}

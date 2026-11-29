@@ -1,0 +1,688 @@
+{
+  "status": "passed",
+  "qualifiedAt": "2026-11-28T16:45:53.021Z",
+  "scope": "12 source-faithful native procedural weather effects; local Engine standard Animation2D playback; not a promotion of the frozen HYA 0.2.2 production corpus",
+  "upstream": {
+    "repository": "https://github.com/patch-gg/pixelfx",
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "verifiedGitBlobs": 66
+  },
+  "production": {
+    "active": 29,
+    "sourceFaithfulNativeWeather": 12,
+    "nativeGeometryPrototypes": 17,
+    "prototypeBinariesUnchanged": 17,
+    "pendingNativeMigration": 34,
+    "pendingCategories": [
+      "melee",
+      "fire",
+      "ice"
+    ],
+    "weatherImageResources": 0,
+    "weatherAnimationTracks": 0,
+    "representation": "WASM algorithm + parameters, live worker computation; no baked animation frames",
+    "zip": {
+      "entries": 62,
+      "bytes": 1578944,
+      "sha256": "fc363b50c6c2613aba9992ea4656bfa7dfd9f45eb10ca4d61a129415476d744c"
+    }
+  },
+  "checks": {
+    "galleryTypecheck": "passed",
+    "galleryBuild": "passed",
+    "galleryUnitTests": {
+      "passed": 119,
+      "failed": 0
+    },
+    "engine": {
+      "typecheck": "passed",
+      "build": "passed",
+      "fullRootTests": {
+        "passed": 3102,
+        "failed": 0,
+        "workspaceCounts": [
+          183,
+          1532,
+          156,
+          1223,
+          7,
+          1
+        ]
+      },
+      "focusedModelWorkerTests": 13,
+      "compatibilitySubsetTests": 65,
+      "api": "passed: two reviewed animation-spec exports",
+      "boundaries": "passed",
+      "sourceHashes": {
+        "animation-spec/src/types.ts": "ae303c0bbf81b6a906a20481e8568c3399350fe37c695efc65a55c042bd72b06",
+        "animation-spec/src/index.ts": "45ef738cd892ce7572f66505e08826d14b6d303344226a790394eeb7dab51482",
+        "animation-spec/src/validation.ts": "b66be812e05ff68eee3d9a72f621349dd19316e554955cf0d7a751031d7a9764",
+        "extensions/src/animation/AnimationVisual2D.ts": "f56a6c29fc24ffec4f9324f0c3afb60653715771330c64e58c06c5ac93b26643",
+        "extensions/src/animation/Animation2DRuntime.ts": "898809cb806182d3659339c46dc94e13d86b2299587e49b94c304474a3d969da",
+        "extensions/src/animation/Animation2DComponent.ts": "8e3309421f5bd32c2b79cfa3f001919477c3b716b7c8b7919e4cef53f92ddb0a",
+        "extensions/src/animation/Animation2DRenderSystem.ts": "88364633e2b9bfcb6e0837ec8fd553e29d3ecdac1dd528b22726b1a02a350bee",
+        "animation-spec/src/procedural-raster.ts": "d6329eb24e37aaaed7265871532ec36d60f57c29f2e9efd410ec463901337d0b",
+        "animation-spec/test/procedural-raster.test.mjs": "3b18267a16f1032dd666c8030360128d47db2a780c53b20f2512c7ab7a319c9c",
+        "extensions/src/animation/AnimationProceduralRaster.ts": "3dc782f44f17e234a738d9dc627f6468ebdaa7be587b5e3cb7261de8ca603358",
+        "extensions/src/animation/AnimationProceduralRasterWorker.ts": "af5d89da3fab38395f0ce47f95ff6332d60f700c681b3f9d4c82e1171511efc0",
+        "extensions/test/helpers/procedural-sample.mjs": "da5916ba96933d2f82b124934226ad81dcbbdd5b007060209151549cf9e202d7",
+        "extensions/test/procedural-raster.test.mjs": "ae3f989770a820001837cae8ee690592d9f23f2c812f0684424f9c3d8ac2ba17",
+        "review/api/procedural-raster-v1.md": "462b85690c759923400e65001da504c1379e90ff91a388b7c034f1640e0c53a9",
+        "config/hya-022-contract.json": "ba228953c2b89fe8cad4baa6a6c1bc5c2e2be0c6135b392689692c1ad1d04f81",
+        "review/baselines/api-surface.json": "46d91fd094e0f17d477cabd631f18145e024d5c8bcdb6b498f1ccc440a651303"
+      }
+    },
+    "cpu": {
+      "status": "passed",
+      "frames": 3780,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "startedAt": "2026-11-28T15:16:36.164Z",
+      "finishedAt": "2026-11-28T15:17:52.752Z"
+    },
+    "gpu": {
+      "status": "passed",
+      "partial": false,
+      "qualified": true,
+      "frames": 3780,
+      "loopSamples": 12,
+      "maxChannelError": 0,
+      "maxFrameMeanError": 0,
+      "browser": "158.0.8127.37",
+      "startedAt": "2026-11-28T16:27:54.741Z",
+      "finishedAt": "2026-11-28T16:38:36.372Z",
+      "report": "weather-native-gpu-acceptance.json",
+      "comparison": "pinned original JS independently evaluated in the same Chrome, calibrated through static GPU texture; visible pixel assertions; source and final HYA hashes verified"
+    },
+    "browser": {
+      "status": "passed",
+      "groups": 15,
+      "report": "native-acceptance.json",
+      "weatherColdRoundTrips": 12,
+      "weatherIndependentGameTwinWorkers": 12,
+      "workersAfterGeometrySwitch": 0
+    },
+    "paths": {
+      "status": "passed",
+      "scenarios": [
+        "workspace-root",
+        "workspace-subdirectory",
+        "built-subdirectory",
+        "example-entry",
+        "live-server-package"
+      ],
+      "report": "native-path-acceptance.json"
+    }
+  },
+  "runtime": {
+    "backend": "CPU WASM in bounded per-instance Worker; WebGPU texture upload",
+    "output": [
+      320,
+      180
+    ],
+    "frameRate": 30,
+    "rgbaUploadBytesPerChangedFrame": 230400,
+    "linearMemoryBytesPerInstance": 2097152,
+    "maximumLinearMemoryBytes": 16777216,
+    "queue": "one in-flight plus latest desired frame",
+    "deadlineMs": 5000,
+    "performanceQualification": "Recorded during correctness QA with concurrent jobs; not an exclusive benchmark or FPS guarantee; linear memory excludes worker/JS/GPU overhead"
+  },
+  "license": "pixelfx MIT and complete AssemblyScript runtime Apache-2.0 LICENSE/NOTICE included in each weather HYA metadata and ZIP",
+  "compilerManifest": "../native/weather/manifest.json",
+  "dependencies": "local-dependencies.json",
+  "effects": [
+    {
+      "id": "weather/rain",
+      "name": "夜幕细雨",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/rain.hya",
+      "thumbnail": "weather/rain.svg",
+      "bytes": 42776,
+      "sha256": "25690f6efc3362e1305dae05b9aa5c6095a3dafca158d181ad07ee5dcbf21a3f",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 8,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "8434fe929945f6cd96097ea3ac4f5ee5537c075e53f9dd38e278627270ae0c3d",
+      "cpu": {
+        "name": "rain",
+        "frames": 240,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 8.734460416666678,
+        "wasmBytes": 18935,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 240,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 637.8999998569489,
+        "workerCpuMs": {
+          "median": 11.900000095367432,
+          "p95": 17.799999952316284,
+          "maximum": 29.09999990463257
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/snow",
+      "name": "静夜飘雪",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/snow.hya",
+      "thumbnail": "weather/snow.svg",
+      "bytes": 32032,
+      "sha256": "d3a282eba89ddb40a232490c502efb3f66060ca35b6cfe3ad852114c2cee7c0e",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 12,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "29a4f013e6d55a45af50ac14c76324ae08ff106e25b5ebb7fec4464679c95b04",
+      "cpu": {
+        "name": "snow",
+        "frames": 360,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 8.432324722222198,
+        "wasmBytes": 10886,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 360,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 98.40000009536743,
+        "workerCpuMs": {
+          "median": 10.799999952316284,
+          "p95": 14.200000047683716,
+          "maximum": 20.5
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/blizzard",
+      "name": "怒风暴雪",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/blizzard.hya",
+      "thumbnail": "weather/blizzard.svg",
+      "bytes": 39776,
+      "sha256": "05936a7a86edcfcfb58471417a67db7939ade186bb36399bab860d9b79bdef7e",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 8,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "ac33585a3208b255a3ad6d56c42b806fdd713510ac3b84de16c13ea23cd983fb",
+      "cpu": {
+        "name": "blizzard",
+        "frames": 240,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 10.725109999999956,
+        "wasmBytes": 16688,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 240,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 377.69999980926514,
+        "workerCpuMs": {
+          "median": 13.299999952316284,
+          "p95": 15.200000047683716,
+          "maximum": 17.799999952316284
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/storm",
+      "name": "雷雨风暴",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/storm.hya",
+      "thumbnail": "weather/storm.svg",
+      "bytes": 57460,
+      "sha256": "6b9053489ece747e08ee465d4edd79f72cd71b4d210c3cce68a3b01a14201750",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 10,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "b909cc950e49fa8ccf0581b64db95a0a797fc7f15404d32bd49fc4d9fa424a1d",
+      "cpu": {
+        "name": "storm",
+        "frames": 300,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 12.015935666666664,
+        "wasmBytes": 29825,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 300,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 297.59999990463257,
+        "workerCpuMs": {
+          "median": 14.5,
+          "p95": 25.799999952316284,
+          "maximum": 36.799999952316284
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/fog",
+      "name": "月色流雾",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/fog.hya",
+      "thumbnail": "weather/fog.svg",
+      "bytes": 37740,
+      "sha256": "1ea061f4a4cac5c859f4ad5d0a17c2bdaaf1251ead76db9d069caa8288780081",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 12,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "5c86bbd8443b0551a208572bd358661d2f9b0e2e117cc8e7711a9e6212c20904",
+      "cpu": {
+        "name": "fog",
+        "frames": 360,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 11.29114138888891,
+        "wasmBytes": 15169,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 360,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 293.10000014305115,
+        "workerCpuMs": {
+          "median": 11.700000047683716,
+          "p95": 14.100000143051147,
+          "maximum": 17.899999856948853
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/clouds",
+      "name": "银月流云",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/clouds.hya",
+      "thumbnail": "weather/clouds.svg",
+      "bytes": 31484,
+      "sha256": "a60e9f92af3962e7b6ae6e54a5bf422f5b37f90872b6754504992ae4b4cda30b",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 12,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "7bbdfd25b4bd8c9e57352f1dd78282e1976eff3b58b8bdcd7a4cdc7a9794189c",
+      "cpu": {
+        "name": "clouds",
+        "frames": 360,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 6.008595277778072,
+        "wasmBytes": 10473,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 360,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 96.70000004768372,
+        "workerCpuMs": {
+          "median": 6.200000047683716,
+          "p95": 7.700000047683716,
+          "maximum": 9.400000095367432
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/aurora",
+      "name": "极夜光幕",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/aurora.hya",
+      "thumbnail": "weather/aurora.svg",
+      "bytes": 43176,
+      "sha256": "aae8cfa0b9b8ddb89f21d609f71ad29447af0ee8fd697e3004e1cf36a31eb4dc",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 12,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "d636e4e5f5656f2b24eaa433e80d01ce5bd90f2caee3a20ee9f1c598530bec36",
+      "cpu": {
+        "name": "aurora",
+        "frames": 360,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 11.642496944443984,
+        "wasmBytes": 19109,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 360,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 99.79999995231628,
+        "workerCpuMs": {
+          "median": 11.700000047683716,
+          "p95": 13.299999952316284,
+          "maximum": 14.099999904632568
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/shooting-stars",
+      "name": "群星流火",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/shooting-stars.hya",
+      "thumbnail": "weather/shooting-stars.svg",
+      "bytes": 33360,
+      "sha256": "82a453ab016a2f8959149a178ea3b85ab35e2457615dd6a86b77bdbfaba81203",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 10,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "253e8df0014753a1f9892d8243951c4851757b69f47ea346c9066e1031e628e0",
+      "cpu": {
+        "name": "shooting-stars",
+        "frames": 300,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 7.061728333333182,
+        "wasmBytes": 11810,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 300,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 95,
+        "workerCpuMs": {
+          "median": 5.799999952316284,
+          "p95": 7,
+          "maximum": 8.5
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/god-rays",
+      "name": "林隙天光",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/god-rays.hya",
+      "thumbnail": "weather/god-rays.svg",
+      "bytes": 31008,
+      "sha256": "fa3669c48c24015f54e7741678cb65e5a993fd495fecf42f62b4ab04d0062bbc",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 10,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "bbb1ebc98bb8874f012630c9d140712e39f146810de8c1aef7be3fb47bd66629",
+      "cpu": {
+        "name": "god-rays",
+        "frames": 300,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 12.866100666666801,
+        "wasmBytes": 10135,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 300,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 97.29999995231628,
+        "workerCpuMs": {
+          "median": 11.700000047683716,
+          "p95": 14.400000095367432,
+          "maximum": 18.100000143051147
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/fireflies",
+      "name": "夏夜流萤",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/fireflies.hya",
+      "thumbnail": "weather/fireflies.svg",
+      "bytes": 33632,
+      "sha256": "33008baef99adc2eab99e701f102555de8fd097cf2e23b2c5469ce597dacee58",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 12,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "c16a1a3e2d21888e3f6bb06f17e1ca74a7d2d2b47d9ba9e753afed44660383be",
+      "cpu": {
+        "name": "fireflies",
+        "frames": 360,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 9.342655277777622,
+        "wasmBytes": 11992,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 360,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 93.89999985694885,
+        "workerCpuMs": {
+          "median": 7.799999952316284,
+          "p95": 9.700000047683716,
+          "maximum": 13.400000095367432
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/cherry-blossoms",
+      "name": "春风落樱",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/cherry-blossoms.hya",
+      "thumbnail": "weather/cherry-blossoms.svg",
+      "bytes": 30980,
+      "sha256": "002feb3de1f0b1c7c6f255b741cc460d063674228bee2ef778ca891010704000",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 10,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "6dd04b3dfc7575a0dfbfb814133f99771b7b380b0752737098b80f0e5a73325c",
+      "cpu": {
+        "name": "cherry-blossoms",
+        "frames": 300,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 5.847013666666268,
+        "wasmBytes": 10128,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 300,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 95.79999995231628,
+        "workerCpuMs": {
+          "median": 6.8999998569488525,
+          "p95": 8.5,
+          "maximum": 10.800000190734863
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    },
+    {
+      "id": "weather/falling-leaves",
+      "name": "秋风落叶",
+      "category": "weather",
+      "batch": 1,
+      "file": "weather/falling-leaves.hya",
+      "thumbnail": "weather/falling-leaves.svg",
+      "bytes": 31960,
+      "sha256": "00bd78b29d1a725acd1ce3c4d174c191a2e90af3bbace37012586f158183fd13",
+      "representation": "native-procedural",
+      "fidelity": "upstream-native",
+      "duration": 10,
+      "loop": true,
+      "nodes": 1,
+      "tracks": 0,
+      "events": [],
+      "imageResources": 0,
+      "components": 1,
+      "programSha256": "838f0a4a2d14c7f330825cd30b150cb5b629d4811cf9349f96aa30ab64cb49eb",
+      "cpu": {
+        "name": "falling-leaves",
+        "frames": 300,
+        "differentChannels": 0,
+        "maxChannelError": 0,
+        "firstDifference": null,
+        "meanRuntimeMs": 8.023286666666149,
+        "wasmBytes": 10600,
+        "memoryBytes": 2097152
+      },
+      "gpu": {
+        "frames": 300,
+        "loopSamples": 1,
+        "maxChannelError": 0,
+        "maxFrameMeanError": 0,
+        "crossPlatformChannels": 0,
+        "firstFrameMs": 93.5,
+        "workerCpuMs": {
+          "median": 9.5,
+          "p95": 10.900000095367432,
+          "maximum": 11.900000095367432
+        },
+        "wasmMemoryBytes": [
+          2097152
+        ]
+      }
+    }
+  ]
+}

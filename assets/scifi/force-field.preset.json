@@ -1,0 +1,11 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/force-field",
+  "parameters": {
+    "color": "#62dedb",
+    "radius": 47,
+    "panels": 19,
+    "seed": 7
+  }
+}

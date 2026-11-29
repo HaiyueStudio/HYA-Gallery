@@ -1,0 +1,16 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/god-rays",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a1208",
+    "palette1": "#3a2810",
+    "palette2": "#7a5a24",
+    "palette3": "#c89a44",
+    "palette4": "#f2d27a",
+    "palette5": "#fff2c4",
+    "palette6": "#ffffff",
+    "seed": 3
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/fog",
+  "parameters": {
+    "light": 1,
+    "palette0": "#14121e",
+    "palette1": "#24213a",
+    "palette2": "#363250",
+    "palette3": "#4f4a6c",
+    "palette4": "#6d688b",
+    "palette5": "#918cab",
+    "palette6": "#bdb8d4",
+    "palette7": "#ece8f6",
+    "seed": 5
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/blizzard",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0d111f",
+    "palette1": "#182035",
+    "palette2": "#27324d",
+    "palette3": "#3e4d6e",
+    "palette4": "#64779c",
+    "palette5": "#9cb0d0",
+    "palette6": "#d8e4f6",
+    "palette7": "#ffffff",
+    "seed": 9
+  }
+}

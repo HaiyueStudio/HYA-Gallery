@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/fireflies",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a3a10",
+    "palette1": "#5a7a1a",
+    "palette2": "#9ad02a",
+    "palette3": "#d6ff5a",
+    "palette4": "#f4ffb8",
+    "palette5": "#ffffff",
+    "grass0": "#070f0b",
+    "grass1": "#0c1a12",
+    "grass2": "#13281a",
+    "grass3": "#1d3a24",
+    "grass4": "#2b5232",
+    "grass5": "#3f6e40",
+    "seed": 2
+  }
+}

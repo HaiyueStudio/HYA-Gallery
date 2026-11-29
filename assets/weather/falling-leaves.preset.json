@@ -1,0 +1,27 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/falling-leaves",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1d0c",
+    "palette1": "#8a3a14",
+    "palette2": "#c8621e",
+    "palette3": "#f0982e",
+    "palette4": "#ffcf72",
+    "palette5": "#fff0c4",
+    "reds0": "#40101a",
+    "reds1": "#7c1c22",
+    "reds2": "#b8302a",
+    "reds3": "#e85a3c",
+    "reds4": "#ff9a72",
+    "reds5": "#ffd8c4",
+    "golds0": "#3e300c",
+    "golds1": "#7a5c14",
+    "golds2": "#b8901e",
+    "golds3": "#e8c23a",
+    "golds4": "#fff09a",
+    "golds5": "#fffbe0",
+    "seed": 8
+  }
+}

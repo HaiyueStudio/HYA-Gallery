@@ -1,0 +1,25 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/smoke-bomb",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0e0b14",
+    "palette1": "#1e1828",
+    "palette2": "#30283e",
+    "palette3": "#463c58",
+    "palette4": "#62567a",
+    "palette5": "#867a9e",
+    "palette6": "#aea4c4",
+    "canister0": "#16121e",
+    "canister1": "#2a2434",
+    "canister2": "#443c52",
+    "canister3": "#686078",
+    "canister4": "#9c94ac",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d",
+    "seed": 3
+  }
+}

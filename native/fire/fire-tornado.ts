@@ -1,0 +1,18 @@
+// Pinned pixelfx fire-tornado native port, MIT/Hugo Duprez.
+import {p,P,palette,NL,TAU,WHITE,mix,rng,wrap,sin,cos,pow,hypot,clamp,pnoise} from './core';
+import {Noise,flameTongue,firePuff,smokePuff,drift,floorLight,LAYERS,BACK_LAYERS} from './lib';
+let t:f64=0,S:f64=0,HT:f64=0;let H:Array<u32>=[],EMB:Array<u32>=[];let N:Noise=new Noise(0,2),front:bool=false,col:u32=0;
+class Orbit{constructor(public x:f64,public y:f64,public z:f64,public k:f64,public vx:f64,public vy:f64){}}
+function cx(v:f64,tt:f64):f64{return 3.2*sin(v*4.2-(tt/2)*TAU*2)*v+2*sin((tt/2)*TAU)*v;}
+function rad(v:f64):f64{return 3.5+15*pow(v,1.35);}
+function lineColor(u:f64):u32{return u>.6?col:front?EMB[3]:H[7];}
+function embers(orbit:Array<Orbit>,f:bool):void{front=f;for(let i=0;i<orbit.length;i++){const e=orbit[i];if((e.z>=0)!=f||e.k<=0)continue;const sp=hypot(e.vx,e.vy)||1,L=Math.min(5,1+sp*.025);col=e.k>.6?EMB[0]:e.k>.3?EMB[1]:EMB[2];p.lineFn(e.x-(e.vx/sp)*L,e.y-(e.vy/sp)*L,e.x,e.y,0,lineColor);p.glow(e.x,e.y,f?4:3,col,(f?.4:.15)*e.k);}}
+function ring(f:bool):void{for(let i=0;i<12;i++){const a=(f64(i)/12)*TAU+(t/2)*TAU*2,z=sin(a);if((z>=0)!=f)continue;const n=(S*3+f64(i))*19,R=12+2*N.at(2,n),x=cos(a)*R,y=z*R*.25,h=(5+5*(.5+.5*N.at(5,n+1)))*(f?1:.8);flameTongue(x,y,h,1.6,-cos(a+Math.PI/2)*3,N,n,H,f?LAYERS:BACK_LAYERS);}}
+export function drawNative(time:f64):void{t=time;S=P[1];HT=P[6];H=palette(16,9,true);N=new Noise(t,2);const D:f64=2,ph=t/D,GLOW=mix(mix(H[3],H[4],.5),WHITE,.25),SMOKE=mix(0xff66555b,H[6],.25);EMB=[H[1],H[2],H[4],H[6]];const orbit=new Array<Orbit>();
+ for(let i=0;i<30;i++){const r=rng(S+500,i),born=r.next()*D,v0=r.range(.02,.7),rise=r.range(.12,.3),a0=r.range(0,TAU),w=r.range(4,7),out=r.range(4,12),life=r.range(1.2,2.4);r.chance(.2);for(let age=wrap(t-born,D);age<life;age+=D){const v=v0+rise*age,R=rad(Math.min(1,v))+out+age*4,a=a0+w*age,k=1-age/life;orbit.push(new Orbit(cx(Math.min(1,v),t)+cos(a)*R,-v*HT+sin(a)*R*.28,sin(a),k,-sin(a)*R*w,cos(a)*R*w*.28));}}
+ for(let i=0;i<20;i++){const r=rng(S+300,i),born=r.next()*D,a0=r.range(0,TAU),life=r.range(1.2,2),s=r.range(2.5,4),vy=-r.range(12,22);for(let age=wrap(t-born,D);age<life;age+=D){const R=rad(1)*(.8+age*.5),a=a0+age*3;smokePuff(cx(1,t-age)+cos(a)*R,-HT-2+vy*age+sin(a)*R*.25,1-age/life,s,SMOKE);}}
+ floorLight(0,.5,40,8,GLOW,.4);embers(orbit,false);ring(false);const fl=.85+.15*N.at(7,S+1);
+ for(let y:f64=0;y>=-HT*1.2;y--){const v=-y/HT,vv=Math.min(1,v),c=cx(vv,t),r=rad(vv)*(1+.08*N.at(3,S+2,y*.1)),sp=(t/D)*TAU*3+v*5.5,cut=clamp((v-.72)/.42),lickL=.3*Math.max(0,pnoise(-y*.22+ph*18,18,S+3)),lickR=.3*Math.max(0,pnoise(-y*.22+ph*18+9,18,S+4));for(let x=Math.floor(c-r*1.35);x<=Math.ceil(c+r*1.35);x++){const dx=(x+.5-c)/r,edge=1+(dx<0?lickL:lickR);if(abs(dx)>edge)continue;const th=Math.asin(clamp(dx,-1,1)),depth=cos(th),tear=.18*pnoise(y*.45+dx*2-ph*30,30,S+6),band=.5+.5*sin((th+sp+tear)*3),streak=band*band*band;if(cut>0&&band<.35+cut*.6+.1*pnoise(x*.7+ph*20,20,S+5))continue;let heat=.22+.36*depth+.5*streak-.22*vv+.1*(1-vv)-.25*cut;if(abs(dx)>1)heat=.3-(abs(dx)-1)*1.5;heat*=fl;const color=heat>.95?H[0]:heat>.82?H[1]:heat>.7?H[2]:heat>.58?H[3]:heat>.46?H[4]:heat>.34?H[5]:heat>.2?H[6]:H[7];p.px(x,y,color);}if(y%10==0&&v<=1)p.glow(c,y,r*2+8,GLOW,.22*fl);}
+ for(let i=0;i<70;i++){const r=rng(S+200,i),born=r.next()*D,v=r.range(.05,.95),side=r.sign(),sp=r.range(20,50),life=r.range(.25,.5),s=r.range(1.4,2.8),f=r.next();for(let age=wrap(t-born,D);age<life;age+=D){const q=drift(cx(v,t-age)+side*rad(v),-v*HT,side*sp,-sp*.6,age,0,-60,3,3);firePuff(q[0],q[1],1-age/life,s,f,H,.1,-side*.6,-.8);}}
+ ring(true);embers(orbit,true);p.glow(0,-HT*.5,80,GLOW,.28*fl);p.glow(0,-6,18,H[2],.3*fl);
+}

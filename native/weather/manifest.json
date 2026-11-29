@@ -1,0 +1,42 @@
+{
+  "abi": "wasm32-rgba-v1",
+  "compiler": "assemblyscript@0.28.20",
+  "sourceCommit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+  "profile": {
+    "maximumMemoryPages": 256,
+    "runtime": "minimal",
+    "optimizeLevel": 2,
+    "shrinkLevel": 1,
+    "boundedFunctionTables": true
+  },
+  "sources": {
+    "rain.ts": "46193c66b588613b80bd1c77e157a08fc7820e5c3c7fbfb7a9997f8ac49803c5",
+    "snow.ts": "1ce8a840a4e5d148ead9a166a114075e57193c1a543da457723a452a0a352822",
+    "blizzard.ts": "22706425f15173f2345bab1a638e5fadc23704909d1b83d3a7c1ae24827c8e44",
+    "storm.ts": "463a191b0b19754a7594b85e19cde1e95171849aa47a8b016a6d89d2de3a2728",
+    "fog.ts": "be5cd711b5d5b21ac36225a981a141078fa03ce80eeedf0f50aaf1d11e754cc3",
+    "clouds.ts": "a0408cf6a92fb08cac72ec02f1aa40c5ddbf9c87544794ced0d6b3bd8d8ea991",
+    "aurora.ts": "6decf6d91cd2d85d9cdc068772d24282e81b788ba66023af2e14051aa6d8680f",
+    "shooting-stars.ts": "3dea73beff6b3c9a3e08a61ac1bcdf418625f299a5887ebca833841fa3d0ca01",
+    "god-rays.ts": "39d4a29598de1e8eaeee7b7a9c4e113ab739e115c95cb0a2675784c772345f34",
+    "fireflies.ts": "a3e68eaebb64fb4320769cfdddfda05417b49db73318683347ea368c222f2515",
+    "cherry-blossoms.ts": "fd043ab5760f29a4e8d4c25709c55a3f05202c36b4ea519ade644c8b45278bfc",
+    "falling-leaves.ts": "6e28bc2f09a3742d85fa4c76c54eba3fdda7f80283e095b927522f28d421c7ba",
+    "core.ts": "360ec16aeb5e675ca09a06a396822ac1a058957674def2f15504535843f42082",
+    "storm-shared.ts": "213cc7a4725c1c81530e0bf11e3c149f8a929a2dcd1b812ae8cabf06daa7119b"
+  },
+  "programs": {
+    "weather/rain": "8434fe929945f6cd96097ea3ac4f5ee5537c075e53f9dd38e278627270ae0c3d",
+    "weather/snow": "29a4f013e6d55a45af50ac14c76324ae08ff106e25b5ebb7fec4464679c95b04",
+    "weather/blizzard": "ac33585a3208b255a3ad6d56c42b806fdd713510ac3b84de16c13ea23cd983fb",
+    "weather/storm": "b909cc950e49fa8ccf0581b64db95a0a797fc7f15404d32bd49fc4d9fa424a1d",
+    "weather/fog": "5c86bbd8443b0551a208572bd358661d2f9b0e2e117cc8e7711a9e6212c20904",
+    "weather/clouds": "7bbdfd25b4bd8c9e57352f1dd78282e1976eff3b58b8bdcd7a4cdc7a9794189c",
+    "weather/aurora": "d636e4e5f5656f2b24eaa433e80d01ce5bd90f2caee3a20ee9f1c598530bec36",
+    "weather/shooting-stars": "253e8df0014753a1f9892d8243951c4851757b69f47ea346c9066e1031e628e0",
+    "weather/god-rays": "bbb1ebc98bb8874f012630c9d140712e39f146810de8c1aef7be3fb47bd66629",
+    "weather/fireflies": "c16a1a3e2d21888e3f6bb06f17e1ca74a7d2d2b47d9ba9e753afed44660383be",
+    "weather/cherry-blossoms": "6dd04b3dfc7575a0dfbfb814133f99771b7b380b0752737098b80f0e5a73325c",
+    "weather/falling-leaves": "838f0a4a2d14c7f330825cd30b150cb5b629d4811cf9349f96aa30ab64cb49eb"
+  }
+}

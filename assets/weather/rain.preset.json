@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/rain",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0e1322",
+    "palette1": "#1a2440",
+    "palette2": "#283a5e",
+    "palette3": "#3a5482",
+    "palette4": "#5674a8",
+    "palette5": "#84a6d6",
+    "palette6": "#c0dcf8",
+    "palette7": "#f2f8ff",
+    "density": 1,
+    "seed": 4
+  }
+}

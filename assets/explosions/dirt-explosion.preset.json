@@ -1,0 +1,24 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/dirt-explosion",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1c1610",
+    "palette1": "#33281c",
+    "palette2": "#4f3f2c",
+    "palette3": "#6e5a40",
+    "palette4": "#927a58",
+    "palette5": "#b89f78",
+    "palette6": "#dcc8a2",
+    "fire0": "#4a1712",
+    "fire1": "#c9281f",
+    "fire2": "#f2561d",
+    "fire3": "#ff8a2a",
+    "fire4": "#ffc23d",
+    "fire5": "#ffe26b",
+    "fire6": "#fff3a6",
+    "fire7": "#ffffff",
+    "seed": 3
+  }
+}

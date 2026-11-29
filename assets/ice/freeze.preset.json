@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ice/freeze",
+  "parameters": {
+    "light": 1,
+    "palette0": "#151a3d",
+    "palette1": "#212f6b",
+    "palette2": "#2c58aa",
+    "palette3": "#3a8bd8",
+    "palette4": "#62c8f4",
+    "palette5": "#a6ecff",
+    "palette6": "#dcfbff",
+    "palette7": "#ffffff",
+    "seed": 5
+  }
+}

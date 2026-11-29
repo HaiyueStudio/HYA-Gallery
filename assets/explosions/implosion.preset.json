@@ -1,0 +1,16 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/implosion",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0a0614",
+    "palette1": "#1c1236",
+    "palette2": "#3a2470",
+    "palette3": "#6a44c0",
+    "palette4": "#a080f0",
+    "palette5": "#d8c8ff",
+    "palette6": "#ffffff",
+    "seed": 2
+  }
+}

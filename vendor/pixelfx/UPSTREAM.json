@@ -1,0 +1,447 @@
+{
+  "repository": "https://github.com/patch-gg/pixelfx",
+  "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "74eff5d22b4195a2b1690d1c769fd5f2537e7cf6"
+    },
+    {
+      "path": "src/core/act.js",
+      "sha": "731e56c89512650bb56dcc9318e495a2b14dd85e"
+    },
+    {
+      "path": "src/core/actor.js",
+      "sha": "d6824aceada5fd8f696df4312f0ec4486f82b06b"
+    },
+    {
+      "path": "src/core/chain.js",
+      "sha": "c816e89170277c16d2820548c2b31ace6f797e0d"
+    },
+    {
+      "path": "src/core/color.js",
+      "sha": "60cdedd3352b3a682ef0391f4b3957918b5756d3"
+    },
+    {
+      "path": "src/core/font.js",
+      "sha": "1aa816b802fff7beb490548eeb792049ec824da0"
+    },
+    {
+      "path": "src/core/fx.js",
+      "sha": "1acacba6e8cf7c7ded76c5cfc8b02c128f8f1fc7"
+    },
+    {
+      "path": "src/core/index.js",
+      "sha": "14b3144cb33068271221f1766994b627660d5d93"
+    },
+    {
+      "path": "src/core/math.js",
+      "sha": "90356680e4696072b6fc8faedcc9ac15ef42ae9d"
+    },
+    {
+      "path": "src/core/painter.js",
+      "sha": "4f397dbf558e29ad04fcba9e45488b4ee588bb39"
+    },
+    {
+      "path": "src/core/particles.js",
+      "sha": "345c67fbea7cfa5f03e1591bb428a18abdd0263b"
+    },
+    {
+      "path": "src/core/poses.js",
+      "sha": "c6a9daa3b945405b53d7d49ff072bb0a8499f1e8"
+    },
+    {
+      "path": "src/core/rig.js",
+      "sha": "525b7145624f53722fde335503cdf271d3958ca5"
+    },
+    {
+      "path": "src/core/scene.js",
+      "sha": "04b61a341eaf062c46ad5dfe028428ec909db33f"
+    },
+    {
+      "path": "src/core/shapes.js",
+      "sha": "a59200b40f137b5852b1f8917dc6c7209f6ffe45"
+    },
+    {
+      "path": "src/core/sim.js",
+      "sha": "68f1a7097a6cf263b03d61a5144cfdb3938e4850"
+    },
+    {
+      "path": "src/fx/explosions/_lib.js",
+      "sha": "5fef53c22ad77b63afd0cfe30da073b820670484"
+    },
+    {
+      "path": "src/fx/explosions/barrel-explosion.js",
+      "sha": "626b63b7e7ea1969801787b5a96aa53eb7c6d742"
+    },
+    {
+      "path": "src/fx/explosions/big-explosion.js",
+      "sha": "c65b9b28822279573830d7d6eb2ba4afbd7e5de4"
+    },
+    {
+      "path": "src/fx/explosions/cartoon-pow.js",
+      "sha": "69d44c838179847dea45c527d62156cbc682fcbd"
+    },
+    {
+      "path": "src/fx/explosions/dirt-explosion.js",
+      "sha": "98730262d42acee9259c349636706e9bc9dd6012"
+    },
+    {
+      "path": "src/fx/explosions/firework-burst.js",
+      "sha": "dc7475a501431e83fef1792620f86f87b72a6dcd"
+    },
+    {
+      "path": "src/fx/explosions/firework-rocket.js",
+      "sha": "6e11a9b0ea200b9e36d80d5e2889f9138cc5f3ec"
+    },
+    {
+      "path": "src/fx/explosions/grenade.js",
+      "sha": "9445937985bf8cbf63fcb1d708cc634c463bcea9"
+    },
+    {
+      "path": "src/fx/explosions/implosion.js",
+      "sha": "a5688ab93bdd3199533cc2f6f1b378f5734eef8d"
+    },
+    {
+      "path": "src/fx/explosions/nuke.js",
+      "sha": "b06c5b836f1eab8d1a5c4cb7842223221ba1b0b8"
+    },
+    {
+      "path": "src/fx/explosions/plasma-explosion.js",
+      "sha": "5ab1c800b2a6785f63d41e6e5a1c8bb7d075dfef"
+    },
+    {
+      "path": "src/fx/explosions/small-explosion.js",
+      "sha": "64b98a2976bf623829fe4bc9bdfc2b4ae894672a"
+    },
+    {
+      "path": "src/fx/explosions/smoke-bomb.js",
+      "sha": "e6b0cad38117f632250654efdd7e528425229d99"
+    },
+    {
+      "path": "src/fx/fire/_lib.js",
+      "sha": "f39107f588c1e887b29e7e7c798bb53b89626531"
+    },
+    {
+      "path": "src/fx/fire/brazier.js",
+      "sha": "0f9ab2b138afd733a34503395505b37f34ea68a7"
+    },
+    {
+      "path": "src/fx/fire/campfire.js",
+      "sha": "2ff5b492f2751ccc43795044d69b33571fd4eb63"
+    },
+    {
+      "path": "src/fx/fire/candle.js",
+      "sha": "a2b32eefcb47b8bb88edd5e6d02900d9693a5724"
+    },
+    {
+      "path": "src/fx/fire/fire-breath.js",
+      "sha": "70d1a94480248c1d881afcf96f76329b3cb2d9ca"
+    },
+    {
+      "path": "src/fx/fire/fire-ring.js",
+      "sha": "94591eab6f9e00c1b3bcfc5cf23bb6af0574d6f9"
+    },
+    {
+      "path": "src/fx/fire/fire-tornado.js",
+      "sha": "97f818d4fed54128218e3393e32fd60e5c3d889b"
+    },
+    {
+      "path": "src/fx/fire/fireball.js",
+      "sha": "cacac879984d9ffb8a8ed34d0770744eb0f57fb6"
+    },
+    {
+      "path": "src/fx/fire/flame-pillar.js",
+      "sha": "c840c42a7a29e1e7fa7816fe44b6d24a91e3e22f"
+    },
+    {
+      "path": "src/fx/fire/flamethrower.js",
+      "sha": "fd7a2da6ad55ef6fca734298aed7baf819d954ce"
+    },
+    {
+      "path": "src/fx/fire/meteor.js",
+      "sha": "8b88172ce84b477c859cafe32755a2f72c75a250"
+    },
+    {
+      "path": "src/fx/fire/spirit-flame.js",
+      "sha": "1142e5c6e108414e8367ccf6433249bf2db22149"
+    },
+    {
+      "path": "src/fx/fire/torch.js",
+      "sha": "e4fc006bf9ce6b4c54f06869fdac765498f5a1d0"
+    },
+    {
+      "path": "src/fx/ice/_lib.js",
+      "sha": "1a65e9d66a449ec346d2e8c2d36180e81d731f4b"
+    },
+    {
+      "path": "src/fx/ice/blizzard-vortex.js",
+      "sha": "bd397bfc79222dfb4c2ecc5268e8a019e175544f"
+    },
+    {
+      "path": "src/fx/ice/freeze.js",
+      "sha": "471f08c7fcdb2f031927a0456498f543d2d64fbe"
+    },
+    {
+      "path": "src/fx/ice/frost-breath.js",
+      "sha": "0afac88eb09d5e236e07158bedae7b180c9cb55e"
+    },
+    {
+      "path": "src/fx/ice/frost-nova.js",
+      "sha": "ed3ad0e118a720f167f779bb81d5cb2b2623aab2"
+    },
+    {
+      "path": "src/fx/ice/ice-crystal.js",
+      "sha": "cf0330c93189518219ee68e86f6c49ee04ba2c1c"
+    },
+    {
+      "path": "src/fx/ice/ice-lance.js",
+      "sha": "f9541cde4698d2c8270776088b0bf2d85c44cd6c"
+    },
+    {
+      "path": "src/fx/ice/ice-shatter.js",
+      "sha": "0167dbb72c3374ef1826c6d5fffeb3bd96628822"
+    },
+    {
+      "path": "src/fx/ice/ice-spikes.js",
+      "sha": "3dfab7eec367e17d933e0421966ae634b9f2660d"
+    },
+    {
+      "path": "src/fx/ice/icicle-fall.js",
+      "sha": "108d204e2082c457a439f08e00fc53cf01e7b5df"
+    },
+    {
+      "path": "src/fx/ice/snowflake-burst.js",
+      "sha": "26d60c74a7b850479cca215709d76e5c1514dc55"
+    },
+    {
+      "path": "src/fx/lightning/_lib.js",
+      "sha": "0d41c83b5f154235588d80143f2d4fd7537c4886",
+      "size": 10421
+    },
+    {
+      "path": "src/fx/lightning/ball-lightning.js",
+      "sha": "4c7331701d630b3d58746c470764cc60c4459a03",
+      "size": 4393
+    },
+    {
+      "path": "src/fx/lightning/chain-lightning.js",
+      "sha": "3600eb2a1e914fe08e478758092f95d28c70086e",
+      "size": 9704
+    },
+    {
+      "path": "src/fx/lightning/charge-up.js",
+      "sha": "ef7c5201698fa75c0bc0ebd9abd4aad5cf238513",
+      "size": 9045
+    },
+    {
+      "path": "src/fx/lightning/electrified.js",
+      "sha": "e79222e69e8344f1fd0d3bb6f40afc4ab8757692",
+      "size": 5471
+    },
+    {
+      "path": "src/fx/lightning/lightning-strike.js",
+      "sha": "252bdc884409f10453f6b2c4a7d39459300a3086",
+      "size": 14169
+    },
+    {
+      "path": "src/fx/lightning/plasma-ball.js",
+      "sha": "e62a656394968869264a0276372ff743199ca767",
+      "size": 6030
+    },
+    {
+      "path": "src/fx/lightning/spark-arc.js",
+      "sha": "d63414f17b7ff830758cec32cd3334a14989dd1b",
+      "size": 5836
+    },
+    {
+      "path": "src/fx/lightning/storm-cloud.js",
+      "sha": "ba598245265c83ec0ecaa46d0b3e6ec59e0aaebc",
+      "size": 9070
+    },
+    {
+      "path": "src/fx/lightning/tesla-coil.js",
+      "sha": "0096de912155bb4faa52eb338a9abfa42b75fedd",
+      "size": 10977
+    },
+    {
+      "path": "src/fx/lightning/thunderclap.js",
+      "sha": "6fac4bbf932c9ad91d01085d257b97fcdd309c09",
+      "size": 7983
+    },
+    {
+      "path": "src/fx/lightning/zap-hit.js",
+      "sha": "cf5a8d0dcc8f77e70291697c63068c2a6e35cdde",
+      "size": 6506
+    },
+    {
+      "path": "src/fx/melee/_lib.js",
+      "sha": "29f91783deeaf07635202ce2005fc3bee644cefb"
+    },
+    {
+      "path": "src/fx/melee/claw-swipe.js",
+      "sha": "5db5500b64e9e83c7d4f24f6bd886692f620261f"
+    },
+    {
+      "path": "src/fx/melee/dagger-flurry.js",
+      "sha": "03a5906d812a90c92533f98713497158a3deb008"
+    },
+    {
+      "path": "src/fx/melee/double-slash.js",
+      "sha": "2aa6e6e0918f3e0f3083f611be9a4c5b2bd91962"
+    },
+    {
+      "path": "src/fx/melee/hammer-smash.js",
+      "sha": "3b3ecf833b6cc2bb9502b621925f24d145403d94"
+    },
+    {
+      "path": "src/fx/melee/heavy-cleave.js",
+      "sha": "5dc5a393287494e1524774c012384187994ae26e"
+    },
+    {
+      "path": "src/fx/melee/scythe-reap.js",
+      "sha": "9757b43fda2cdacda8d527867172f0a4b7d5899e"
+    },
+    {
+      "path": "src/fx/melee/spear-sweep.js",
+      "sha": "61979356918fe7ac57e415d82b82736b23b4457d"
+    },
+    {
+      "path": "src/fx/melee/spin-slash.js",
+      "sha": "59ccca78edd514d81c9f87bbc024d55e660b4a34"
+    },
+    {
+      "path": "src/fx/melee/sword-slash.js",
+      "sha": "8e9258f474a2461b85a2992d4d58c354f27054da"
+    },
+    {
+      "path": "src/fx/melee/thrust.js",
+      "sha": "9714b58585b79ece12a4be3cb170e2d31f435d63"
+    },
+    {
+      "path": "src/fx/melee/uppercut.js",
+      "sha": "70c719906577a24a1aeb37278a85cc818d1057af"
+    },
+    {
+      "path": "src/fx/melee/whip-crack.js",
+      "sha": "92794f205ad2aa49b6e98a0abc48152570b98ec7"
+    },
+    {
+      "path": "src/fx/shadow/_lib.js",
+      "sha": "656b0e570c2ac558f9ad04a7f410c81e1f9687f4"
+    },
+    {
+      "path": "src/fx/shadow/black-hole.js",
+      "sha": "d2a0e717b21dbb38198a246bef8f5505f421137f"
+    },
+    {
+      "path": "src/fx/shadow/curse.js",
+      "sha": "882315bee79ce16c16f956a0a15a80c3d3a906c3"
+    },
+    {
+      "path": "src/fx/shadow/dark-explosion.js",
+      "sha": "0a088c0633e271d5a02a231c7ab61a0b6cf4a0b0"
+    },
+    {
+      "path": "src/fx/shadow/eclipse.js",
+      "sha": "c2470b8ce9331480f33a35afbda4dbc409ded984"
+    },
+    {
+      "path": "src/fx/shadow/grasping-hands.js",
+      "sha": "e47ad0b135d79fbaa2bef7e4d88799c180b30ff8"
+    },
+    {
+      "path": "src/fx/shadow/hex-sigil.js",
+      "sha": "8452c54739a41e7dce5a253dc6932391b65fde2c"
+    },
+    {
+      "path": "src/fx/shadow/life-steal.js",
+      "sha": "939c1776e763ff4e387fc325d9529a042e027650"
+    },
+    {
+      "path": "src/fx/shadow/necro-skulls.js",
+      "sha": "fbc8262598a79bd193eab4ecac05d60829065e91"
+    },
+    {
+      "path": "src/fx/shadow/shadow-flames.js",
+      "sha": "e1228257fcc5af65dba6014b69afcf6f6b287bac"
+    },
+    {
+      "path": "src/fx/shadow/shadow-tendrils.js",
+      "sha": "52783a8329acb2f00707bda6c349cf7876ce0266"
+    },
+    {
+      "path": "src/fx/shadow/soul-drain.js",
+      "sha": "180649ad575376cfec76edaf4943a8274ae9a5fd"
+    },
+    {
+      "path": "src/fx/shadow/void-orb.js",
+      "sha": "63f0c0f52086f7a1d86b3a36c3e14ee68692ec6a"
+    },
+    {
+      "path": "src/fx/weather/_lib.js",
+      "sha": "717277559cd687a9af0631e83bc9045ff1d5121d",
+      "size": 14751
+    },
+    {
+      "path": "src/fx/weather/aurora.js",
+      "sha": "64b81a2be72cb56f49bc9c37ab228f54322d64f2",
+      "size": 8025
+    },
+    {
+      "path": "src/fx/weather/blizzard.js",
+      "sha": "c906269a2a79d4678a323741c8138a0bd447e51f",
+      "size": 5471
+    },
+    {
+      "path": "src/fx/weather/cherry-blossoms.js",
+      "sha": "768097439f72fb08a6a6f969e65761321d9bc763",
+      "size": 5654
+    },
+    {
+      "path": "src/fx/weather/clouds.js",
+      "sha": "eb7454a67fbef6fd3f32f71c08f6cde8f1df4db3",
+      "size": 5370
+    },
+    {
+      "path": "src/fx/weather/falling-leaves.js",
+      "sha": "d758e3b1cee0272df06280d928cde1d3e6452bf0",
+      "size": 6755
+    },
+    {
+      "path": "src/fx/weather/fireflies.js",
+      "sha": "25511900cc17f40531342253430ea82206f2db98",
+      "size": 5751
+    },
+    {
+      "path": "src/fx/weather/fog.js",
+      "sha": "68785cbc590bd950fd124ba18be6f85f62a4cf3c",
+      "size": 4719
+    },
+    {
+      "path": "src/fx/weather/god-rays.js",
+      "sha": "5902f1d614ec621a4516cf3bccfa5d1a8ecb3c5a",
+      "size": 5344
+    },
+    {
+      "path": "src/fx/weather/rain.js",
+      "sha": "20fe94ba69d0262151a65e38ff8a0bf90b043b75",
+      "size": 7142
+    },
+    {
+      "path": "src/fx/weather/shooting-stars.js",
+      "sha": "292d44454a83d069beb930edabd68c9f0ac0ef82",
+      "size": 6319
+    },
+    {
+      "path": "src/fx/weather/snow.js",
+      "sha": "b1307a4f4a41ea4efaada42895d2f3df1561afa8",
+      "size": 6142
+    },
+    {
+      "path": "src/fx/weather/storm.js",
+      "sha": "b6fb1b121b23df7400fdefbe653d5267ff6a1e55",
+      "size": 18149
+    }
+  ]
+}

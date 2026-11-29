@@ -1,0 +1,10 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "actors/training-dummy",
+  "parameters": {
+    "idle": 0,
+    "tint": "#ffffff",
+    "tintMix": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/sword-slash",
+  "parameters": {
+    "performance": true,
+    "radius": 42,
+    "light": 1,
+    "seed": 2,
+    "palette0": "#212f6b",
+    "palette1": "#2c58aa",
+    "palette2": "#3a8bd8",
+    "palette3": "#62c8f4",
+    "palette4": "#b8c9e8",
+    "palette5": "#e8f1ff",
+    "palette6": "#ffffff",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d"
+  }
+}

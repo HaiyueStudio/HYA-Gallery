@@ -1,0 +1,14 @@
+// Pinned pixelfx spirit-flame native port, MIT/Hugo Duprez.
+import {p,P,palette,NL,TAU,WHITE,mix,rng,wrap,sin,round,pow} from './core';
+import {Noise,soft,drift} from './lib';
+const GHOST:StaticArray<f64>=[1,1,1,.8,.92,3,.6,.78,6,.3,.42,2,.14,.22,0];
+let ph:f64=0,lean:f64=0;let H:Array<u32>=[];
+function wave(v:f64,r:f64,k:f64=0):f64{return (sin(r*.24-ph*TAU*2+k)*2.2+sin(r*.11-ph*TAU+k*.5)*3.2)*v*v+lean*v*v;}
+function tongue(x:f64,y:f64,h:f64,w:f64,N:Noise,n:f64,side:i32=0,jit:f64=.5):void{for(let k=0;k<GHOST.length;k+=3){const lw=GHOST[k],lh=GHOST[k+1],c=H[i32(GHOST[k+2])],L=h*lh;for(let r:f64=0;r<=L;r++){const u=r/Math.max(1,L),v=r/h,half=w*lw*pow(1-u,.75)*Math.min(1,(r+1.5)/4)+N.at(6,n,r*.4)*jit*u;if(half<.3)continue;const off=side<0?wave(v,r,2.1)-6*v*v+3*sin(v*5-ph*TAU*2)*v:side>0?wave(v,r,-1.8)+6*v*v-3*sin(v*5-ph*TAU*2+1)*v:wave(v,r),cx=x+off,Y=round(y-r);for(let xx=round(cx-half),x1=round(cx+half);xx<=x1;xx++)p.px(xx,Y,c);}}}
+export function drawNative(t:f64):void{const D:f64=3,S=P[1],N=new Noise(t,D);H=palette(16,9,true);ph=t/D;const COLD=mix(H[3],WHITE,.15),bob=sin(ph*TAU)*1.5;lean=N.at(.67,S+2)*3;const H0=44*(.92+.08*N.at(1.3,S+3)),y0=bob,br=.9+.1*N.at(2,S+4);p.glow(0,y0-16,60,COLD,.36*br);p.glow(wave(.5,20)*.5,y0-20,26,H[2],.2*br);
+ for(let i=0;i<40;i++){const r=rng(S+300,i),born=r.next()*D,x=r.range(-4,4),y=-H0*r.range(.55,.95),vx=r.range(-7,7),vy=-r.range(10,22),life=r.range(1,1.9),s=r.range(1.4,2.8),a=r.range(0,TAU),w=r.range(2,3.5);for(let age=wrap(t-born,D);age<life;age+=D){const q=drift(x+wave(.9,26)*.5,y+y0,vx,vy,age,0,-6,1.2,.6),k=1-age/life,cx=q[0]+sin(age*w+a)*3*(age+.2),alpha=Math.min(1,age*5)*k;soft(cx,q[1],s*(.8+age*.8),H[4],.35*alpha);soft(cx-.4,q[1]-.6,s*.5*(.8+age*.5),H[2],.4*alpha*k);p.glow(cx,q[1],6,H[3],.15*alpha);}}
+ const wl=Math.max(0,.25+.55*N.at(1.7,S+6)),wr=Math.max(0,.25+.55*N.at(1.7,S+7));if(wl>.12)tongue(-4,y0-4,H0*wl,2.4,N,S*11+1,-1);if(wr>.12)tongue(4.2,y0-4,H0*wr,2.4,N,S*11+2,1);tongue(0,y0,H0,8.6,N,S*11,0,.6);
+ for(let k=0;k<2;k++)for(let r:f64=4;r<H0*.72;r++){const v=r/H0,x=wave(v,r)+sin(r*.35-ph*TAU*3+f64(k)*Math.PI)*2.2*(1-v),on=sin(r*.2-ph*TAU*4+f64(k)*2)>.2;if(on)p.px(x,y0-r,k?H[2]:H[1]);}
+ const values:StaticArray<f64>=[.2,.45,.7];for(let i=0;i<values.length;i++){const v=values[i];p.glow(wave(v,H0*v),y0-H0*v,12,H[2],.16*br);}p.glow(0,y0-4,9,H[1],.22+.06*N.at(3,S+5));
+ for(let i=0;i<34;i++){const r=rng(S+400,i),born=r.next()*D,x=r.range(-7,7),y=-r.range(4,28),vx=r.range(-12,12),vy=-r.range(14,34),life=r.range(.9,1.8),a=r.range(0,TAU);for(let age=wrap(t-born,D);age<life;age+=D){const q=drift(x,y+y0,vx,vy,age,0,-10,1.2,1.2),k=1-age/life,tw=.5+.5*sin(age*14+a),sx=q[0]+sin(age*3+a)*3;if(k*(.4+.6*tw)<.2)continue;p.px(sx,q[1],tw>.7&&k>.5?H[0]:k>.5?H[1]:H[3]);if(tw>.85&&k>.6){p.px(sx-1,q[1],H[3]);p.px(sx+1,q[1],H[3]);p.px(sx,q[1]-1,H[3]);p.px(sx,q[1]+1,H[3]);}p.glow(sx,q[1],4,H[2],.3*k);}}
+}

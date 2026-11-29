@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "module": "ESNext", "moduleResolution": "Bundler",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"], "strict": true,
+    "allowImportingTsExtensions": true, "noEmit": true, "skipLibCheck": true,
+    "typeRoots": ["../Engine/node_modules/@types", "../Engine/node_modules/@webgpu"],
+    "types": ["types"], "resolveJsonModule": true
+  },
+  "include": ["src/**/*.ts"]
+}

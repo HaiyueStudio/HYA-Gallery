@@ -1,0 +1,14 @@
+// Preserve upstream's first-write-wins quantized *pose inputs*, never rasterized poses/frames.
+import {writeFile,mkdir} from 'node:fs/promises';
+import {MELEE_SOURCES} from '../src/compiler/melee-source.js';
+import {FIRE_SOURCES} from '../src/compiler/fire-source.js';
+import {createAct,poseAt} from '../vendor/pixelfx/src/core/act.js';
+import {STAND} from '../vendor/pixelfx/src/core/rig.js';
+const inputs=new Map(),needed=new Set(),fields=['bx','by','crouch','fbx','fby','ffx','ffy','fx','fy','lean','turn','x','y','yaw'];
+const keyOf=p=>{let s=(p.y??0)<-.5?'air,':'';for(const k of Object.keys(p).sort()){const v=p[k];if(v===undefined||k==='x'||k==='y'||k==='ghost')continue;s+=k+(typeof v==='number'?(['sa','sb','wl','yaw','turn'].includes(k)?Math.round(v*20):Math.round(v)):v)+',';}return s;};
+function record(p,ring=false){const key=keyOf(p);if(!inputs.has(key))inputs.set(key,{...p});if(ring)needed.add(key);}
+function bounds(mod,ring=false){const k=mod.act?.poses;if(k){for(let t=k[0][0];t<=k.at(-1)[0];t+=1/12)record(poseAt(k,t),ring);for(const key of k)record(key[1],ring);}else record(STAND,ring);}
+function cycle(mod,ring=false){const a=createAct(mod);for(let n=0;n<300;n++){record(a.pose,ring);if(a.done())break;a.update(1/mod.meta.fps);}}
+for(const m of Object.values(MELEE_SOURCES))bounds(m);for(const m of Object.values(MELEE_SOURCES))cycle(m);bounds(FIRE_SOURCES['fire/fire-ring'],true);cycle(FIRE_SOURCES['fire/fire-ring'],true);
+const keys=[],data=[];for(const key of needed){const pose=inputs.get(key);if(Object.keys(pose).some(k=>!fields.includes(k)))throw Error('Unexpected ring pose field');keys.push(key);let mask=0;for(let i=0;i<fields.length;i++)if(pose[fields[i]]!==undefined)mask|=1<<i;data.push(mask,...fields.map(k=>pose[k]??STAND[k]??(k==='turn'?NaN:0)));}
+await mkdir('native/fire',{recursive:true});await writeFile('native/fire/rig-pose-inputs.ts','// Generated original quantized pose INPUTS, not pictures, meshes or animation frames.\n// Native IK, depth rasterization, shading, outlines and motion execute at runtime.\nexport const POSE_KEYS:StaticArray<string>='+JSON.stringify(keys)+';\nexport const POSE_VALUES:StaticArray<f64>=['+data.map(v=>Number.isNaN(v)?'NaN':String(v)).join(',')+'];\n');const track=FIRE_SOURCES['fire/fire-ring'].act.poses,values=[];for(const row of track){const q=row[1];let mask=0;for(let i=0;i<fields.length;i++)if(q[fields[i]]!==undefined)mask|=1<<i;values.push(mask,...fields.map(k=>q[k]??STAND[k]??(k==='turn'?NaN:0)));}await writeFile('native/fire/ring-track.ts','// Original authored pose keys; runtime interpolation and IK.\nexport const TRACK_TIMES:StaticArray<f64>='+JSON.stringify(track.map(r=>r[0]))+';\nexport const TRACK_SNAP:StaticArray<i32>='+JSON.stringify(track.map(r=>r[2]==='snap'?1:0))+';\nexport const TRACK_VALUES:StaticArray<f64>=['+values.map(v=>Number.isNaN(v)?'NaN':String(v)).join(',')+'];\n');console.log('Native rig:',keys.length,'first-write pose input records');

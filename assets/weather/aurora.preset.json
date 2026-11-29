@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "weather/aurora",
+  "parameters": {
+    "light": 1,
+    "palette0": "#081a1e",
+    "palette1": "#0d3a36",
+    "palette2": "#13664e",
+    "palette3": "#1fa06a",
+    "palette4": "#3fd88e",
+    "palette5": "#9af7bf",
+    "palette6": "#e6fff0",
+    "upper0": "#120b2a",
+    "upper1": "#26164f",
+    "upper2": "#41208a",
+    "upper3": "#6a34c0",
+    "upper4": "#9c62e8",
+    "upper5": "#d2b4ff",
+    "upper6": "#f6eeff",
+    "seed": 3
+  }
+}

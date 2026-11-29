@@ -1,0 +1,6 @@
+// QA only: pinned upstream implementations execute independently of native WASM.
+import {iceSpec} from '../src/compiler/ice-source.js';
+import {ICE_META} from '../src/ice-meta.ts';
+import {createFrame,clearFrame,createFx,composite} from '../vendor/pixelfx/src/core/fx.js';
+export function iceParameters(id,parameters={}){const s=iceSpec(id,{...parameters,actor:false,performance:false}),params=new Array(16).fill(0);params[0]=s.options.light;params[1]=s.options.seed;params[6]=s.options.height??s.options.reach??s.options.length??s.options.count??s.options.spread??0;params[7]=id==='ice/ice-spikes'?s.options.reach:s.options.power??0;for(const [key,value]of Object.entries(s.options))if(Array.isArray(value))for(const hex of value){const n=parseInt(hex.slice(1),16);params.push((0xff000000|(n&255)<<16|(n&0xff00)|n>>>16)>>>0);}return params;}
+export function iceReference(id,parameters={},actorImage){const spec=iceSpec(id,{...parameters,actor:false,performance:false},actorImage),view=ICE_META[id].viewport,f=createFrame(...view.size,view.box.x0,view.box.y0),rgba=new Uint8ClampedArray(f.w*f.h*4),fx=createFx(spec.mod,spec.options);return {...spec,...view,fx,render(){fx.draw(clearFrame(f));composite(f,rgba,null);return rgba;}};}

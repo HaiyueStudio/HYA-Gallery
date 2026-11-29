@@ -1,0 +1,24 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "fire/flamethrower",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#8a1f17",
+    "palette2": "#c9281f",
+    "palette3": "#f2561d",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#ffe26b",
+    "palette7": "#fff3a6",
+    "palette8": "#ffffff",
+    "pilot0": "#1b2a8a",
+    "pilot1": "#3a62e0",
+    "pilot2": "#a8d4ff",
+    "reach": 112,
+    "speed": 280,
+    "seed": 3,
+    "tipBlend": 20
+  }
+}

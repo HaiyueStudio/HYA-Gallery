@@ -1,0 +1,9 @@
+import {ANIMATION_PROCEDURAL_RASTER_EXTENSION_ID as PROCEDURAL,type AnimationDocument} from '@haiyue/animation-spec';
+import type {Effect,Parameters} from '../catalog.ts';
+import {ACTOR_PROGRAMS} from './actor-programs.ts';
+import type {ActorImage} from './actor.ts';
+import {withIceActor} from './ice-input.ts';
+import {PIXELFX_LICENSE} from '../third-party.ts';
+import {ASSEMBLYSCRIPT_RUNTIME_NOTICE} from '../assemblyscript-notice.ts';
+export function buildNativeActor(effect:Effect,parameters:Parameters,actor?:ActorImage):AnimationDocument{const values=new Array<number>(16).fill(0),n=parseInt(String(parameters.tint).slice(1),16);values[0]=1;values[6]=Number(parameters.idle);values[7]=Number(parameters.tintMix);values.push((0xff000000|((n&255)<<16)|(n&0xff00)|(n>>>16))>>>0);return {format:'haiyue-animation',version:'1.0',name:effect.name,canvas:{width:80,height:88,coordinateSystem:'screen-y-down'},duration:2,frameRate:30,endBehavior:'loop',resources:[],extensionsUsed:[PROCEDURAL],extensionsRequired:[PROCEDURAL],nodes:[{id:'subject',components:[{type:PROCEDURAL,abi:'wasm32-rgba-v1',module:actor?withIceActor(ACTOR_PROGRAMS[effect.id],actor):ACTOR_PROGRAMS[effect.id],parameters:values,size:[80,88],position:[40,44],frameRate:30}]}],tracks:[]};}
+export function nativeActorSource(effect:Effect,actor?:ActorImage){return {repository:'https://github.com/patch-gg/pixelfx',commit:'5294518ce7c72e48b6100a744596e0acf57f2826',path:effect.id==='actors/ice-caster'?'src/core/actor.js':'src/core/act.js',origin:[40,76],pixelArt:true,fps:30,mode:'standalone-subject',customArtwork:!!actor,skillIncluded:false,algorithm:'static artwork or procedural target geometry with runtime idle and tint; no animation frames',license:PIXELFX_LICENSE+(effect.id==='actors/training-dummy'?'\nCopyright (c) 2026 rehan-remade\nTarget adapted from Hollow Crown (MIT): https://github.com/rehan-remade/hollow-crown\n':'')+'\n'+ASSEMBLYSCRIPT_RUNTIME_NOTICE};}

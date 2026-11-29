@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/grenade",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#c9281f",
+    "palette2": "#f2561d",
+    "palette3": "#ff8a2a",
+    "palette4": "#ffc23d",
+    "palette5": "#ffe26b",
+    "palette6": "#fff3a6",
+    "palette7": "#ffffff",
+    "body0": "#141a10",
+    "body1": "#2c3a1e",
+    "body2": "#4a5c30",
+    "body3": "#6e8446",
+    "body4": "#9ab06a",
+    "seed": 6
+  }
+}

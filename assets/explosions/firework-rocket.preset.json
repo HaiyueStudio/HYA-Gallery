@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "explosions/firework-rocket",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1406",
+    "palette1": "#6a3a0c",
+    "palette2": "#b8701a",
+    "palette3": "#f0a830",
+    "palette4": "#ffd860",
+    "palette5": "#fff2b0",
+    "palette6": "#ffffff",
+    "tips0": "#0c2a3a",
+    "tips1": "#1a5a78",
+    "tips2": "#36a2c8",
+    "tips3": "#7cd8f0",
+    "tips4": "#c8f4ff",
+    "tips5": "#ffffff",
+    "seed": 12
+  }
+}

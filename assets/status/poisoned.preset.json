@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/poisoned",
+  "parameters": {
+    "color": "#a1df66",
+    "radius": 27,
+    "bubbles": 24,
+    "actor": true,
+    "seed": 7
+  }
+}

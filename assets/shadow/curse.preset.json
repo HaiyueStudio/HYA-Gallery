@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "shadow/curse",
+  "parameters": {
+    "light": 1,
+    "palette0": "#06040b",
+    "palette1": "#150c26",
+    "palette2": "#2a1150",
+    "palette3": "#461a84",
+    "palette4": "#6f2cc0",
+    "palette5": "#9d5cec",
+    "palette6": "#cfa6ff",
+    "palette7": "#f6eaff",
+    "bone0": "#170f26",
+    "bone1": "#4a3a6e",
+    "bone2": "#7f6ea6",
+    "bone3": "#b3a4d4",
+    "bone4": "#e2d8f6",
+    "seed": 9
+  }
+}

@@ -1,0 +1,1631 @@
+{
+  "status": "passed",
+  "qualifiedAt": "2026-11-29T00:42:19.970Z",
+  "scope": "Presentation scale correction only; no changes to native HYA algorithms or assets",
+  "upstream": {
+    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "gallery": "https://github.com/patch-gg/pixelfx/tree/5294518ce7c72e48b6100a744596e0acf57f2826/gallery"
+  },
+  "dimensions": {
+    "weatherEffects": 12,
+    "sourceCanvas": [
+      320,
+      180
+    ],
+    "hyaCanvas": [
+      320,
+      180
+    ],
+    "sourceOriginsMatched": 12
+  },
+  "checks": {
+    "build": "passed",
+    "typecheck": "passed",
+    "unitTests": {
+      "passed": 173,
+      "failed": 0
+    },
+    "browserChecks": 50
+  },
+  "comparison": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "before": {
+        "viewport": [
+          1280,
+          900
+        ],
+        "stage": {
+          "width": 736,
+          "height": 288
+        },
+        "canvas": {
+          "width": 320,
+          "height": 180,
+          "backing": [
+            320,
+            180
+          ]
+        },
+        "coverage": 0.2717391304347826,
+        "scale": 1
+      },
+      "after": {
+        "name": "responsive size and native pixels",
+        "dpr": 1,
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      }
+    },
+    {
+      "viewport": [
+        1536,
+        960
+      ],
+      "before": {
+        "viewport": [
+          1536,
+          960
+        ],
+        "stage": {
+          "width": 938,
+          "height": 307.1875
+        },
+        "canvas": {
+          "width": 320,
+          "height": 180,
+          "backing": [
+            320,
+            180
+          ]
+        },
+        "coverage": 0.19990152420574067,
+        "scale": 1
+      },
+      "after": {
+        "name": "responsive size and native pixels",
+        "dpr": 1,
+        "viewport": {
+          "width": 1536,
+          "height": 960
+        },
+        "stage": [
+          938,
+          527.625
+        ],
+        "canvas": [
+          938,
+          527.625
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.93125,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "before": {
+        "viewport": [
+          390,
+          844
+        ],
+        "stage": {
+          "width": 358,
+          "height": 201.375
+        },
+        "canvas": {
+          "width": 320,
+          "height": 180,
+          "backing": [
+            320,
+            180
+          ]
+        },
+        "coverage": 0.7989763116007615,
+        "scale": 1
+      },
+      "after": {
+        "name": "responsive size and native pixels",
+        "dpr": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "stage": [
+          358,
+          201.375
+        ],
+        "canvas": [
+          358,
+          201.375
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 1.11875,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      }
+    }
+  ],
+  "production": {
+    "unchangedHyaBinaries": 41,
+    "unchangedZip": {
+      "entries": 86,
+      "bytes": 2166786,
+      "sha256": "5fdfd6d72afb07f966723a2093ff4f1eaeee659c69d801f3349bca9631b76f37"
+    },
+    "binaries": [
+      {
+        "id": "fire/campfire",
+        "bytes": 47276,
+        "sha256": "c5a328bee729b03651b366a76078e47489f838d85f9ca5957e2e97deee7185f0",
+        "unchanged": true
+      },
+      {
+        "id": "fire/torch",
+        "bytes": 42980,
+        "sha256": "fbd7f795d34337af392ab1015caf229744295ef46c31b76155cc40892666bd2a",
+        "unchanged": true
+      },
+      {
+        "id": "fire/candle",
+        "bytes": 38140,
+        "sha256": "4fc15ec723c77ee816959a47dd2b60c1dca294ae9848b74d2b5100db56b01f16",
+        "unchanged": true
+      },
+      {
+        "id": "fire/brazier",
+        "bytes": 46416,
+        "sha256": "dc7cf616859cb910684fd1c0b742188ce50314edac6c6bf843856999acd20db8",
+        "unchanged": true
+      },
+      {
+        "id": "fire/spirit-flame",
+        "bytes": 34324,
+        "sha256": "18e717baca2a2c8a436653f9807625db1a73ac60989bcc46cff053a7d54925d0",
+        "unchanged": true
+      },
+      {
+        "id": "fire/fireball",
+        "bytes": 43016,
+        "sha256": "5b598419b4862f642cf7eea32449fae7dcdf9bb0951b504c9eab40d3235008b7",
+        "unchanged": true
+      },
+      {
+        "id": "fire/fire-breath",
+        "bytes": 41420,
+        "sha256": "41351d46c47b1dba13900b366e961869a2da96c7e2a31d3365364bb9850f1e86",
+        "unchanged": true
+      },
+      {
+        "id": "fire/flamethrower",
+        "bytes": 42772,
+        "sha256": "61baee5680c9b6ba50bb62142dce428294b8f9c011c7931de658d6d31c5e6cbb",
+        "unchanged": true
+      },
+      {
+        "id": "fire/fire-tornado",
+        "bytes": 38712,
+        "sha256": "022ec5b690b9f90dba01410c1eb2bb2a192f34dc00ee7ab2e5d16ba3ab2a0339",
+        "unchanged": true
+      },
+      {
+        "id": "fire/fire-ring",
+        "bytes": 90096,
+        "sha256": "1570915725e7ab7fcdde2457200bb4f3136a546a4d7c28f2dbc5fe9e3ede0bf0",
+        "unchanged": true
+      },
+      {
+        "id": "fire/flame-pillar",
+        "bytes": 54128,
+        "sha256": "d2b14b73b4039fd0be2eb4e0c79bfe4b08eaa14a67039fa18c284e8dd702436d",
+        "unchanged": true
+      },
+      {
+        "id": "fire/meteor",
+        "bytes": 55008,
+        "sha256": "66116c4d22a2cf831dc4e2e80fa5d06abedd938003ea7ff65681aa0fff1fe2f8",
+        "unchanged": true
+      },
+      {
+        "id": "weather/rain",
+        "bytes": 42776,
+        "sha256": "25690f6efc3362e1305dae05b9aa5c6095a3dafca158d181ad07ee5dcbf21a3f",
+        "unchanged": true
+      },
+      {
+        "id": "weather/snow",
+        "bytes": 32032,
+        "sha256": "d3a282eba89ddb40a232490c502efb3f66060ca35b6cfe3ad852114c2cee7c0e",
+        "unchanged": true
+      },
+      {
+        "id": "weather/blizzard",
+        "bytes": 39776,
+        "sha256": "05936a7a86edcfcfb58471417a67db7939ade186bb36399bab860d9b79bdef7e",
+        "unchanged": true
+      },
+      {
+        "id": "weather/storm",
+        "bytes": 57460,
+        "sha256": "6b9053489ece747e08ee465d4edd79f72cd71b4d210c3cce68a3b01a14201750",
+        "unchanged": true
+      },
+      {
+        "id": "weather/fog",
+        "bytes": 37740,
+        "sha256": "1ea061f4a4cac5c859f4ad5d0a17c2bdaaf1251ead76db9d069caa8288780081",
+        "unchanged": true
+      },
+      {
+        "id": "weather/clouds",
+        "bytes": 31484,
+        "sha256": "a60e9f92af3962e7b6ae6e54a5bf422f5b37f90872b6754504992ae4b4cda30b",
+        "unchanged": true
+      },
+      {
+        "id": "weather/aurora",
+        "bytes": 43176,
+        "sha256": "aae8cfa0b9b8ddb89f21d609f71ad29447af0ee8fd697e3004e1cf36a31eb4dc",
+        "unchanged": true
+      },
+      {
+        "id": "weather/shooting-stars",
+        "bytes": 33360,
+        "sha256": "82a453ab016a2f8959149a178ea3b85ab35e2457615dd6a86b77bdbfaba81203",
+        "unchanged": true
+      },
+      {
+        "id": "weather/god-rays",
+        "bytes": 31008,
+        "sha256": "fa3669c48c24015f54e7741678cb65e5a993fd495fecf42f62b4ab04d0062bbc",
+        "unchanged": true
+      },
+      {
+        "id": "weather/fireflies",
+        "bytes": 33632,
+        "sha256": "33008baef99adc2eab99e701f102555de8fd097cf2e23b2c5469ce597dacee58",
+        "unchanged": true
+      },
+      {
+        "id": "weather/cherry-blossoms",
+        "bytes": 30980,
+        "sha256": "002feb3de1f0b1c7c6f255b741cc460d063674228bee2ef778ca891010704000",
+        "unchanged": true
+      },
+      {
+        "id": "weather/falling-leaves",
+        "bytes": 31960,
+        "sha256": "00bd78b29d1a725acd1ce3c4d174c191a2e90af3bbace37012586f158183fd13",
+        "unchanged": true
+      },
+      {
+        "id": "ui/damage-number",
+        "bytes": 28548,
+        "sha256": "95b9639da9ac7798006035c994f1e9ec72520c1d69fead9dc156d5cead801731",
+        "unchanged": true
+      },
+      {
+        "id": "transitions/burn-away",
+        "bytes": 232724,
+        "sha256": "a8951af2d88b743c9fac3f046b1fe95e768bc2916116b4c832bc9d05dda6c296",
+        "unchanged": true
+      },
+      {
+        "id": "moves/fireball-throw",
+        "bytes": 104132,
+        "sha256": "40c99360aec4685414a5060e1e7570ea6f60ed2c04d8c1c9303547c966b47672",
+        "unchanged": true
+      },
+      {
+        "id": "explosions/firework-burst",
+        "bytes": 145260,
+        "sha256": "0b721c6b0f32c4c886daaf6e96ba066310f91cf716d13cf0c31fe8b032d30d81",
+        "unchanged": true
+      },
+      {
+        "id": "water/fountain",
+        "bytes": 81500,
+        "sha256": "05c09feab8e0be3b27e7c9d767d4b3d0e03aee2f7b8de3d98b8949de1f92d07a",
+        "unchanged": true
+      },
+      {
+        "id": "lightning/lightning-strike",
+        "bytes": 29908,
+        "sha256": "23fdcda0391290df90e2bd5bd5182f01949d1a30e40fc69555c283339ebbc71f",
+        "unchanged": true
+      },
+      {
+        "id": "scifi/force-field",
+        "bytes": 34800,
+        "sha256": "705db064730199ce72115e76a4560aaed26fdbb9c3128654c6e3f3f6e75eab7c",
+        "unchanged": true
+      },
+      {
+        "id": "impacts/parry",
+        "bytes": 36256,
+        "sha256": "d227ea47a5cf783435268ad31f2b24c761f459fd43b79a351f730e9fbe53f58a",
+        "unchanged": true
+      },
+      {
+        "id": "projectiles/laser-bolt",
+        "bytes": 29528,
+        "sha256": "e05f3a6deea29df4863651813ec0e6cac1d197b673aa39cfb05594ac2cd810a5",
+        "unchanged": true
+      },
+      {
+        "id": "spawn/respawn-beam",
+        "bytes": 22812,
+        "sha256": "a7c987d01d5918f926491eb201f1bbc6d582746ce1ab7a779ab3bdb8c0615ef2",
+        "unchanged": true
+      },
+      {
+        "id": "arcane/rune-circle",
+        "bytes": 33832,
+        "sha256": "2c28d3120afe1f455fdf74fb9a1dd0cc0f850583613a7c1ee51a81d6ea604a19",
+        "unchanged": true
+      },
+      {
+        "id": "holy/heal",
+        "bytes": 20952,
+        "sha256": "8a172aeaf0b4fe3066f2e670670693a90a95eb59b4d7094c89e2e297d214bc86",
+        "unchanged": true
+      },
+      {
+        "id": "shadow/black-hole",
+        "bytes": 65976,
+        "sha256": "14dfe2bab9881e3a18d40238c497642a32db03b177e09cd1f0981776e61f5b9e",
+        "unchanged": true
+      },
+      {
+        "id": "status/poisoned",
+        "bytes": 64556,
+        "sha256": "197e3907bde79d186577e025b603a452801e97bbf85432451ba2ac073a83bf75",
+        "unchanged": true
+      },
+      {
+        "id": "nature/leaf-storm",
+        "bytes": 112876,
+        "sha256": "329b10e581706e068f27eff5900a8aa46974026f1ba07007e4b5c7fc6c4a9205",
+        "unchanged": true
+      },
+      {
+        "id": "pickups/coin-spin",
+        "bytes": 12836,
+        "sha256": "763bcdc8603b953bd5f18f686447f029709ecb258766d6f6ce5bbfed39b85b40",
+        "unchanged": true
+      },
+      {
+        "id": "critters/butterfly",
+        "bytes": 31068,
+        "sha256": "18677863229eef9980cffbea5963d265283a986af1ce187eeceb707214020cb0",
+        "unchanged": true
+      }
+    ]
+  },
+  "browser": {
+    "startedAt": "2026-11-29T00:39:43.089Z",
+    "checks": [
+      {
+        "name": "weather fills stage",
+        "id": "weather/rain",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "25690f6efc3362e1305dae05b9aa5c6095a3dafca158d181ad07ee5dcbf21a3f"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/snow",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "d3a282eba89ddb40a232490c502efb3f66060ca35b6cfe3ad852114c2cee7c0e"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/blizzard",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "05936a7a86edcfcfb58471417a67db7939ade186bb36399bab860d9b79bdef7e"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/storm",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "6b9053489ece747e08ee465d4edd79f72cd71b4d210c3cce68a3b01a14201750"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/fog",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 24899,
+        "hyaSha256": "1ea061f4a4cac5c859f4ad5d0a17c2bdaaf1251ead76db9d069caa8288780081"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/clouds",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 23323,
+        "hyaSha256": "a60e9f92af3962e7b6ae6e54a5bf422f5b37f90872b6754504992ae4b4cda30b"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/aurora",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 31185,
+        "hyaSha256": "aae8cfa0b9b8ddb89f21d609f71ad29447af0ee8fd697e3004e1cf36a31eb4dc"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/shooting-stars",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 18752,
+        "hyaSha256": "82a453ab016a2f8959149a178ea3b85ab35e2457615dd6a86b77bdbfaba81203"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/god-rays",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "fa3669c48c24015f54e7741678cb65e5a993fd495fecf42f62b4ab04d0062bbc"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/fireflies",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "33008baef99adc2eab99e701f102555de8fd097cf2e23b2c5469ce597dacee58"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/cherry-blossoms",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "002feb3de1f0b1c7c6f255b741cc460d063674228bee2ef778ca891010704000"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/falling-leaves",
+        "dpr": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "00bd78b29d1a725acd1ce3c4d174c191a2e90af3bbace37012586f158183fd13"
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 1,
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 1,
+        "viewport": {
+          "width": 1536,
+          "height": 960
+        },
+        "stage": [
+          938,
+          527.625
+        ],
+        "canvas": [
+          938,
+          527.625
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.93125,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 1,
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "stage": [
+          571,
+          321.1875
+        ],
+        "canvas": [
+          571,
+          321.1875
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 1.784375,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 1,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "stage": [
+          358,
+          201.375
+        ],
+        "canvas": [
+          358,
+          201.375
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 1.11875,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 1,
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "stage": [
+          288,
+          162
+        ],
+        "canvas": [
+          288,
+          162
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 0.9,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "zoom preserves native raster",
+        "dpr": 1,
+        "zoom": 0.75,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          552,
+          310.5
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 1.725,
+        "coverage": 0.5625,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "zoom preserves native raster",
+        "dpr": 1,
+        "zoom": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "zoom preserves native raster",
+        "dpr": 1,
+        "zoom": 1.5,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          1104,
+          621
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 3.45,
+        "coverage": 2.25,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "zoom preserves native raster",
+        "dpr": 1,
+        "zoom": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          1472,
+          828
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 4.6,
+        "coverage": 4,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "prop and geometry previews retain layout",
+        "dpr": 1,
+        "id": "fire/candle",
+        "stage": [
+          736,
+          288
+        ],
+        "canvas": [
+          216,
+          276
+        ],
+        "backing": [
+          72,
+          92
+        ],
+        "scale": 0.675,
+        "coverage": 0.28125,
+        "fullScene": "false",
+        "ratio": 0.782608695652174,
+        "overflowX": false
+      },
+      {
+        "name": "prop and geometry previews retain layout",
+        "dpr": 1,
+        "id": "fire/fire-ring",
+        "stage": [
+          736,
+          288
+        ],
+        "canvas": [
+          628,
+          288
+        ],
+        "backing": [
+          314,
+          144
+        ],
+        "scale": 1.9625,
+        "coverage": 0.8532608695652174,
+        "fullScene": "false",
+        "ratio": 2.1805555555555554,
+        "overflowX": false
+      },
+      {
+        "name": "prop and geometry previews retain layout",
+        "dpr": 1,
+        "id": "ui/damage-number",
+        "stage": [
+          736,
+          288
+        ],
+        "canvas": [
+          736,
+          288
+        ],
+        "backing": [
+          736,
+          288
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "false",
+        "ratio": 2.5555555555555554,
+        "overflowX": false
+      },
+      {
+        "name": "independent game scene fit",
+        "dpr": 1,
+        "stage": [
+          956,
+          537.75
+        ],
+        "canvas": [
+          952.4375,
+          535.75
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.9763671875,
+        "coverage": 0.9925681946608467,
+        "fullScene": "true",
+        "ratio": 1.7777648156789547,
+        "overflowX": false
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/rain",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "25690f6efc3362e1305dae05b9aa5c6095a3dafca158d181ad07ee5dcbf21a3f"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/snow",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "d3a282eba89ddb40a232490c502efb3f66060ca35b6cfe3ad852114c2cee7c0e"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/blizzard",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "05936a7a86edcfcfb58471417a67db7939ade186bb36399bab860d9b79bdef7e"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/storm",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "6b9053489ece747e08ee465d4edd79f72cd71b4d210c3cce68a3b01a14201750"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/fog",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 24899,
+        "hyaSha256": "1ea061f4a4cac5c859f4ad5d0a17c2bdaaf1251ead76db9d069caa8288780081"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/clouds",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 23323,
+        "hyaSha256": "a60e9f92af3962e7b6ae6e54a5bf422f5b37f90872b6754504992ae4b4cda30b"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/aurora",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 31185,
+        "hyaSha256": "aae8cfa0b9b8ddb89f21d609f71ad29447af0ee8fd697e3004e1cf36a31eb4dc"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/shooting-stars",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 18752,
+        "hyaSha256": "82a453ab016a2f8959149a178ea3b85ab35e2457615dd6a86b77bdbfaba81203"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/god-rays",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "fa3669c48c24015f54e7741678cb65e5a993fd495fecf42f62b4ab04d0062bbc"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/fireflies",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "33008baef99adc2eab99e701f102555de8fd097cf2e23b2c5469ce597dacee58"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/cherry-blossoms",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "002feb3de1f0b1c7c6f255b741cc460d063674228bee2ef778ca891010704000"
+      },
+      {
+        "name": "weather fills stage",
+        "id": "weather/falling-leaves",
+        "dpr": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false,
+        "visible": 57600,
+        "hyaSha256": "00bd78b29d1a725acd1ce3c4d174c191a2e90af3bbace37012586f158183fd13"
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 2,
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 2,
+        "viewport": {
+          "width": 1536,
+          "height": 960
+        },
+        "stage": [
+          938,
+          527.625
+        ],
+        "canvas": [
+          938,
+          527.625
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.93125,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 2,
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "stage": [
+          571,
+          321.1875
+        ],
+        "canvas": [
+          571,
+          321.1875
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 1.784375,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 2,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "stage": [
+          358,
+          201.375
+        ],
+        "canvas": [
+          358,
+          201.375
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 1.11875,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "responsive size and native pixels",
+        "dpr": 2,
+        "viewport": {
+          "width": 320,
+          "height": 740
+        },
+        "stage": [
+          288,
+          162
+        ],
+        "canvas": [
+          288,
+          162
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 0.9,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "zoom preserves native raster",
+        "dpr": 2,
+        "zoom": 0.75,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          552,
+          310.5
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 1.725,
+        "coverage": 0.5625,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "zoom preserves native raster",
+        "dpr": 2,
+        "zoom": 1,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          736,
+          414
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "zoom preserves native raster",
+        "dpr": 2,
+        "zoom": 1.5,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          1104,
+          621
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 3.45,
+        "coverage": 2.25,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "zoom preserves native raster",
+        "dpr": 2,
+        "zoom": 2,
+        "stage": [
+          736,
+          414
+        ],
+        "canvas": [
+          1472,
+          828
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 4.6,
+        "coverage": 4,
+        "fullScene": "true",
+        "ratio": 1.7777777777777777,
+        "overflowX": false
+      },
+      {
+        "name": "prop and geometry previews retain layout",
+        "dpr": 2,
+        "id": "fire/candle",
+        "stage": [
+          736,
+          288
+        ],
+        "canvas": [
+          216,
+          276
+        ],
+        "backing": [
+          72,
+          92
+        ],
+        "scale": 0.675,
+        "coverage": 0.28125,
+        "fullScene": "false",
+        "ratio": 0.782608695652174,
+        "overflowX": false
+      },
+      {
+        "name": "prop and geometry previews retain layout",
+        "dpr": 2,
+        "id": "fire/fire-ring",
+        "stage": [
+          736,
+          288
+        ],
+        "canvas": [
+          628,
+          288
+        ],
+        "backing": [
+          314,
+          144
+        ],
+        "scale": 1.9625,
+        "coverage": 0.8532608695652174,
+        "fullScene": "false",
+        "ratio": 2.1805555555555554,
+        "overflowX": false
+      },
+      {
+        "name": "prop and geometry previews retain layout",
+        "dpr": 2,
+        "id": "ui/damage-number",
+        "stage": [
+          736,
+          288
+        ],
+        "canvas": [
+          736,
+          288
+        ],
+        "backing": [
+          736,
+          288
+        ],
+        "scale": 2.3,
+        "coverage": 1,
+        "fullScene": "false",
+        "ratio": 2.5555555555555554,
+        "overflowX": false
+      },
+      {
+        "name": "independent game scene fit",
+        "dpr": 2,
+        "stage": [
+          956,
+          537.75
+        ],
+        "canvas": [
+          952.4375,
+          535.75
+        ],
+        "backing": [
+          320,
+          180
+        ],
+        "scale": 2.9763671875,
+        "coverage": 0.9925681946608467,
+        "fullScene": "true",
+        "ratio": 1.7777648156789547,
+        "overflowX": false
+      }
+    ],
+    "errors": [],
+    "sourceHashes": {
+      "src/preview.ts": "6117589947ddf0e434933a81f517c2c82c1f29f625b3ec60b1adb1fd100e9143",
+      "src/style.css": "33f40bd1833d0df8663ac83aa30a1d259023fbc626efb7c154d32873bbf1c1c8",
+      "scripts/weather-scale-qa.mjs": "f8c313638d7d50e9226096d37036bc26be600b54d483668f1e1f55717aec17fe"
+    },
+    "browser": "158.0.8127.37",
+    "status": "passed",
+    "finishedAt": "2026-11-29T00:40:16.286Z"
+  }
+}

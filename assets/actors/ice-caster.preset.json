@@ -1,0 +1,10 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "actors/ice-caster",
+  "parameters": {
+    "idle": 0,
+    "tint": "#ffffff",
+    "tintMix": 0
+  }
+}

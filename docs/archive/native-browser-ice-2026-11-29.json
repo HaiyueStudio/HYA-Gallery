@@ -1,0 +1,1887 @@
+{
+  "scope": "10 source-faithful pure native ice effects + 2 separate reusable subjects. Standard local Engine playback, Gallery, custom silhouettes and game composition. Not a frozen HYA 0.2.2 production-corpus qualification.",
+  "status": "passed",
+  "qualifiedAt": "2026-11-29T02:07:43.166Z",
+  "sourceFaithfulNativeEffectsAccepted": 34,
+  "standaloneSubjects": 2,
+  "nativePrototypes": 17,
+  "pendingNativeMigration": 12,
+  "typecheck": "passed",
+  "unitTests": {
+    "passed": 231,
+    "failed": 0,
+    "command": "npm test"
+  },
+  "productionZip": {
+    "entries": 110,
+    "bytes": 2771364,
+    "sha256": "16bc365df3abb39556ee448ebabc76047a6069b83f55e063be1c7f74826c5e5b"
+  },
+  "browser": {
+    "status": "passed",
+    "validationMode": "22-group full baseline plus 3 affected-flow checks after correcting subject Y alignment and subject-file error recovery; 23 distinct scenarios",
+    "distinctScenarios": 23,
+    "baselineChecks": 22,
+    "followupChecks": 3,
+    "changesAfterBaseline": [
+      "scripts/native-browser-qa.mjs",
+      "src/consumer.ts",
+      "src/preview.ts"
+    ],
+    "changedBehavior": "Only composed subjects: negate screen-down origin Y for world-up entities; restore ready state after invalid subject file; guard stale subject errors. No HYA bytes or default no-subject rendering changed.",
+    "baseline": {
+      "startedAt": "2026-11-29T01:39:18.951Z",
+      "base": "http://127.0.0.1:64436",
+      "effects": 53,
+      "categories": 22,
+      "batchTwo": [
+        "explosions/firework-burst",
+        "water/fountain",
+        "lightning/lightning-strike",
+        "scifi/force-field",
+        "impacts/parry",
+        "projectiles/laser-bolt",
+        "spawn/respawn-beam",
+        "arcane/rune-circle",
+        "holy/heal",
+        "shadow/black-hole",
+        "status/poisoned",
+        "nature/leaf-storm",
+        "pickups/coin-spin",
+        "critters/butterfly"
+      ],
+      "checks": [
+        {
+          "name": "built static entry assets and Live Server root configuration",
+          "status": "passed",
+          "durationMs": 328,
+          "detail": [
+            {
+              "path": "/",
+              "status": 200,
+              "mime": "text/html; charset=utf-8"
+            },
+            {
+              "path": "/ui-theme.css",
+              "status": 200,
+              "mime": "text/css"
+            },
+            {
+              "path": "/style.css",
+              "status": 200,
+              "mime": "text/css"
+            },
+            {
+              "path": "/gallery.js",
+              "status": 200,
+              "mime": "text/javascript"
+            },
+            {
+              "path": "/consumer.js",
+              "status": 200,
+              "mime": "text/javascript"
+            }
+          ]
+        },
+        {
+          "name": "all effects render, seek and export real HYA",
+          "status": "passed",
+          "durationMs": 68804,
+          "detail": [
+            {
+              "id": "fire/campfire",
+              "bytes": 47276,
+              "visuals": 1,
+              "sha256": "c5a328bee729b03651b366a76078e47489f838d85f9ca5957e2e97deee7185f0",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/torch",
+              "bytes": 42980,
+              "visuals": 1,
+              "sha256": "fbd7f795d34337af392ab1015caf229744295ef46c31b76155cc40892666bd2a",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/candle",
+              "bytes": 38140,
+              "visuals": 1,
+              "sha256": "4fc15ec723c77ee816959a47dd2b60c1dca294ae9848b74d2b5100db56b01f16",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/brazier",
+              "bytes": 46416,
+              "visuals": 1,
+              "sha256": "dc7cf616859cb910684fd1c0b742188ce50314edac6c6bf843856999acd20db8",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/spirit-flame",
+              "bytes": 34324,
+              "visuals": 1,
+              "sha256": "18e717baca2a2c8a436653f9807625db1a73ac60989bcc46cff053a7d54925d0",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/fireball",
+              "bytes": 43016,
+              "visuals": 1,
+              "sha256": "5b598419b4862f642cf7eea32449fae7dcdf9bb0951b504c9eab40d3235008b7",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/fire-breath",
+              "bytes": 41420,
+              "visuals": 1,
+              "sha256": "41351d46c47b1dba13900b366e961869a2da96c7e2a31d3365364bb9850f1e86",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/flamethrower",
+              "bytes": 42772,
+              "visuals": 1,
+              "sha256": "61baee5680c9b6ba50bb62142dce428294b8f9c011c7931de658d6d31c5e6cbb",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/fire-tornado",
+              "bytes": 38712,
+              "visuals": 1,
+              "sha256": "022ec5b690b9f90dba01410c1eb2bb2a192f34dc00ee7ab2e5d16ba3ab2a0339",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/fire-ring",
+              "bytes": 90096,
+              "visuals": 1,
+              "sha256": "1570915725e7ab7fcdde2457200bb4f3136a546a4d7c28f2dbc5fe9e3ede0bf0",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/flame-pillar",
+              "bytes": 54128,
+              "visuals": 1,
+              "sha256": "d2b14b73b4039fd0be2eb4e0c79bfe4b08eaa14a67039fa18c284e8dd702436d",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "fire/meteor",
+              "bytes": 55008,
+              "visuals": 1,
+              "sha256": "66116c4d22a2cf831dc4e2e80fa5d06abedd938003ea7ff65681aa0fff1fe2f8",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/freeze",
+              "bytes": 80500,
+              "visuals": 1,
+              "sha256": "40dba56d67f5bf829b2d9ba2a1ad941d64fc590008c8c074161a20d04eac8564",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/frost-nova",
+              "bytes": 55292,
+              "visuals": 1,
+              "sha256": "6ff4c1cf5e9b649063280efd2c39c3679632c818cafbc6199654b6da2e03d707",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/ice-spikes",
+              "bytes": 64948,
+              "visuals": 1,
+              "sha256": "d4128ef3060c76b1b6307d1c04fb7cfe87c78c69d48f09783a12b4bf84593840",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/ice-shatter",
+              "bytes": 67656,
+              "visuals": 1,
+              "sha256": "b6c74aae8b596ff584cb07d172c5290efb8b7d5ed650aa3baf393a861584d8ed",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/icicle-fall",
+              "bytes": 63356,
+              "visuals": 1,
+              "sha256": "90f946109434d4f77b158464f3fb15171881ef20630a21091c4f036e613738aa",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/snowflake-burst",
+              "bytes": 48968,
+              "visuals": 1,
+              "sha256": "7f18908151e1559029f61b66362e99fc87a59a75e5ea7679dfcf210f8191d39d",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/ice-crystal",
+              "bytes": 39320,
+              "visuals": 1,
+              "sha256": "bb7b552252b14acb26d8c417a601b3d15f436bede412cb1cf636d16cba1f7d4b",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/ice-lance",
+              "bytes": 37808,
+              "visuals": 1,
+              "sha256": "601513744ed4d831de7d33093f3ce21269b8db58defe272afc8ca18eaec1de7a",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/frost-breath",
+              "bytes": 40772,
+              "visuals": 1,
+              "sha256": "e69cf19bff33cedd945810e6db79883b43953364da629f3903c0709efee1e1be",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ice/blizzard-vortex",
+              "bytes": 36776,
+              "visuals": 1,
+              "sha256": "9efc88b4cc7c7e1c75de3bfd8fc37dda79f419f4f098de5b3ab7ab1c673f6b41",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "actors/ice-caster",
+              "bytes": 27360,
+              "visuals": 1,
+              "sha256": "43bfe69ef5d75e8454eb5c6ac22b27c6ea8723e6eeae6e53f57e842101543811",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "actors/training-dummy",
+              "bytes": 29352,
+              "visuals": 1,
+              "sha256": "1f4afd05acffee412a0bbbbfdc9cff144cdf7c498525ef219e4774fa7ef8d875",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/rain",
+              "bytes": 42776,
+              "visuals": 1,
+              "sha256": "25690f6efc3362e1305dae05b9aa5c6095a3dafca158d181ad07ee5dcbf21a3f",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/snow",
+              "bytes": 32032,
+              "visuals": 1,
+              "sha256": "d3a282eba89ddb40a232490c502efb3f66060ca35b6cfe3ad852114c2cee7c0e",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/blizzard",
+              "bytes": 39776,
+              "visuals": 1,
+              "sha256": "05936a7a86edcfcfb58471417a67db7939ade186bb36399bab860d9b79bdef7e",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/storm",
+              "bytes": 57460,
+              "visuals": 1,
+              "sha256": "6b9053489ece747e08ee465d4edd79f72cd71b4d210c3cce68a3b01a14201750",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/fog",
+              "bytes": 37740,
+              "visuals": 1,
+              "sha256": "1ea061f4a4cac5c859f4ad5d0a17c2bdaaf1251ead76db9d069caa8288780081",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/clouds",
+              "bytes": 31484,
+              "visuals": 1,
+              "sha256": "a60e9f92af3962e7b6ae6e54a5bf422f5b37f90872b6754504992ae4b4cda30b",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/aurora",
+              "bytes": 43176,
+              "visuals": 1,
+              "sha256": "aae8cfa0b9b8ddb89f21d609f71ad29447af0ee8fd697e3004e1cf36a31eb4dc",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/shooting-stars",
+              "bytes": 33360,
+              "visuals": 1,
+              "sha256": "82a453ab016a2f8959149a178ea3b85ab35e2457615dd6a86b77bdbfaba81203",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/god-rays",
+              "bytes": 31008,
+              "visuals": 1,
+              "sha256": "fa3669c48c24015f54e7741678cb65e5a993fd495fecf42f62b4ab04d0062bbc",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/fireflies",
+              "bytes": 33632,
+              "visuals": 1,
+              "sha256": "33008baef99adc2eab99e701f102555de8fd097cf2e23b2c5469ce597dacee58",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/cherry-blossoms",
+              "bytes": 30980,
+              "visuals": 1,
+              "sha256": "002feb3de1f0b1c7c6f255b741cc460d063674228bee2ef778ca891010704000",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "weather/falling-leaves",
+              "bytes": 31960,
+              "visuals": 1,
+              "sha256": "00bd78b29d1a725acd1ce3c4d174c191a2e90af3bbace37012586f158183fd13",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "ui/damage-number",
+              "bytes": 28548,
+              "visuals": 115,
+              "sha256": "95b9639da9ac7798006035c994f1e9ec72520c1d69fead9dc156d5cead801731",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "transitions/burn-away",
+              "bytes": 232724,
+              "visuals": 858,
+              "sha256": "a8951af2d88b743c9fac3f046b1fe95e768bc2916116b4c832bc9d05dda6c296",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "moves/fireball-throw",
+              "bytes": 104132,
+              "visuals": 209,
+              "sha256": "40c99360aec4685414a5060e1e7570ea6f60ed2c04d8c1c9303547c966b47672",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "explosions/firework-burst",
+              "bytes": 145260,
+              "visuals": 242,
+              "sha256": "0b721c6b0f32c4c886daaf6e96ba066310f91cf716d13cf0c31fe8b032d30d81",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "water/fountain",
+              "bytes": 81500,
+              "visuals": 188,
+              "sha256": "05c09feab8e0be3b27e7c9d767d4b3d0e03aee2f7b8de3d98b8949de1f92d07a",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "lightning/lightning-strike",
+              "bytes": 29908,
+              "visuals": 111,
+              "sha256": "23fdcda0391290df90e2bd5bd5182f01949d1a30e40fc69555c283339ebbc71f",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "scifi/force-field",
+              "bytes": 34800,
+              "visuals": 175,
+              "sha256": "705db064730199ce72115e76a4560aaed26fdbb9c3128654c6e3f3f6e75eab7c",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "impacts/parry",
+              "bytes": 36256,
+              "visuals": 137,
+              "sha256": "d227ea47a5cf783435268ad31f2b24c761f459fd43b79a351f730e9fbe53f58a",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "projectiles/laser-bolt",
+              "bytes": 29528,
+              "visuals": 44,
+              "sha256": "e05f3a6deea29df4863651813ec0e6cac1d197b673aa39cfb05594ac2cd810a5",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "spawn/respawn-beam",
+              "bytes": 22812,
+              "visuals": 107,
+              "sha256": "a7c987d01d5918f926491eb201f1bbc6d582746ce1ab7a779ab3bdb8c0615ef2",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "arcane/rune-circle",
+              "bytes": 33832,
+              "visuals": 157,
+              "sha256": "2c28d3120afe1f455fdf74fb9a1dd0cc0f850583613a7c1ee51a81d6ea604a19",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "holy/heal",
+              "bytes": 20952,
+              "visuals": 107,
+              "sha256": "8a172aeaf0b4fe3066f2e670670693a90a95eb59b4d7094c89e2e297d214bc86",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "shadow/black-hole",
+              "bytes": 65976,
+              "visuals": 96,
+              "sha256": "14dfe2bab9881e3a18d40238c497642a32db03b177e09cd1f0981776e61f5b9e",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "status/poisoned",
+              "bytes": 64556,
+              "visuals": 64,
+              "sha256": "197e3907bde79d186577e025b603a452801e97bbf85432451ba2ac073a83bf75",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "nature/leaf-storm",
+              "bytes": 112876,
+              "visuals": 88,
+              "sha256": "329b10e581706e068f27eff5900a8aa46974026f1ba07007e4b5c7fc6c4a9205",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "pickups/coin-spin",
+              "bytes": 12836,
+              "visuals": 32,
+              "sha256": "763bcdc8603b953bd5f18f686447f029709ecb258766d6f6ce5bbfed39b85b40",
+              "packagedAssetEditable": true
+            },
+            {
+              "id": "critters/butterfly",
+              "bytes": 31068,
+              "visuals": 38,
+              "sha256": "18677863229eef9980cffbea5963d265283a986af1ce187eeceb707214020cb0",
+              "packagedAssetEditable": true
+            }
+          ]
+        },
+        {
+          "name": "parameters change rendered output and survive HYA import/export",
+          "status": "passed",
+          "durationMs": 147476,
+          "detail": [
+            {
+              "id": "fire/campfire",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "9cd5a31f9000ac24bd3b283174a9dde3918dd41df854b15ada6fe22f918546f7"
+            },
+            {
+              "id": "fire/torch",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "7947b4a2af401e2c712d2ee35fb9062c9a9487f3d2562cfec5c5f92c253f678d"
+            },
+            {
+              "id": "fire/candle",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "b5ef659925de45d1d13901659acd1a6170aadeab25805fbe296787dd9d4da891"
+            },
+            {
+              "id": "fire/brazier",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "16f57481e4c9f97287e1dfecac1cab91b4f58e6a80928e450a5c0b4a9c967886"
+            },
+            {
+              "id": "fire/spirit-flame",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "b83767d111b361854617dd30d1fab359609325c716d41125ab6b7419bdd47e0e"
+            },
+            {
+              "id": "fire/fireball",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "0531a4a6ca8ce3b70bf9858fbf11c34f74855898b51dc878302e9bc4097c1531"
+            },
+            {
+              "id": "fire/fire-breath",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "f22f8f6039031fa2901c1318ade08a6efe285ac483736167f66e8748b14eaa2a"
+            },
+            {
+              "id": "fire/flamethrower",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "559c29ac593542735006d12cdeec1472f5a1d29bfec5b916e6ce2f277e74f7bc"
+            },
+            {
+              "id": "fire/fire-tornado",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "30c71e5927bdccf686550c7c8882a9c4bc8fe9886c2d142c4fd8dcecf9634390"
+            },
+            {
+              "id": "fire/fire-ring",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "7f5dbf7d9b00da51f393de234057167b9351d563d358fc266c9275bb2aab0b9c"
+            },
+            {
+              "id": "fire/flame-pillar",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "8f769dff7abb88b48f53a557464528a321220344f68ac4606f252d2b0a668779"
+            },
+            {
+              "id": "fire/meteor",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "66521ddcca2c3ad331119f574960d4b52c0ad1d3d95f727e0c24b45af294fcd1"
+            },
+            {
+              "id": "ice/freeze",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "5a9aab3fb9821107f404bd08b1381ce01536be64dd84f6cd543f4ec651de3dd0"
+            },
+            {
+              "id": "ice/frost-nova",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "872f3e9f45ff68eb4856f7d3faeab4cf5be785e7350ee5210c9b33e3226e90ca"
+            },
+            {
+              "id": "ice/ice-spikes",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "386b8b012f4bef8d6240349d9a61bcff2e1fc2b5aa04a75296a5548d750839b2"
+            },
+            {
+              "id": "ice/ice-shatter",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "1674b3715e6cece7f6cf20c5bae6282c9339e3608e453e8ab0a84c4cb11b2025"
+            },
+            {
+              "id": "ice/icicle-fall",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "bc63ac27992536872da5437fe61dae292cf18e1f33b29021edb9eca667ea22ba"
+            },
+            {
+              "id": "ice/snowflake-burst",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "44cb2d4e7b98fafa52ca7db17d9326b81e7691dcd11e91f0bfe4d68029ba9481"
+            },
+            {
+              "id": "ice/ice-crystal",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "401d637758e4158f8f34fbbdae69b7c3c534b3d996912e29f8772fbde7405069"
+            },
+            {
+              "id": "ice/ice-lance",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "ccc1b959a5847a01e45bb1adf98ba56705d9198abd584526969d171f1e5965d5"
+            },
+            {
+              "id": "ice/frost-breath",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "9b8a78fda89381694b0b8b822c806906bd4658448ea555c82bb6f77396887f65"
+            },
+            {
+              "id": "ice/blizzard-vortex",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "272d16fcbaef32669afe1ffe3c7c7247aa27902cddd026032f9e12fc729fa9b4"
+            },
+            {
+              "id": "actors/ice-caster",
+              "parameter": "idle",
+              "value": 2,
+              "roundTripSha256": "65236c9fd13db0b09c3a0e27311ac21649ab6b0f46d5d015ade048e6555cc498"
+            },
+            {
+              "id": "actors/training-dummy",
+              "parameter": "idle",
+              "value": 2,
+              "roundTripSha256": "2505a4e0260521c06baeab8ca78fff02ea0b3e7955be32e6878471a573af8b36"
+            },
+            {
+              "id": "weather/rain",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "10e863a35c5d85c1bc7f12487596ac729dee76cecb6764196cbfca2ba364ee88"
+            },
+            {
+              "id": "weather/snow",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "f6a880de4ad90724fd8912265aa4692449618c8860c9b7427b7e59d560363340"
+            },
+            {
+              "id": "weather/blizzard",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "f7216ca8312fe11f78794d80a816e9a760fd571d84b26a474dd8a99224441159"
+            },
+            {
+              "id": "weather/storm",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "25ac4b77567fb9a2fddcfc31dd7c8453ce0414b76666d8f8ec8890f620096914"
+            },
+            {
+              "id": "weather/fog",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "64de03d02bbc47f5abb008914ea9744721ef558cba5a30c0809eee1f25c56c3f"
+            },
+            {
+              "id": "weather/clouds",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "8af95d3935de85084863dcf5c99577ae6e6e774271facb33c838f8abbc70bb4d"
+            },
+            {
+              "id": "weather/aurora",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "63190ead774f310c1dd20d453dda13cb924f88e9e07cb3925299ff734b47a803"
+            },
+            {
+              "id": "weather/shooting-stars",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "91b4dde234b9ea742c6c4bad424b8dfdd7325e85f3312f3f120f5f9bf7e4c004"
+            },
+            {
+              "id": "weather/god-rays",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "ec631b86a95b5b72f2e0d0ead27be737ea5e5508ecb18bc9eaa63cc3c89f2093"
+            },
+            {
+              "id": "weather/fireflies",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "f3a28c9e1ee86f7341c352c70d3f11fc5b717d0be88274a6ccab6ec7098fcbb7"
+            },
+            {
+              "id": "weather/cherry-blossoms",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "03c0dcfea63ea65516aa4ad729beb221bbcadf2a795a0941996c3058a1452d95"
+            },
+            {
+              "id": "weather/falling-leaves",
+              "parameter": "light",
+              "value": 1.1,
+              "roundTripSha256": "e18253ad887f741bd93c8ebf0e00e1b7b162399389c85fdf06a3684527f0de39"
+            },
+            {
+              "id": "ui/damage-number",
+              "parameter": "size",
+              "value": 6,
+              "roundTripSha256": "5e96b34ac174b948147f16aebb73f7746c6c7313bc35d04176367601e9300346"
+            },
+            {
+              "id": "transitions/burn-away",
+              "parameter": "roughness",
+              "value": 22,
+              "roundTripSha256": "db548d191d3441ce86ca2574f74a89b71a352ad4f2cdb877fe1af65e9c457729"
+            },
+            {
+              "id": "moves/fireball-throw",
+              "parameter": "radius",
+              "value": 14,
+              "roundTripSha256": "4c511fa8728652a9ef446921189cfc44f11ab8f1d518cf204f0132eb8878df89"
+            },
+            {
+              "id": "explosions/firework-burst",
+              "parameter": "radius",
+              "value": 60,
+              "roundTripSha256": "5eea95e714b2988d8c14aebe5b1679473d9a8f8651a50b9719c33692676c93b9"
+            },
+            {
+              "id": "water/fountain",
+              "parameter": "height",
+              "value": 74,
+              "roundTripSha256": "6d429f3155740902492efc64679006e5122d088f9ad79d6cf3ff35bce5394f8c"
+            },
+            {
+              "id": "lightning/lightning-strike",
+              "parameter": "height",
+              "value": 104,
+              "roundTripSha256": "5fd26f8a265f33ab2eaef5ab1cb98dccbf01610d456bdc089662d5052cdf27bf"
+            },
+            {
+              "id": "scifi/force-field",
+              "parameter": "radius",
+              "value": 49,
+              "roundTripSha256": "9e2abf3d8c589fbc7a2ef1fc8b6ff236d45b6f28559ef47b3d1406f3c572ce07"
+            },
+            {
+              "id": "impacts/parry",
+              "parameter": "radius",
+              "value": 35,
+              "roundTripSha256": "2b3dc5b0f4c74932c64aed3b33184cb6248d16d7990b37f3d8d556741e65e905"
+            },
+            {
+              "id": "projectiles/laser-bolt",
+              "parameter": "distance",
+              "value": 186,
+              "roundTripSha256": "fc0947903e035946bf8e71099678ccf9ae53fe9e0a630f6c0e7350c89640bb5d"
+            },
+            {
+              "id": "spawn/respawn-beam",
+              "parameter": "height",
+              "value": 113,
+              "roundTripSha256": "2edc879b86e0314da80a925866c135d990ffb7c424ad053e5e7230423b26ba42"
+            },
+            {
+              "id": "arcane/rune-circle",
+              "parameter": "radius",
+              "value": 56,
+              "roundTripSha256": "87f18c7432438facfa33236af03fae888bad90d90357d4fcec5309280484ce90"
+            },
+            {
+              "id": "holy/heal",
+              "parameter": "rise",
+              "value": 67,
+              "roundTripSha256": "8cfb525dca19c604dee406a1c097c7e1edceb413ddc623390ccb4f2888fe5750"
+            },
+            {
+              "id": "shadow/black-hole",
+              "parameter": "radius",
+              "value": 39,
+              "roundTripSha256": "2d6fc67b953ef640ce816f7a4e37a57c96a7dbb20de3983d71cb89b5523fe5e3"
+            },
+            {
+              "id": "status/poisoned",
+              "parameter": "radius",
+              "value": 29,
+              "roundTripSha256": "54e11ce6d67c0b34f55909624edb13662e0a142233396c0f14c82acfda63fd4b"
+            },
+            {
+              "id": "nature/leaf-storm",
+              "parameter": "radius",
+              "value": 64,
+              "roundTripSha256": "33e96b5709a0e9e9b024044f8e98313077b543549cbf458134c70dec34ca5ac2"
+            },
+            {
+              "id": "pickups/coin-spin",
+              "parameter": "radius",
+              "value": 20,
+              "roundTripSha256": "20c2e47d0896bf79c02c298ff0de3a385fa8828c08bd036c681e05408b8f6cb2"
+            },
+            {
+              "id": "critters/butterfly",
+              "parameter": "span",
+              "value": 31,
+              "roundTripSha256": "6342eff09f29963b0a1275aea33cafee9eb08e7c3d8c0a1331b59262e141169e"
+            }
+          ]
+        },
+        {
+          "name": "external HYA is read-only and re-exports unchanged bytes",
+          "status": "passed",
+          "durationMs": 1857,
+          "detail": {
+            "sha256": "1abfd318267a521125485d8df1adb4bd956fd53af65d87b3747537e8857d3fc1"
+          }
+        },
+        {
+          "name": "playback, frame stepping, presentation controls and repeated switches",
+          "status": "passed",
+          "durationMs": 172424,
+          "detail": {
+            "switches": 265
+          }
+        },
+        {
+          "name": "desktop and mobile controls remain reachable",
+          "status": "passed",
+          "durationMs": 4889,
+          "detail": {
+            "height": 900,
+            "elements": [
+              {
+                "selector": "html",
+                "top": 0,
+                "bottom": 900,
+                "scrollTop": 0
+              },
+              {
+                "selector": "body",
+                "top": 0,
+                "bottom": 900,
+                "scrollTop": 0
+              },
+              {
+                "selector": ".app-shell",
+                "top": 72,
+                "bottom": 900,
+                "scrollTop": 0
+              },
+              {
+                "selector": ".sidebar",
+                "top": 72,
+                "bottom": 900,
+                "scrollTop": 0
+              },
+              {
+                "selector": ".workspace",
+                "top": 72,
+                "bottom": 900,
+                "scrollTop": 0
+              },
+              {
+                "selector": ".inspector",
+                "top": 72,
+                "bottom": 900,
+                "scrollTop": 0
+              }
+            ]
+          }
+        },
+        {
+          "name": "new batch gallery retains the selected effect and generated parameters",
+          "status": "passed",
+          "durationMs": 2420
+        },
+        {
+          "name": "new actor demonstrations can export and restore a pure effect",
+          "status": "passed",
+          "durationMs": 20482,
+          "detail": [
+            {
+              "id": "spawn/respawn-beam",
+              "sha256": "6ad5c63e2619aa3fc017b967d3743e0f71a23e20480c8a0848e53957fde7c664"
+            },
+            {
+              "id": "holy/heal",
+              "sha256": "d41f82570f13bcba13a171c7358345182bc6185da6aedf05397273d1eb3f5799"
+            },
+            {
+              "id": "status/poisoned",
+              "sha256": "8397e8637a0702575ee2628397b25997e8b19a218c4c08ef84456f7e35111513"
+            }
+          ]
+        },
+        {
+          "name": "text, color, seed and preset survive a fresh-page round trip",
+          "status": "passed",
+          "durationMs": 14788,
+          "detail": {
+            "color": "#55ddaa",
+            "text": "CRIT!",
+            "size": 4,
+            "sparks": 22,
+            "seed": 99
+          }
+        },
+        {
+          "name": "invalid numbers block stale downloads; ZIP contains all 53 native materials",
+          "status": "passed",
+          "durationMs": 3628,
+          "detail": {
+            "entries": 110,
+            "bytes": 2774810,
+            "sha256": "a13f6e02ac0fcb14d0efa99dda4ea8b20fd5cf63d2f6c00c4cd1f9b7d18ee379"
+          }
+        },
+        {
+          "name": "search, loop filters and all 21 categories expose pending migration honestly",
+          "status": "passed",
+          "durationMs": 4689,
+          "detail": {
+            "active": 53,
+            "pending": 12,
+            "categories": 22
+          }
+        },
+        {
+          "name": "legacy atlas HYA and presets cannot replace or export the current native effect",
+          "status": "passed",
+          "durationMs": 6004,
+          "detail": {
+            "oldHyaRejected": true,
+            "oldPresetRejected": true,
+            "pendingDeepLinkExplained": true
+          }
+        },
+        {
+          "name": "standalone game loads every native HYA, local edits and independent instances",
+          "status": "passed",
+          "durationMs": 15576,
+          "detail": {
+            "loaded": 53,
+            "localSha256": "f9117c0c5a47925390c6611198d2518676dc30ec1dd74ef9c588ae9e90eae671",
+            "instancesReleased": true,
+            "atlasRejected": true
+          }
+        },
+        {
+          "name": "weather palette, seed, light and density remain editable after cold HYA/preset import",
+          "status": "passed",
+          "durationMs": 133685,
+          "detail": [
+            {
+              "id": "weather/rain",
+              "bytes": 42788,
+              "sha256": "1141a8b248ff3b4d3051a9dddc87b9505a0901c446bc7c43b0e792360f8f42fd",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/snow",
+              "bytes": 32040,
+              "sha256": "c81e9f54310e8821354c237548892c46728de2f122867968cfde3b7fde0fc32d",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/blizzard",
+              "bytes": 39784,
+              "sha256": "5fc411201aeb687e7fb715b32d286bcc8bdef6d70062b9ad4e7bcd59b5fd181b",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/storm",
+              "bytes": 57468,
+              "sha256": "5f63aa88eec346f489e96d4c207ead549305b8f82f11fa9f054f529b70b3e5f6",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/fog",
+              "bytes": 37748,
+              "sha256": "51d16f02acb84263b691bc7c6f1eda4c358e3287e7fae07d7bdb4f5c325738be",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/clouds",
+              "bytes": 31492,
+              "sha256": "f52e0ea1e182745d8616288a02472b71c2bf899a66206af0cb1b2903f2c517d4",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/aurora",
+              "bytes": 43184,
+              "sha256": "0f0800215fdb25c26885e28e4d73bc3c3bb7b919c96320c88b0701e289f5e220",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/shooting-stars",
+              "bytes": 33368,
+              "sha256": "ae9a5ed96a9c7d23b3850d2a2102c49ac775b7417f54df42b71d003c5d7b2816",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/god-rays",
+              "bytes": 31016,
+              "sha256": "386bc08e92e3c05c6d2eab8d80e8fcc76d5c048afc5550fd6d7efa3992d05d8b",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/fireflies",
+              "bytes": 33640,
+              "sha256": "87fbe1e1aa90c05065b61809c4c6e3f85e4251794ca3f6c23fb69304482e67df",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/cherry-blossoms",
+              "bytes": 30984,
+              "sha256": "bc1bce8f2e8fdf2f4bed7505a15a23cc897282debfd530691a7301d2bd1156d1",
+              "coldEditable": true
+            },
+            {
+              "id": "weather/falling-leaves",
+              "bytes": 31968,
+              "sha256": "913ddb072b43539487bfff718ee9316d5418f79d053bd79774ae1bddf1713ec3",
+              "coldEditable": true
+            }
+          ]
+        },
+        {
+          "name": "all twelve weather HYA run in an independent game with two isolated workers and disposal",
+          "status": "passed",
+          "durationMs": 16262,
+          "detail": {
+            "effects": [
+              {
+                "id": "weather/rain",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/snow",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/blizzard",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/storm",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/fog",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/clouds",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/aurora",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/shooting-stars",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/god-rays",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/fireflies",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/cherry-blossoms",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "weather/falling-leaves",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              }
+            ],
+            "workersAfterNativeGeometrySwitch": 0
+          }
+        },
+        {
+          "name": "fire palette, seed, light and numeric controls remain editable after cold HYA/preset import",
+          "status": "passed",
+          "durationMs": 72326,
+          "detail": [
+            {
+              "id": "fire/campfire",
+              "bytes": 47284,
+              "sha256": "a89558e693672dbcae10a8ec904a8ee0ac6953c598cd1d896349bcbccb7c5596",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/torch",
+              "bytes": 42988,
+              "sha256": "5964a1fbd673d8319876db9680831677412e41c57b9c0d8da2f0b1f48acd86f2",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/candle",
+              "bytes": 38148,
+              "sha256": "b3909c46c6db1a95877cab6d64ca3c24312c3843fc0cc499a4b710c6d700cd27",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/brazier",
+              "bytes": 46424,
+              "sha256": "421705a544025c502705029888d4cc1af59a3ce350fb5614ade9bfea5b186ad4",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/spirit-flame",
+              "bytes": 34332,
+              "sha256": "ef4caaf7f3578018e2e01990d53cebdce2024973d38476c58708b6b6dfe1dac4",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/fireball",
+              "bytes": 43024,
+              "sha256": "ca8678ce9f80ed22cd72caef01a86f351320f353fce85db8f91d81965127dd95",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/fire-breath",
+              "bytes": 41428,
+              "sha256": "893d1e28006da1f92a70975b5b86a0270476f7f92b69db4ce83a1bec695f41eb",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/flamethrower",
+              "bytes": 42780,
+              "sha256": "77f980a70471cfbb843619b9b42ca11e32232de5f60bd3989013c4599f760268",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/fire-tornado",
+              "bytes": 38720,
+              "sha256": "10cb1c9707dc00b115d1720dc3315a4e21849a4a62773dde284daf8c0653b333",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/fire-ring",
+              "bytes": 90104,
+              "sha256": "861b9d5bfbc0d65020f82aa36bf6740108b5a19047b23c189c3e66d5bb2d1bb6",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/flame-pillar",
+              "bytes": 54136,
+              "sha256": "b90b6e6f09d44559842243e5dd5bd6532c7210ec0f0d521065df22063e646099",
+              "coldEditable": true
+            },
+            {
+              "id": "fire/meteor",
+              "bytes": 55016,
+              "sha256": "4b2c272f1b08be9124e469f64154e885d2f5194ada2e216af5e8a943def46b6a",
+              "coldEditable": true
+            }
+          ]
+        },
+        {
+          "name": "all twelve fire HYA run in an independent game with two isolated workers and disposal",
+          "status": "passed",
+          "durationMs": 13939,
+          "detail": {
+            "effects": [
+              {
+                "id": "fire/campfire",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/torch",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/candle",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/brazier",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/spirit-flame",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/fireball",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/fire-breath",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/flamethrower",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/fire-tornado",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/fire-ring",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/flame-pillar",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "fire/meteor",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              }
+            ],
+            "workersAfterNativeGeometrySwitch": 0
+          }
+        },
+        {
+          "name": "fire ring pure/performance and flamethrower original/refined modes export editable native HYA",
+          "status": "passed",
+          "durationMs": 21447,
+          "detail": [
+            {
+              "id": "fire/fire-ring",
+              "performance": false,
+              "duration": 3.933333333333333,
+              "sha256": "5d086e31b514fc4310ea5c63a2fd785aa5c67bd9284dc314473cffd3c9d30263"
+            },
+            {
+              "id": "fire/fire-ring",
+              "performance": true,
+              "duration": 4.4,
+              "sha256": "1570915725e7ab7fcdde2457200bb4f3136a546a4d7c28f2dbc5fe9e3ede0bf0"
+            },
+            {
+              "id": "fire/flamethrower",
+              "tipBlend": 0,
+              "sha256": "9ec27f6ae49d1f4ef03115d148bba670e70b836666703a4983e900fc0de25ba0"
+            },
+            {
+              "id": "fire/flamethrower",
+              "tipBlend": 40,
+              "sha256": "53f2aeec2ffefeb9cdfeb76bfbceef08e9ce2bf9170329487de769aca662ff8d"
+            }
+          ]
+        },
+        {
+          "name": "ice palette, seed, light and numeric controls remain editable after cold HYA/preset import",
+          "status": "passed",
+          "durationMs": 138772,
+          "detail": [
+            {
+              "id": "ice/freeze",
+              "bytes": 80508,
+              "sha256": "3526f53ed9fe854d10b7e38eb7e566df369b4b0920fec46a83c457557cb46253",
+              "coldEditable": true
+            },
+            {
+              "id": "ice/frost-nova",
+              "bytes": 55300,
+              "sha256": "c77ed01f308bc32f29f46011d10935f9b1887d919feee6f49031d8df4246c39d",
+              "coldEditable": true
+            },
+            {
+              "id": "ice/ice-spikes",
+              "bytes": 64956,
+              "sha256": "84775f479699c284e6426e7b1d5f6aa2b2873ac8abedb45eccfa701345a5fce6",
+              "coldEditable": true
+            },
+            {
+              "id": "ice/ice-shatter",
+              "bytes": 67664,
+              "sha256": "3c915a952ea3a4dbd3e00ebff57eb12e6460eb83b6aa3fd8cd04279c153ac81a",
+              "coldEditable": true
+            },
+            {
+              "id": "ice/icicle-fall",
+              "bytes": 63364,
+              "sha256": "db301c1ed2b402dfe54fe873191a961fb981a0452b44e23c77fd5848723f445f",
+              "coldEditable": true
+            },
+            {
+              "id": "ice/snowflake-burst",
+              "bytes": 48976,
+              "sha256": "1ac15f2f56ee68c880c8db03191803c86330b3609869c59d80bb1c34a1d7a7fb",
+              "coldEditable": true
+            },
+            {
+              "id": "ice/ice-crystal",
+              "bytes": 39328,
+              "sha256": "53d3310ef931841da1a6448d1432540f1d726af285dc70aaf5c7b7b3f2492604",
+              "coldEditable": true
+            },
+            {
+              "id": "ice/ice-lance",
+              "bytes": 37812,
+              "sha256": "ec3f8712f819e6d14c277e0175a08eb843e4857a59fb61905c9fd177f8549fa3",
+              "coldEditable": true
+            },
+            {
+              "id": "ice/frost-breath",
+              "bytes": 40776,
+              "sha256": "7e9bcd0a73d3e031c887efd47be4c69759ea8ea58ac887b26d3e9e95e45d5af8",
+              "coldEditable": true
+            },
+            {
+              "id": "ice/blizzard-vortex",
+              "bytes": 36784,
+              "sha256": "37035e21d4ee5228ad1f3f026d47181bb6eed88107fc9984d991711262d39991",
+              "coldEditable": true
+            }
+          ]
+        },
+        {
+          "name": "all ten ice HYA run in an independent game with two isolated workers and disposal",
+          "status": "passed",
+          "durationMs": 31730,
+          "detail": {
+            "effects": [
+              {
+                "id": "ice/freeze",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "ice/frost-nova",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "ice/ice-spikes",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "ice/ice-shatter",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "ice/icicle-fall",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "ice/snowflake-burst",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "ice/ice-crystal",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "ice/ice-lance",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "ice/frost-breath",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              },
+              {
+                "id": "ice/blizzard-vortex",
+                "twoWorkers": true,
+                "secondReleased": true,
+                "localEditedHya": true
+              }
+            ],
+            "workersAfterNativeGeometrySwitch": 0
+          }
+        },
+        {
+          "name": "custom freeze silhouettes and independent custom actors survive PNG, HYA and preset round trips",
+          "status": "passed",
+          "durationMs": 43301,
+          "detail": {
+            "freezeSha256": "66cb333f42c7bf071d9b058f6396eabc2428e4cc4981df08bc961ffdd2eed6d4",
+            "subjectSha256": "52466fb39844752b9bf8d00e20657e697081354c5b1e26c4a2dc2faa1c584357",
+            "independentCustomGame": true
+          }
+        },
+        {
+          "name": "subjects can be swapped in Gallery and a game without changing pure skill exports",
+          "status": "passed",
+          "durationMs": 17705,
+          "detail": {
+            "pureSkillUnchanged": true,
+            "sha256": "6ff4c1cf5e9b649063280efd2c39c3679632c818cafbc6199654b6da2e03d707",
+            "subjects": 2,
+            "subjectWorkersReleased": true
+          }
+        }
+      ],
+      "screenshots": [
+        "fire-campfire-default.png",
+        "fire-torch-default.png",
+        "fire-candle-default.png",
+        "fire-brazier-default.png",
+        "fire-spirit-flame-default.png",
+        "fire-fireball-default.png",
+        "fire-fire-breath-default.png",
+        "fire-flamethrower-default.png",
+        "fire-fire-tornado-default.png",
+        "fire-fire-ring-default.png",
+        "fire-flame-pillar-default.png",
+        "fire-meteor-default.png",
+        "ice-freeze-default.png",
+        "ice-frost-nova-default.png",
+        "ice-ice-spikes-default.png",
+        "ice-ice-shatter-default.png",
+        "ice-icicle-fall-default.png",
+        "ice-snowflake-burst-default.png",
+        "ice-ice-crystal-default.png",
+        "ice-ice-lance-default.png",
+        "ice-frost-breath-default.png",
+        "ice-blizzard-vortex-default.png",
+        "actors-ice-caster-default.png",
+        "actors-training-dummy-default.png",
+        "weather-rain-default.png",
+        "weather-snow-default.png",
+        "weather-blizzard-default.png",
+        "weather-storm-default.png",
+        "weather-fog-default.png",
+        "weather-clouds-default.png",
+        "weather-aurora-default.png",
+        "weather-shooting-stars-default.png",
+        "weather-god-rays-default.png",
+        "weather-fireflies-default.png",
+        "weather-cherry-blossoms-default.png",
+        "weather-falling-leaves-default.png",
+        "ui-damage-number-default.png",
+        "transitions-burn-away-default.png",
+        "moves-fireball-throw-default.png",
+        "explosions-firework-burst-default.png",
+        "water-fountain-default.png",
+        "lightning-lightning-strike-default.png",
+        "scifi-force-field-default.png",
+        "impacts-parry-default.png",
+        "projectiles-laser-bolt-default.png",
+        "spawn-respawn-beam-default.png",
+        "arcane-rune-circle-default.png",
+        "holy-heal-default.png",
+        "shadow-black-hole-default.png",
+        "status-poisoned-default.png",
+        "nature-leaf-storm-default.png",
+        "pickups-coin-spin-default.png",
+        "critters-butterfly-default.png",
+        "fire-campfire-edited.png",
+        "fire-torch-edited.png",
+        "fire-candle-edited.png",
+        "fire-brazier-edited.png",
+        "fire-spirit-flame-edited.png",
+        "fire-fireball-edited.png",
+        "fire-fire-breath-edited.png",
+        "fire-flamethrower-edited.png",
+        "fire-fire-tornado-edited.png",
+        "fire-fire-ring-edited.png",
+        "fire-flame-pillar-edited.png",
+        "fire-meteor-edited.png",
+        "ice-freeze-edited.png",
+        "ice-frost-nova-edited.png",
+        "ice-ice-spikes-edited.png",
+        "ice-ice-shatter-edited.png",
+        "ice-icicle-fall-edited.png",
+        "ice-snowflake-burst-edited.png",
+        "ice-ice-crystal-edited.png",
+        "ice-ice-lance-edited.png",
+        "ice-frost-breath-edited.png",
+        "ice-blizzard-vortex-edited.png",
+        "actors-ice-caster-edited.png",
+        "actors-training-dummy-edited.png",
+        "weather-rain-edited.png",
+        "weather-snow-edited.png",
+        "weather-blizzard-edited.png",
+        "weather-storm-edited.png",
+        "weather-fog-edited.png",
+        "weather-clouds-edited.png",
+        "weather-aurora-edited.png",
+        "weather-shooting-stars-edited.png",
+        "weather-god-rays-edited.png",
+        "weather-fireflies-edited.png",
+        "weather-cherry-blossoms-edited.png",
+        "weather-falling-leaves-edited.png",
+        "ui-damage-number-edited.png",
+        "transitions-burn-away-edited.png",
+        "moves-fireball-throw-edited.png",
+        "explosions-firework-burst-edited.png",
+        "water-fountain-edited.png",
+        "lightning-lightning-strike-edited.png",
+        "scifi-force-field-edited.png",
+        "impacts-parry-edited.png",
+        "projectiles-laser-bolt-edited.png",
+        "spawn-respawn-beam-edited.png",
+        "arcane-rune-circle-edited.png",
+        "holy-heal-edited.png",
+        "shadow-black-hole-edited.png",
+        "status-poisoned-edited.png",
+        "nature-leaf-storm-edited.png",
+        "pickups-coin-spin-edited.png",
+        "critters-butterfly-edited.png",
+        "mobile-inspector.png",
+        "gallery-desktop.png",
+        "gallery-batch-two.png",
+        "native-game-two-instances.png",
+        "weather-rain-palette-seed.png",
+        "weather-snow-palette-seed.png",
+        "weather-blizzard-palette-seed.png",
+        "weather-storm-palette-seed.png",
+        "weather-fog-palette-seed.png",
+        "weather-clouds-palette-seed.png",
+        "weather-aurora-palette-seed.png",
+        "weather-shooting-stars-palette-seed.png",
+        "weather-god-rays-palette-seed.png",
+        "weather-fireflies-palette-seed.png",
+        "weather-cherry-blossoms-palette-seed.png",
+        "weather-falling-leaves-palette-seed.png",
+        "weather-rain-game-dual.png",
+        "weather-snow-game-dual.png",
+        "weather-blizzard-game-dual.png",
+        "weather-storm-game-dual.png",
+        "weather-fog-game-dual.png",
+        "weather-clouds-game-dual.png",
+        "weather-aurora-game-dual.png",
+        "weather-shooting-stars-game-dual.png",
+        "weather-god-rays-game-dual.png",
+        "weather-fireflies-game-dual.png",
+        "weather-cherry-blossoms-game-dual.png",
+        "weather-falling-leaves-game-dual.png",
+        "fire-campfire-palette-seed.png",
+        "fire-torch-palette-seed.png",
+        "fire-candle-palette-seed.png",
+        "fire-brazier-palette-seed.png",
+        "fire-spirit-flame-palette-seed.png",
+        "fire-fireball-palette-seed.png",
+        "fire-fire-breath-palette-seed.png",
+        "fire-flamethrower-palette-seed.png",
+        "fire-fire-tornado-palette-seed.png",
+        "fire-fire-ring-palette-seed.png",
+        "fire-flame-pillar-palette-seed.png",
+        "fire-meteor-palette-seed.png",
+        "fire-campfire-game-dual.png",
+        "fire-torch-game-dual.png",
+        "fire-candle-game-dual.png",
+        "fire-brazier-game-dual.png",
+        "fire-spirit-flame-game-dual.png",
+        "fire-fireball-game-dual.png",
+        "fire-fire-breath-game-dual.png",
+        "fire-flamethrower-game-dual.png",
+        "fire-fire-tornado-game-dual.png",
+        "fire-fire-ring-game-dual.png",
+        "fire-flame-pillar-game-dual.png",
+        "fire-meteor-game-dual.png",
+        "flamethrower-tip-0.png",
+        "flamethrower-tip-40.png",
+        "ice-freeze-palette-seed.png",
+        "ice-frost-nova-palette-seed.png",
+        "ice-ice-spikes-palette-seed.png",
+        "ice-ice-shatter-palette-seed.png",
+        "ice-icicle-fall-palette-seed.png",
+        "ice-snowflake-burst-palette-seed.png",
+        "ice-ice-crystal-palette-seed.png",
+        "ice-ice-lance-palette-seed.png",
+        "ice-frost-breath-palette-seed.png",
+        "ice-blizzard-vortex-palette-seed.png",
+        "ice-freeze-game-dual.png",
+        "ice-frost-nova-game-dual.png",
+        "ice-ice-spikes-game-dual.png",
+        "ice-ice-shatter-game-dual.png",
+        "ice-icicle-fall-game-dual.png",
+        "ice-snowflake-burst-game-dual.png",
+        "ice-ice-crystal-game-dual.png",
+        "ice-ice-lance-game-dual.png",
+        "ice-frost-breath-game-dual.png",
+        "ice-blizzard-vortex-game-dual.png",
+        "ice-freeze-custom-subject-game.png",
+        "nova-preview-ice-caster.png",
+        "nova-preview-training-dummy.png",
+        "nova-game-ice-caster.png",
+        "nova-game-training-dummy.png"
+      ],
+      "consoleErrors": [],
+      "sourceHashes": {
+        "src/ice-meta.ts": "4ab5becd45f32b6e7548735214fa1fa3617f5bc0e571ff06b8be94c097787197",
+        "src/compiler/ice-native.ts": "c6302b62591adfda99cca2794476ae54c8e36bba83043ecda46c9c979c6a7182",
+        "src/compiler/ice-programs.ts": "e09afc3bf1c7bb3b7e631e0aa9cabc9296c31480f1c93ca9f5c260074a24932d",
+        "src/compiler/ice-input.ts": "67227e6269bfcafe05f4eb78b43c9ac4c13dbad03b5463e966c41edba81c2272",
+        "native/ice/manifest.json": "be85ebb52fc0386a4e2f802604c3a1cdbaad18452557f5bb3b1df8af278c5840",
+        "native/actors/manifest.json": "0f4d3601d7c30cfc1b6e444562b757e02f5af4ca659b31fe5bb528a7bc7c3b51",
+        "src/actor-catalog.ts": "d9e202792dffc3ab8fb3eb75a3c44ef50796cc0b3cc76319294e3eb359bdb4e0",
+        "src/compiler/actor-native.ts": "718560d58c4f6cd43bec573858a4624ce91d875c69e9d207888c0ac6446a1e4c",
+        "src/compiler/actor-programs.ts": "f7ed3f49a145c15270d5575a42b59d7df0f363e39cd2033413b26b55f9ddee8e",
+        "src/compiler/fire-native.ts": "8b6af3bc72eea8c02567dc4f2e2e016fc7732916a37b2b008c3bb77292d17941",
+        "src/compiler/fire-programs.ts": "825e6c13a7d05e1da47aba7db5aa32aee662e4cb92c948076f43c7a2d7dffe66",
+        "src/fire-meta.ts": "189006596475ff4a1ad5b19abf355b6e0c605cdf5cd1a961bea8d196a6e15525",
+        "native/fire/manifest.json": "716fee96158490f4a286113a0307d25f45f2ea544747709974d708af6eea1159",
+        "src/assemblyscript-notice.ts": "f8a8729c568cb18ddf917dedcd4162952d779aa6976a067c89a9bbe80927a4e5",
+        "src/compiler/weather-native.ts": "7ceaa28fe3700799e1888c7506af307e1ac41ff4847cd9fea53bf48df9b2a4f9",
+        "src/compiler/weather-programs.ts": "c3c0026b581981e55e7290492a1d55e9c803ce503c490df5097290e007ff71cf",
+        "src/weather-meta.ts": "a32d1658188161c2109045ae42a7e011962403010e14a0d9e93b00e5d26a2f99",
+        "native/weather/manifest.json": "5577e8dcf890154eb8953240d1c2b410e26942260a7474eb3964750be708438f",
+        "src/native-policy.ts": "547a005bcbd2da2e83c950d7f032de5ff27f43a0a786fef65200d9472d732cab",
+        "scripts/native-browser-qa.mjs": "23c9323b52cc531be9ebecef9087d2147161c779fa7572c3ac5b21e465418c84",
+        "AGENTS.md": "1493c33a74d64e043b47b883663c60a808f2a79dcc2b6b0e369c19fdd76e7698",
+        "src/app.ts": "84ee4c7ac9ff67c1c2ce2494d17948276ab336de8811ddf5b2e2c108bac0f64e",
+        "src/preview.ts": "5e52ec2ebf5bc35cdcabf6885249caaddea5d659947ff409976687d662faa6a7",
+        "src/consumer.ts": "52af437526e136bca5c2839fc74402ba99a8564d34b95d1095ed6d602b135c3e",
+        "src/gallery.html": "8c4f6ec75ef6bd46456ee3791cb4a3faefb42d62ae81e3c962070dd0fd61b0df",
+        "src/consumer.html": "931c391ff5f11ea4232cbd0b66c7e3c4d68037814a88d7df3d5f20afb3402331",
+        "src/style.css": "33f40bd1833d0df8663ac83aa30a1d259023fbc626efb7c154d32873bbf1c1c8",
+        "src/catalog.ts": "df48c21393f6f7b03259199fb6f3bdc9d27ace61e6111fb77b47ebba27bae85d",
+        "src/compiler/actor.ts": "8b379aae7ce81e1fb7432ee341b3504b1a085e46d57a5961aa8716e2bcfa821d",
+        "src/compiler/index.ts": "59bf7d444314aad572326775d61e9a77a7589900ce09022be3072ef0ccb6d945",
+        "src/compiler/builder.ts": "e060acbcec7f35fd8d2326b14e792dd51bae15c606d8ec3757f2d18d6584e2ec",
+        "src/compiler/recipes.ts": "007a9e1d71840e8164bbb509faa655e53a34015bbe51682e241afcdd8687cb77",
+        "src/compiler/next-recipes.ts": "128a3cf28fcd9ee80c08f218fb32af8501f013d45f50fc22325edc20dc43d4c8",
+        "src/compiler/thumbnail.ts": "7cdcc6ac49e9ca1480a0a022ace4291375a0be7f51bb8ea562a58f69afb0a32f",
+        "src/export.ts": "8c0e18b351f91c19bb201bdcbd2e835039637e22d11a0f54e8a2f328e18de11e",
+        "src/compiler/melee.ts": "efa9264fbd6e1be98ab9e5679ae2b0e87e12d157b98e73a85d0e89c9cd949edf",
+        "src/compiler/melee-source.js": "321362f4b80cbe2d34e6e1642143fedc38fc8cb04ab51a467af77ed5492461f5",
+        "src/compiler/png.ts": "4c74f96acbecdb99a3106f53f541760f56a8e3670fc17143df471ab5e8aa05ef",
+        "src/compiler/fire.ts": "eeaf5b2334d823746b034be8c09885ee05c20709817fcb7eea77b29a195f1d45",
+        "src/compiler/fire-source.js": "46728a60dc2e2133d235a739a882d2b7e4d1351796b29d61649e040e2be57709",
+        "src/compiler/refinements/flamethrower.js": "f6b5505f380a03508938adb0993ba84d8978fc565a305bd5421e6a257f2076f1",
+        "src/compiler/frame-atlas.ts": "808ae863ea262f7f557410e6b540b0b970470d0b1868043f64fe9442fcf27c63",
+        "src/fire-catalog.ts": "04bffe6280d7a11a09ce0359a8b4ce64c295443effe91ee084b28b456a629f13",
+        "src/ice-catalog.ts": "de2d2ee3422e694658f9609b25424772c6813af636632535d0c484aa3c485483",
+        "src/compiler/ice.ts": "851dcd37afd0f1637f0613685132e8b887adc52e182c54b2f078f686aa98875c",
+        "src/compiler/ice-source.js": "1a7924446782e92968147a713080e9c1d2dd88c27293a895155394360145a484",
+        "src/compiler/ice-actor.js": "c5f4ff28e9e16ce82a8f7840ac7db32561a855ee3d7d8ea4668779d6f1f06e2a",
+        "vendor/pixelfx/UPSTREAM.json": "30cb264ef0075b503a32aa6604dc9e4b68fe809e1c0589837d5e8e3b5f3fb962",
+        "src/melee-catalog.ts": "7f422e00ecda41885262a358aac862cb26dc573537995cc74458b31bea4d31cf",
+        "src/self-contained.ts": "90508f4ffbac0fbb4958bdadb7401fa85bb0740eeb2e880702be34999dc5d592",
+        "src/third-party.ts": "e353f698e8cbaf910b87fa4caf28060bdbaa3dfec6084b875e4aa32ba1bb950b",
+        "src/hya-format.ts": "3e10b85da13c566f5f56b43557a521776c0a79cab0ae6b466bc6a649c6d4c057",
+        "src/compile-async.ts": "a7b250f2ca6b9185f456fb3c88aa85cb5a2c1ef913249c0dac62e5eb1fcaa0ef",
+        "src/compiler-worker.ts": "560ea426e1f257497186064c67a10702aa1e622a3dd940dc1610fb5906cf6dbe",
+        "src/weather-catalog.ts": "f9edb70ebe1231a5f14e8a922513c6412b957ae4a7c768111d3606e8e02eab7d",
+        "src/compiler/weather.ts": "5921ab684f57057bea87b2048735e68dd36feca86e86f7432b8a369d9273777d",
+        "src/compiler/weather-source.js": "1cc35164ab65415fe2598a86d20507823cc99e56f3bd23e1a88758439db13cac",
+        "index.html": "15c582465facf23552e90a686031ddd19616a48024d3fb92970e123d79f110c0",
+        "examples/game-consumer/index.html": "8defd4a001312af0f7ce3c6a72f20df7d4cb83d8c2f9d55643fc9da9cd82799c",
+        "scripts/build.mjs": "e898646b7b54abd6166f2f4db7e845a4de5e365c5e92185b1b07a4bc267bee74",
+        "scripts/browser-qa.mjs": "c5ea06e970d00454e78fa94bf203744f3f7b219a1f51ab3b4ac712e1c2179995",
+        ".vscode/settings.json": "07b5a8da14b878a72c549ac7565327604c2f83b418ef6b1bdeb9930392af1282"
+      },
+      "bundleHashes": {
+        "chunks/opentype.module-Bm-G2bxo.js": "f52fbfe0b9dbd11c6b85738863923d4d0488eb0158b0619f62c946dc8e024089",
+        "chunks/preview-6EcMEzJe.js": "e78c59d536635639788ad62135d78dfc7c222ffc869ba9578f551b6a22af82e2",
+        "chunks/preview-B8QGzZxt.js": "4dcf6634e86046f1cf94eb454832b95c78d370ad1111db42e5c06fabaa0a9c8a",
+        "chunks/preview-BCp2R9iM.js": "7a42f91ef8785871244050bdd7958147b889044a0ea14ae6d4286291ecab642c",
+        "chunks/preview-C6r4EPlM.js": "1c1cddbc30181e86e7eec31bf20c1da5ab00c0b0c67f35c89072118c8e117bf4",
+        "chunks/preview-CxvOMWzY.js": "4ac17f260fb68fd3774140f8b62ce4dcf2bba17bad899894909ced7e788f4af7",
+        "chunks/preview-CybV0rZl.js": "3edfc91ebae08488b87c56cec99d6617dbce09c1ed40b3589a3900f1e7321341",
+        "chunks/preview-D-zpE4fp.js": "443eab5244937ce0ec67b873b2d3894537aaed3439e0993bc86b0923d9a73317",
+        "chunks/preview-XApuGqrf.js": "6448d849d15f872c158411c2aa59bcb7beb385177f9e3696422958f25d340a9c",
+        "consumer.html": "931c391ff5f11ea4232cbd0b66c7e3c4d68037814a88d7df3d5f20afb3402331",
+        "consumer.js": "638525a3f7a580fb83aff631b6c83428f9c7069242cbb0aa1c8f58dd4cc31ace",
+        "gallery.js": "293d99c4bdb6d9a293b75b2e774559e60b1e11dfec39935ea3238f28defbb2c2",
+        "index.html": "8c4f6ec75ef6bd46456ee3791cb4a3faefb42d62ae81e3c962070dd0fd61b0df",
+        "style.css": "33f40bd1833d0df8663ac83aa30a1d259023fbc626efb7c154d32873bbf1c1c8",
+        "ui-theme.css": "6597f6ba7b35318b9a38f266ad54faccd3fe240c374bae240a42ea01551490bd"
+      },
+      "browser": "158.0.8127.37",
+      "status": "passed",
+      "finishedAt": "2026-11-29T01:55:18.980Z"
+    },
+    "followup": {
+      "partial": true,
+      "filter": "custom freeze silhouettes|subjects can be swapped|subject origins align",
+      "startedAt": "2026-11-29T02:00:23.060Z",
+      "base": "http://127.0.0.1:54918",
+      "effects": 53,
+      "categories": 22,
+      "batchTwo": [
+        "explosions/firework-burst",
+        "water/fountain",
+        "lightning/lightning-strike",
+        "scifi/force-field",
+        "impacts/parry",
+        "projectiles/laser-bolt",
+        "spawn/respawn-beam",
+        "arcane/rune-circle",
+        "holy/heal",
+        "shadow/black-hole",
+        "status/poisoned",
+        "nature/leaf-storm",
+        "pickups/coin-spin",
+        "critters/butterfly"
+      ],
+      "checks": [
+        {
+          "name": "custom freeze silhouettes and independent custom actors survive PNG, HYA and preset round trips",
+          "status": "passed",
+          "durationMs": 49461,
+          "detail": {
+            "freezeSha256": "66cb333f42c7bf071d9b058f6396eabc2428e4cc4981df08bc961ffdd2eed6d4",
+            "subjectSha256": "52466fb39844752b9bf8d00e20657e697081354c5b1e26c4a2dc2faa1c584357",
+            "independentCustomGame": true
+          }
+        },
+        {
+          "name": "subjects can be swapped in Gallery and a game without changing pure skill exports",
+          "status": "passed",
+          "durationMs": 12903,
+          "detail": {
+            "pureSkillUnchanged": true,
+            "sha256": "6ff4c1cf5e9b649063280efd2c39c3679632c818cafbc6199654b6da2e03d707",
+            "subjects": 2,
+            "subjectWorkersReleased": true
+          }
+        },
+        {
+          "name": "subject origins align feet with the skill in screen-down and world-up coordinates, including mirror",
+          "status": "passed",
+          "durationMs": 7482,
+          "detail": [
+            {
+              "flip": false,
+              "foot": {
+                "y": 125,
+                "x0": 29,
+                "x1": 34,
+                "count": 752,
+                "width": 349,
+                "height": 150
+              },
+              "expectedX": 31.5,
+              "expectedY": 125
+            },
+            {
+              "flip": true,
+              "foot": {
+                "y": 125,
+                "x0": 314,
+                "x1": 319,
+                "count": 752,
+                "width": 349,
+                "height": 150
+              },
+              "expectedX": 316.5,
+              "expectedY": 125
+            }
+          ]
+        }
+      ],
+      "screenshots": [
+        "ice-freeze-custom-subject-game.png",
+        "nova-preview-ice-caster.png",
+        "nova-preview-training-dummy.png",
+        "nova-game-ice-caster.png",
+        "nova-game-training-dummy.png",
+        "subject-origin-false.png",
+        "subject-origin-true.png"
+      ],
+      "consoleErrors": [],
+      "sourceHashes": {
+        "src/ice-meta.ts": "4ab5becd45f32b6e7548735214fa1fa3617f5bc0e571ff06b8be94c097787197",
+        "src/compiler/ice-native.ts": "c6302b62591adfda99cca2794476ae54c8e36bba83043ecda46c9c979c6a7182",
+        "src/compiler/ice-programs.ts": "e09afc3bf1c7bb3b7e631e0aa9cabc9296c31480f1c93ca9f5c260074a24932d",
+        "src/compiler/ice-input.ts": "67227e6269bfcafe05f4eb78b43c9ac4c13dbad03b5463e966c41edba81c2272",
+        "native/ice/manifest.json": "be85ebb52fc0386a4e2f802604c3a1cdbaad18452557f5bb3b1df8af278c5840",
+        "native/actors/manifest.json": "0f4d3601d7c30cfc1b6e444562b757e02f5af4ca659b31fe5bb528a7bc7c3b51",
+        "src/actor-catalog.ts": "d9e202792dffc3ab8fb3eb75a3c44ef50796cc0b3cc76319294e3eb359bdb4e0",
+        "src/compiler/actor-native.ts": "718560d58c4f6cd43bec573858a4624ce91d875c69e9d207888c0ac6446a1e4c",
+        "src/compiler/actor-programs.ts": "f7ed3f49a145c15270d5575a42b59d7df0f363e39cd2033413b26b55f9ddee8e",
+        "src/compiler/fire-native.ts": "8b6af3bc72eea8c02567dc4f2e2e016fc7732916a37b2b008c3bb77292d17941",
+        "src/compiler/fire-programs.ts": "825e6c13a7d05e1da47aba7db5aa32aee662e4cb92c948076f43c7a2d7dffe66",
+        "src/fire-meta.ts": "189006596475ff4a1ad5b19abf355b6e0c605cdf5cd1a961bea8d196a6e15525",
+        "native/fire/manifest.json": "716fee96158490f4a286113a0307d25f45f2ea544747709974d708af6eea1159",
+        "src/assemblyscript-notice.ts": "f8a8729c568cb18ddf917dedcd4162952d779aa6976a067c89a9bbe80927a4e5",
+        "src/compiler/weather-native.ts": "7ceaa28fe3700799e1888c7506af307e1ac41ff4847cd9fea53bf48df9b2a4f9",
+        "src/compiler/weather-programs.ts": "c3c0026b581981e55e7290492a1d55e9c803ce503c490df5097290e007ff71cf",
+        "src/weather-meta.ts": "a32d1658188161c2109045ae42a7e011962403010e14a0d9e93b00e5d26a2f99",
+        "native/weather/manifest.json": "5577e8dcf890154eb8953240d1c2b410e26942260a7474eb3964750be708438f",
+        "src/native-policy.ts": "547a005bcbd2da2e83c950d7f032de5ff27f43a0a786fef65200d9472d732cab",
+        "scripts/native-browser-qa.mjs": "7429480fc66b942a37464e05646ebda9a4a0eaf20eb4243f29d435538882a6bd",
+        "AGENTS.md": "1493c33a74d64e043b47b883663c60a808f2a79dcc2b6b0e369c19fdd76e7698",
+        "src/app.ts": "84ee4c7ac9ff67c1c2ce2494d17948276ab336de8811ddf5b2e2c108bac0f64e",
+        "src/preview.ts": "9f9262d8e316598298ad6ef23e8e94281e052e05c4e0e239a747637d3b080fa4",
+        "src/consumer.ts": "505cb1f040e4cb97359cf31521879fe5774fa0677bd139efb3ed3f4dc9222a64",
+        "src/gallery.html": "8c4f6ec75ef6bd46456ee3791cb4a3faefb42d62ae81e3c962070dd0fd61b0df",
+        "src/consumer.html": "931c391ff5f11ea4232cbd0b66c7e3c4d68037814a88d7df3d5f20afb3402331",
+        "src/style.css": "33f40bd1833d0df8663ac83aa30a1d259023fbc626efb7c154d32873bbf1c1c8",
+        "src/catalog.ts": "df48c21393f6f7b03259199fb6f3bdc9d27ace61e6111fb77b47ebba27bae85d",
+        "src/compiler/actor.ts": "8b379aae7ce81e1fb7432ee341b3504b1a085e46d57a5961aa8716e2bcfa821d",
+        "src/compiler/index.ts": "59bf7d444314aad572326775d61e9a77a7589900ce09022be3072ef0ccb6d945",
+        "src/compiler/builder.ts": "e060acbcec7f35fd8d2326b14e792dd51bae15c606d8ec3757f2d18d6584e2ec",
+        "src/compiler/recipes.ts": "007a9e1d71840e8164bbb509faa655e53a34015bbe51682e241afcdd8687cb77",
+        "src/compiler/next-recipes.ts": "128a3cf28fcd9ee80c08f218fb32af8501f013d45f50fc22325edc20dc43d4c8",
+        "src/compiler/thumbnail.ts": "7cdcc6ac49e9ca1480a0a022ace4291375a0be7f51bb8ea562a58f69afb0a32f",
+        "src/export.ts": "8c0e18b351f91c19bb201bdcbd2e835039637e22d11a0f54e8a2f328e18de11e",
+        "src/compiler/melee.ts": "efa9264fbd6e1be98ab9e5679ae2b0e87e12d157b98e73a85d0e89c9cd949edf",
+        "src/compiler/melee-source.js": "321362f4b80cbe2d34e6e1642143fedc38fc8cb04ab51a467af77ed5492461f5",
+        "src/compiler/png.ts": "4c74f96acbecdb99a3106f53f541760f56a8e3670fc17143df471ab5e8aa05ef",
+        "src/compiler/fire.ts": "eeaf5b2334d823746b034be8c09885ee05c20709817fcb7eea77b29a195f1d45",
+        "src/compiler/fire-source.js": "46728a60dc2e2133d235a739a882d2b7e4d1351796b29d61649e040e2be57709",
+        "src/compiler/refinements/flamethrower.js": "f6b5505f380a03508938adb0993ba84d8978fc565a305bd5421e6a257f2076f1",
+        "src/compiler/frame-atlas.ts": "808ae863ea262f7f557410e6b540b0b970470d0b1868043f64fe9442fcf27c63",
+        "src/fire-catalog.ts": "04bffe6280d7a11a09ce0359a8b4ce64c295443effe91ee084b28b456a629f13",
+        "src/ice-catalog.ts": "de2d2ee3422e694658f9609b25424772c6813af636632535d0c484aa3c485483",
+        "src/compiler/ice.ts": "851dcd37afd0f1637f0613685132e8b887adc52e182c54b2f078f686aa98875c",
+        "src/compiler/ice-source.js": "1a7924446782e92968147a713080e9c1d2dd88c27293a895155394360145a484",
+        "src/compiler/ice-actor.js": "c5f4ff28e9e16ce82a8f7840ac7db32561a855ee3d7d8ea4668779d6f1f06e2a",
+        "vendor/pixelfx/UPSTREAM.json": "30cb264ef0075b503a32aa6604dc9e4b68fe809e1c0589837d5e8e3b5f3fb962",
+        "src/melee-catalog.ts": "7f422e00ecda41885262a358aac862cb26dc573537995cc74458b31bea4d31cf",
+        "src/self-contained.ts": "90508f4ffbac0fbb4958bdadb7401fa85bb0740eeb2e880702be34999dc5d592",
+        "src/third-party.ts": "e353f698e8cbaf910b87fa4caf28060bdbaa3dfec6084b875e4aa32ba1bb950b",
+        "src/hya-format.ts": "3e10b85da13c566f5f56b43557a521776c0a79cab0ae6b466bc6a649c6d4c057",
+        "src/compile-async.ts": "a7b250f2ca6b9185f456fb3c88aa85cb5a2c1ef913249c0dac62e5eb1fcaa0ef",
+        "src/compiler-worker.ts": "560ea426e1f257497186064c67a10702aa1e622a3dd940dc1610fb5906cf6dbe",
+        "src/weather-catalog.ts": "f9edb70ebe1231a5f14e8a922513c6412b957ae4a7c768111d3606e8e02eab7d",
+        "src/compiler/weather.ts": "5921ab684f57057bea87b2048735e68dd36feca86e86f7432b8a369d9273777d",
+        "src/compiler/weather-source.js": "1cc35164ab65415fe2598a86d20507823cc99e56f3bd23e1a88758439db13cac",
+        "index.html": "15c582465facf23552e90a686031ddd19616a48024d3fb92970e123d79f110c0",
+        "examples/game-consumer/index.html": "8defd4a001312af0f7ce3c6a72f20df7d4cb83d8c2f9d55643fc9da9cd82799c",
+        "scripts/build.mjs": "e898646b7b54abd6166f2f4db7e845a4de5e365c5e92185b1b07a4bc267bee74",
+        "scripts/browser-qa.mjs": "c5ea06e970d00454e78fa94bf203744f3f7b219a1f51ab3b4ac712e1c2179995",
+        ".vscode/settings.json": "07b5a8da14b878a72c549ac7565327604c2f83b418ef6b1bdeb9930392af1282"
+      },
+      "bundleHashes": {
+        "chunks/opentype.module-Bm-G2bxo.js": "f52fbfe0b9dbd11c6b85738863923d4d0488eb0158b0619f62c946dc8e024089",
+        "chunks/preview-6EcMEzJe.js": "e78c59d536635639788ad62135d78dfc7c222ffc869ba9578f551b6a22af82e2",
+        "chunks/preview-B8QGzZxt.js": "4dcf6634e86046f1cf94eb454832b95c78d370ad1111db42e5c06fabaa0a9c8a",
+        "chunks/preview-BCp2R9iM.js": "7a42f91ef8785871244050bdd7958147b889044a0ea14ae6d4286291ecab642c",
+        "chunks/preview-C6r4EPlM.js": "1c1cddbc30181e86e7eec31bf20c1da5ab00c0b0c67f35c89072118c8e117bf4",
+        "chunks/preview-CxvOMWzY.js": "4ac17f260fb68fd3774140f8b62ce4dcf2bba17bad899894909ced7e788f4af7",
+        "chunks/preview-CybV0rZl.js": "3edfc91ebae08488b87c56cec99d6617dbce09c1ed40b3589a3900f1e7321341",
+        "chunks/preview-D-zpE4fp.js": "443eab5244937ce0ec67b873b2d3894537aaed3439e0993bc86b0923d9a73317",
+        "chunks/preview-X29Gfbyf.js": "f2ce93f221327651b012da96e5fe8b4aaacea510cb7ca52387d0937fbbc6e84f",
+        "chunks/preview-XApuGqrf.js": "6448d849d15f872c158411c2aa59bcb7beb385177f9e3696422958f25d340a9c",
+        "consumer.html": "931c391ff5f11ea4232cbd0b66c7e3c4d68037814a88d7df3d5f20afb3402331",
+        "consumer.js": "d2959af1949824a41d576d95fdd555fbb91ebdd6ea8b395d8b0b2cee650830f1",
+        "gallery.js": "3054a70d21752a5139cb670f25f00f9ac8a3cd38aeda0e18d1edb40ed6546fba",
+        "index.html": "8c4f6ec75ef6bd46456ee3791cb4a3faefb42d62ae81e3c962070dd0fd61b0df",
+        "style.css": "33f40bd1833d0df8663ac83aa30a1d259023fbc626efb7c154d32873bbf1c1c8",
+        "ui-theme.css": "6597f6ba7b35318b9a38f266ad54faccd3fe240c374bae240a42ea01551490bd"
+      },
+      "browser": "158.0.8127.37",
+      "status": "passed",
+      "finishedAt": "2026-11-29T02:01:39.666Z"
+    }
+  }
+}

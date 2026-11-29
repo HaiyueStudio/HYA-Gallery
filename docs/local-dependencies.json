@@ -1,0 +1,52 @@
+{
+  "dependencies": [
+    {
+      "name": "@haiyue/engine",
+      "version": "0.2.4",
+      "source": {
+        "sha256": "9ec950a2bcc84b5e2eeaad06e0f7dfd403d111111f78d3e732cd2e886972711b",
+        "files": 677
+      },
+      "dist": {
+        "sha256": "1de58c2512e858963844162b9ae1e9e47e088e001ac13b70d41e29aa362e4bd2",
+        "files": 165
+      }
+    },
+    {
+      "name": "@haiyue/animation-spec",
+      "version": "0.2.2",
+      "source": {
+        "sha256": "92fbe90da39057376fc9b7f0c95faf9b996d995c238278d69687f57545bb23fc",
+        "files": 98
+      },
+      "dist": {
+        "sha256": "4a9385d2ee83faf63924164f108b3545d23339206f3fb3a7f0b756e9b3ba2e1d",
+        "files": 15
+      }
+    },
+    {
+      "name": "@haiyue/extensions",
+      "version": "0.2.4",
+      "source": {
+        "sha256": "b5d9680f2d06951b44203fda3c1b7b43bb09570c3104a6f3e6c6712920e4ff5c",
+        "files": 513
+      },
+      "dist": {
+        "sha256": "8d3182f0314dfbf7c25c891f226bfe8d063648ccf4a2ae934c7028a67f7990ff",
+        "files": 103
+      }
+    },
+    {
+      "name": "@haiyue/ui",
+      "version": "0.4.1",
+      "source": {
+        "sha256": "bbb785145d4b0aa7db58c627887d1fb80e7faadc623070af5da392d7bd9c10bc",
+        "files": 114
+      },
+      "dist": {
+        "sha256": "fd6f9b949b7f5ccfc9f0f6e3ac4cbcb69dfd2c55b3afb8fadc4b9dcd8afda68f",
+        "files": 114
+      }
+    }
+  ]
+}

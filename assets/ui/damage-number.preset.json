@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ui/damage-number",
+  "parameters": {
+    "color": "#ff657f",
+    "text": "-128",
+    "size": 4,
+    "sparks": 22,
+    "seed": 7
+  }
+}

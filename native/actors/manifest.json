@@ -1,0 +1,16 @@
+{
+  "abi": "wasm32-rgba-v1",
+  "compiler": "assemblyscript@0.28.20",
+  "sources": {
+    "ice-caster.ts": "f3b8879889d7967ca026cbf00cf9aeddd14d1e21c628bf0a864f90e4ebedcaec",
+    "training-dummy.ts": "358c16321b9d5aa9cc7b03ae3f903ad281cf33752acc32d5c15394a1c00b3299",
+    "../ice/freeze-input.ts": "ba9e622f0086a101660c48a443c4797ceec5924b201e1e939633dc94d00caaa5",
+    "../ice/core.ts": "c30874cdbee2084de2617f4243ad1dfab49ae65edd8290486a5696e2f162f6f7",
+    "../fire/core.ts": "cf142cbe5ae4fadd61dd8bbeaf42ba2c86ef5caf3ece8589747318a52ff44434",
+    "../fire/math.ts": "41759bb884923a6daedb2de52a8070876c3c9ebf7589fc6fe8bc56693da8884b"
+  },
+  "programs": {
+    "actors/ice-caster": "42904f8a91a2968a0f7f8b7f35ce8839c5d6f6d4d066204e44646282ef50ac88",
+    "actors/training-dummy": "35d2268578821e7e98f68091221dc884ec4d4cf7e842ac9b6706b71eb770d8ea"
+  }
+}

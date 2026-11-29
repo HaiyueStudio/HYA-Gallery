@@ -1,0 +1,64 @@
+{
+  "scope": "53 native materials, relative Gallery/game entries and actual VSCode Live Server package",
+  "startedAt": "2026-11-29T02:00:33.297Z",
+  "checks": [
+    {
+      "name": "workspace-root",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:54961/?effect=arcane%2Frune-circle#preview",
+      "siteURL": "http://127.0.0.1:54961/dist/",
+      "hyaLoaded": 53,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    },
+    {
+      "name": "workspace-subdirectory",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:54961/projects/HYA-Gallery/index.html?effect=arcane%2Frune-circle#preview",
+      "siteURL": "http://127.0.0.1:54961/projects/HYA-Gallery/dist/",
+      "hyaLoaded": 53,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    },
+    {
+      "name": "built-subdirectory",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:54961/published/fx/index.html?effect=arcane%2Frune-circle#preview",
+      "siteURL": "http://127.0.0.1:54961/published/fx/",
+      "hyaLoaded": 53,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    },
+    {
+      "name": "example-entry",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:54961/projects/HYA-Gallery/examples/game-consumer/index.html#preview",
+      "siteURL": "http://127.0.0.1:54961/projects/HYA-Gallery/dist/",
+      "hyaLoaded": 53,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    },
+    {
+      "name": "live-server-package",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:54981/?effect=arcane%2Frune-circle#preview",
+      "siteURL": "http://127.0.0.1:54981/dist/",
+      "hyaLoaded": 53,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    }
+  ],
+  "screenshots": [
+    "workspace-root.png",
+    "workspace-subdirectory.png",
+    "built-subdirectory.png",
+    "live-server-package.png"
+  ],
+  "status": "passed",
+  "finishedAt": "2026-11-29T02:01:33.482Z"
+}

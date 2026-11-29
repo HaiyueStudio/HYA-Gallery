@@ -1,0 +1,774 @@
+{
+  "startedAt": "2026-11-29T06:40:07.261Z",
+  "upstream": "5294518ce7c72e48b6100a744596e0acf57f2826",
+  "checks": [
+    {
+      "id": "shadow/black-hole",
+      "variant": "default",
+      "frames": 120,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 10.084591666666677,
+      "binaryBytes": 38836,
+      "samples": [
+        0,
+        39,
+        60,
+        119
+      ]
+    },
+    {
+      "id": "shadow/black-hole",
+      "variant": "edited",
+      "frames": 120,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 9.663307499999974,
+      "binaryBytes": 38844,
+      "samples": [
+        0,
+        39,
+        60,
+        119
+      ]
+    },
+    {
+      "id": "shadow/curse",
+      "variant": "default",
+      "frames": 103,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.177118446601897,
+      "binaryBytes": 69284,
+      "samples": [
+        0,
+        30,
+        51,
+        102
+      ]
+    },
+    {
+      "id": "shadow/curse",
+      "variant": "edited",
+      "frames": 103,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 3.9523796116504544,
+      "binaryBytes": 69292,
+      "samples": [
+        0,
+        30,
+        51,
+        102
+      ]
+    },
+    {
+      "id": "shadow/curse",
+      "variant": "custom-silhouette",
+      "frames": 103,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.674671844660128,
+      "binaryBytes": 74448,
+      "samples": [
+        0,
+        30,
+        51,
+        102
+      ]
+    },
+    {
+      "id": "shadow/dark-explosion",
+      "variant": "default",
+      "frames": 115,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 18.84272695652158,
+      "binaryBytes": 70140,
+      "samples": [
+        0,
+        21,
+        57,
+        114
+      ]
+    },
+    {
+      "id": "shadow/dark-explosion",
+      "variant": "edited",
+      "frames": 115,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 17.063751304347786,
+      "binaryBytes": 70148,
+      "samples": [
+        0,
+        21,
+        57,
+        114
+      ]
+    },
+    {
+      "id": "shadow/eclipse",
+      "variant": "default",
+      "frames": 120,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 8.082107500000166,
+      "binaryBytes": 34832,
+      "samples": [
+        0,
+        21,
+        60,
+        119
+      ]
+    },
+    {
+      "id": "shadow/eclipse",
+      "variant": "edited",
+      "frames": 120,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 7.283847499999865,
+      "binaryBytes": 34840,
+      "samples": [
+        0,
+        21,
+        60,
+        119
+      ]
+    },
+    {
+      "id": "shadow/grasping-hands",
+      "variant": "default",
+      "frames": 94,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 7.6540457446809596,
+      "binaryBytes": 60344,
+      "samples": [
+        0,
+        39,
+        47,
+        93
+      ]
+    },
+    {
+      "id": "shadow/grasping-hands",
+      "variant": "edited",
+      "frames": 94,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 6.0208340425531865,
+      "binaryBytes": 60352,
+      "samples": [
+        0,
+        39,
+        47,
+        93
+      ]
+    },
+    {
+      "id": "shadow/hex-sigil",
+      "variant": "default",
+      "frames": 127,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 5.50761732283457,
+      "binaryBytes": 56844,
+      "samples": [
+        0,
+        51,
+        63,
+        126
+      ]
+    },
+    {
+      "id": "shadow/hex-sigil",
+      "variant": "edited",
+      "frames": 127,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.46520629921266,
+      "binaryBytes": 56852,
+      "samples": [
+        0,
+        51,
+        63,
+        126
+      ]
+    },
+    {
+      "id": "shadow/life-steal",
+      "variant": "default",
+      "frames": 67,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.406229850746289,
+      "binaryBytes": 52400,
+      "samples": [
+        0,
+        24,
+        33,
+        66
+      ]
+    },
+    {
+      "id": "shadow/life-steal",
+      "variant": "edited",
+      "frames": 67,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 3.5881656716419594,
+      "binaryBytes": 52404,
+      "samples": [
+        0,
+        24,
+        33,
+        66
+      ]
+    },
+    {
+      "id": "shadow/life-steal",
+      "variant": "custom-silhouette",
+      "frames": 67,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.390243283581552,
+      "binaryBytes": 57564,
+      "samples": [
+        0,
+        24,
+        33,
+        66
+      ]
+    },
+    {
+      "id": "shadow/necro-skulls",
+      "variant": "default",
+      "frames": 90,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 5.403605555555421,
+      "binaryBytes": 37500,
+      "samples": [
+        0,
+        18,
+        45,
+        89
+      ]
+    },
+    {
+      "id": "shadow/necro-skulls",
+      "variant": "edited",
+      "frames": 90,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.153683333333174,
+      "binaryBytes": 37508,
+      "samples": [
+        0,
+        18,
+        45,
+        89
+      ]
+    },
+    {
+      "id": "shadow/shadow-flames",
+      "variant": "default",
+      "frames": 72,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.344111111111084,
+      "binaryBytes": 36184,
+      "samples": [
+        0,
+        18,
+        36,
+        71
+      ]
+    },
+    {
+      "id": "shadow/shadow-flames",
+      "variant": "edited",
+      "frames": 72,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 2.77823333333284,
+      "binaryBytes": 36192,
+      "samples": [
+        0,
+        18,
+        36,
+        71
+      ]
+    },
+    {
+      "id": "shadow/shadow-tendrils",
+      "variant": "default",
+      "frames": 97,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 9.701455670103389,
+      "binaryBytes": 59740,
+      "samples": [
+        0,
+        42,
+        48,
+        96
+      ]
+    },
+    {
+      "id": "shadow/shadow-tendrils",
+      "variant": "edited",
+      "frames": 97,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 10.096274226804077,
+      "binaryBytes": 59748,
+      "samples": [
+        0,
+        42,
+        48,
+        96
+      ]
+    },
+    {
+      "id": "shadow/soul-drain",
+      "variant": "default",
+      "frames": 96,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 5.758944791666636,
+      "binaryBytes": 37444,
+      "samples": [
+        0,
+        42,
+        48,
+        95
+      ]
+    },
+    {
+      "id": "shadow/soul-drain",
+      "variant": "edited",
+      "frames": 96,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 4.475241666666686,
+      "binaryBytes": 37452,
+      "samples": [
+        0,
+        42,
+        48,
+        95
+      ]
+    },
+    {
+      "id": "shadow/void-orb",
+      "variant": "default",
+      "frames": 96,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 8.103492708333533,
+      "binaryBytes": 41148,
+      "samples": [
+        0,
+        24,
+        48,
+        95
+      ]
+    },
+    {
+      "id": "shadow/void-orb",
+      "variant": "edited",
+      "frames": 96,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 7.017503125000151,
+      "binaryBytes": 41156,
+      "samples": [
+        0,
+        24,
+        48,
+        95
+      ]
+    },
+    {
+      "id": "explosions/barrel-explosion",
+      "variant": "default",
+      "frames": 157,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 26.84998089171993,
+      "binaryBytes": 59960,
+      "samples": [
+        0,
+        30,
+        78,
+        156
+      ]
+    },
+    {
+      "id": "explosions/barrel-explosion",
+      "variant": "edited",
+      "frames": 157,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 29.862278980891038,
+      "binaryBytes": 59968,
+      "samples": [
+        0,
+        30,
+        78,
+        156
+      ]
+    },
+    {
+      "id": "explosions/big-explosion",
+      "variant": "default",
+      "frames": 217,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 79.42741797234986,
+      "binaryBytes": 76356,
+      "samples": [
+        0,
+        21,
+        108,
+        216
+      ]
+    },
+    {
+      "id": "explosions/big-explosion",
+      "variant": "edited",
+      "frames": 217,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 70.11058847926203,
+      "binaryBytes": 76364,
+      "samples": [
+        0,
+        21,
+        108,
+        216
+      ]
+    },
+    {
+      "id": "explosions/cartoon-pow",
+      "variant": "default",
+      "frames": 33,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 17.83253636363467,
+      "binaryBytes": 56360,
+      "samples": [
+        0,
+        7,
+        16,
+        32
+      ]
+    },
+    {
+      "id": "explosions/cartoon-pow",
+      "variant": "edited",
+      "frames": 33,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 8.387296969696322,
+      "binaryBytes": 56372,
+      "samples": [
+        0,
+        7,
+        16,
+        32
+      ]
+    },
+    {
+      "id": "explosions/dirt-explosion",
+      "variant": "default",
+      "frames": 109,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 29.990611009174795,
+      "binaryBytes": 53580,
+      "samples": [
+        0,
+        12,
+        54,
+        108
+      ]
+    },
+    {
+      "id": "explosions/dirt-explosion",
+      "variant": "edited",
+      "frames": 109,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 21.72521284403674,
+      "binaryBytes": 53588,
+      "samples": [
+        0,
+        12,
+        54,
+        108
+      ]
+    },
+    {
+      "id": "explosions/firework-burst",
+      "variant": "default",
+      "frames": 109,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 21.164888073394124,
+      "binaryBytes": 47996,
+      "samples": [
+        0,
+        24,
+        54,
+        108
+      ]
+    },
+    {
+      "id": "explosions/firework-burst",
+      "variant": "edited",
+      "frames": 109,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 17.231072477064092,
+      "binaryBytes": 48004,
+      "samples": [
+        0,
+        24,
+        54,
+        108
+      ]
+    },
+    {
+      "id": "explosions/firework-rocket",
+      "variant": "default",
+      "frames": 115,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 15.795058260868942,
+      "binaryBytes": 50304,
+      "samples": [
+        0,
+        42,
+        57,
+        114
+      ]
+    },
+    {
+      "id": "explosions/firework-rocket",
+      "variant": "edited",
+      "frames": 115,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 11.996179999999763,
+      "binaryBytes": 50312,
+      "samples": [
+        0,
+        42,
+        57,
+        114
+      ]
+    },
+    {
+      "id": "explosions/grenade",
+      "variant": "default",
+      "frames": 127,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 7.6583590551185985,
+      "binaryBytes": 57748,
+      "samples": [
+        0,
+        54,
+        63,
+        126
+      ]
+    },
+    {
+      "id": "explosions/grenade",
+      "variant": "edited",
+      "frames": 127,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 8.673950393699334,
+      "binaryBytes": 57756,
+      "samples": [
+        0,
+        54,
+        63,
+        126
+      ]
+    },
+    {
+      "id": "explosions/implosion",
+      "variant": "default",
+      "frames": 51,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 10.941107843136848,
+      "binaryBytes": 47924,
+      "samples": [
+        0,
+        9,
+        25,
+        50
+      ]
+    },
+    {
+      "id": "explosions/implosion",
+      "variant": "edited",
+      "frames": 51,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 8.849841176468294,
+      "binaryBytes": 47932,
+      "samples": [
+        0,
+        9,
+        25,
+        50
+      ]
+    },
+    {
+      "id": "explosions/nuke",
+      "variant": "default",
+      "frames": 271,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 50.75218597785879,
+      "binaryBytes": 67280,
+      "samples": [
+        0,
+        42,
+        135,
+        270
+      ]
+    },
+    {
+      "id": "explosions/nuke",
+      "variant": "edited",
+      "frames": 271,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 52.290590036901534,
+      "binaryBytes": 67288,
+      "samples": [
+        0,
+        42,
+        135,
+        270
+      ]
+    },
+    {
+      "id": "explosions/plasma-explosion",
+      "variant": "default",
+      "frames": 52,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 10.175776923076997,
+      "binaryBytes": 50916,
+      "samples": [
+        0,
+        4,
+        26,
+        51
+      ]
+    },
+    {
+      "id": "explosions/plasma-explosion",
+      "variant": "edited",
+      "frames": 52,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 9.840803846152154,
+      "binaryBytes": 50924,
+      "samples": [
+        0,
+        4,
+        26,
+        51
+      ]
+    },
+    {
+      "id": "explosions/small-explosion",
+      "variant": "default",
+      "frames": 163,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 22.747642944784022,
+      "binaryBytes": 55028,
+      "samples": [
+        0,
+        7,
+        81,
+        162
+      ]
+    },
+    {
+      "id": "explosions/small-explosion",
+      "variant": "edited",
+      "frames": 163,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 22.400590797545757,
+      "binaryBytes": 55040,
+      "samples": [
+        0,
+        7,
+        81,
+        162
+      ]
+    },
+    {
+      "id": "explosions/smoke-bomb",
+      "variant": "default",
+      "frames": 151,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 14.586458940399327,
+      "binaryBytes": 54940,
+      "samples": [
+        0,
+        48,
+        75,
+        150
+      ]
+    },
+    {
+      "id": "explosions/smoke-bomb",
+      "variant": "edited",
+      "frames": 151,
+      "differentChannels": 0,
+      "maxChannelError": 0,
+      "meanRuntimeMs": 13.939264238410551,
+      "binaryBytes": 54948,
+      "samples": [
+        0,
+        48,
+        75,
+        150
+      ]
+    }
+  ],
+  "sourceHashes": {
+    "native/shadow/manifest.json": "8deb8be50d28b485b3b9899afb81f84d57d271fbdb99c5b8b349ce8b055e3e01",
+    "native/explosions/manifest.json": "a4fc190ce79d13863b66467ba1bc94e0343212dd983960327a0ce1f647e3824b",
+    "src/compiler/element-native.ts": "f2b912d8e277060d01a2a9841a9e47753d4821d83d1616e40ee9fcb7af37c72c",
+    "src/compiler/shadow-programs.ts": "184bc772ee4b8073a9f43ae1e842fb9be5c9e15445de4e925b51f8d0b4f4bd9b",
+    "src/compiler/explosions-programs.ts": "817a050ed3b4594b491905093f956178e44a51c1f89645c34cb99f7e21bc0b31",
+    "src/shadow-meta.ts": "8d518eee3461b2086c08aebe8b8a706319d1769bc389b23b6d15bbd7b3eda1c7",
+    "src/explosions-meta.ts": "288773513081eaf3f4689ce9c1a93cedd44115d939c60ff0ddc2f9186ba935b7",
+    "src/compiler/element-source.js": "7204822c5af4a4bd35f431f8c2e54dceaf26447832af63122de866cbfa93e8ff",
+    "scripts/native-element-reference.mjs": "c14f3e3f2285f394bd9d298ea352371a565573ae26d663e4f1a4d539568e3004",
+    "scripts/native-elements-acceptance.mjs": "ed74b119da1b5048ecf5ee90a87cf0fce42b670d9a3a3cddabd7e3144c64a050",
+    "src/compiler/ice-input.ts": "67227e6269bfcafe05f4eb78b43c9ac4c13dbad03b5463e966c41edba81c2272",
+    "src/compiler/ice-actor.js": "c5f4ff28e9e16ce82a8f7840ac7db32561a855ee3d7d8ea4668779d6f1f06e2a",
+    "vendor/pixelfx/UPSTREAM.json": "9e494d9bf93a357d384fa6862031af1295d09fd218e81150f3dd3a273b8b6f25"
+  },
+  "frames": 5674,
+  "status": "passed",
+  "finishedAt": "2026-11-29T06:43:47.242Z"
+}
