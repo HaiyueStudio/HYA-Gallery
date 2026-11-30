@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/spin-slash",
+  "parameters": {
+    "light": 1,
+    "palette0": "#16224a",
+    "palette1": "#1f4a86",
+    "palette2": "#2a7fc0",
+    "palette3": "#48b8ec",
+    "palette4": "#9fe2ff",
+    "palette5": "#e2f7ff",
+    "palette6": "#ffffff",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d",
+    "radius": 46,
+    "seed": 3
+  }
+}

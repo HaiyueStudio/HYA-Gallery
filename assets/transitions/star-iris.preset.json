@@ -1,0 +1,20 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "transitions/star-iris",
+  "parameters": {
+    "light": 1,
+    "color": "#0b0a10",
+    "seed": 1,
+    "palette0": "#1e1206",
+    "palette1": "#4a2c08",
+    "palette2": "#86520c",
+    "palette3": "#c48412",
+    "palette4": "#f0b424",
+    "palette5": "#ffe066",
+    "palette6": "#fff6c4",
+    "palette7": "#ffffff",
+    "focus0": 160,
+    "focus1": 96
+  }
+}

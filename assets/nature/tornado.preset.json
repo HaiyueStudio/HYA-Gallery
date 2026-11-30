@@ -1,0 +1,31 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/tornado",
+  "parameters": {
+    "light": 1,
+    "palette0": "#141221",
+    "palette1": "#231f33",
+    "palette2": "#36314a",
+    "palette3": "#4d4762",
+    "palette4": "#68617d",
+    "palette5": "#8a839e",
+    "palette6": "#b3adc4",
+    "palette7": "#e2def0",
+    "dust0": "#2a2018",
+    "dust1": "#4e3e2e",
+    "dust2": "#76624a",
+    "dust3": "#a08a6a",
+    "dust4": "#cbb894",
+    "leaves0": "#4a200c",
+    "leaves1": "#a8541c",
+    "leaves2": "#e8962e",
+    "leaves3": "#ffd27a",
+    "leaves4": "#123818",
+    "leaves5": "#2f7a2a",
+    "leaves6": "#6cb83a",
+    "leaves7": "#c8f070",
+    "height": 112,
+    "seed": 4
+  }
+}

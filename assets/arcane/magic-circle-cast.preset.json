@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "arcane/magic-circle-cast",
+  "parameters": {
+    "light": 1,
+    "palette0": "#140a26",
+    "palette1": "#2b1252",
+    "palette2": "#481c88",
+    "palette3": "#6b2cc0",
+    "palette4": "#9a48ec",
+    "palette5": "#c684ff",
+    "palette6": "#ecc8ff",
+    "palette7": "#ffffff",
+    "seed": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/warp-out",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0b1030",
+    "palette1": "#152a63",
+    "palette2": "#1d4f9e",
+    "palette3": "#2582d2",
+    "palette4": "#36b9ee",
+    "palette5": "#8ae8ff",
+    "palette6": "#d4fbff",
+    "palette7": "#ffffff",
+    "seed": 4
+  }
+}

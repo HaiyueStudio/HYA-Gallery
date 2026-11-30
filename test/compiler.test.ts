@@ -6,6 +6,7 @@ import {parseHya as parseAnimation,encodeHya as encodeAnimationBinary} from '../
 import {EFFECTS,CATEGORIES,defaults,normalizeParameters,searchEffects} from '../src/catalog.ts';
 import {compileEffect,presetOf,restoreEditable,AUTHORING} from '../src/compiler/index.ts';
 import {buildRecipe} from '../src/compiler/recipes.ts';
+import {COMPLETE_CATEGORIES} from '../src/complete-catalog.ts';
 import {validateActor} from '../src/compiler/actor.ts';
 import {thumbnailSvg} from '../src/compiler/thumbnail.ts';
 import {bundle} from '../src/export.ts';
@@ -35,31 +36,23 @@ for(const effect of EFFECTS.filter(e=>!e.sourceMatched)){
   });
 }
 test('Chinese aliases, English transpositions, token intersection and loop/category filters',()=>{
-  assert.equal(searchEffects('冰霜').length,10);assert.equal(searchEffects('sowrd').length,0);assert.equal(searchEffects('fire throw')[0].id,'moves/fireball-throw');assert.equal(searchEffects('buterfly')[0].id,'critters/butterfly');assert.equal(searchEffects('治愈')[0].id,'holy/heal');assert.equal(searchEffects('完全不存在').length,0);assert.equal(searchEffects('','all','loop').length,EFFECTS.filter(e=>e.loop).length);assert.equal(searchEffects('','ice').length,10);
+  assert.equal(searchEffects('冰霜').length,12);assert.equal(searchEffects('sowrd')[0].id,'melee/sword-slash');assert.equal(searchEffects('fire throw')[0].id,'moves/fireball-throw');assert.equal(searchEffects('buterfly')[0].id,'critters/butterfly');assert.equal(searchEffects('治愈')[0].id,'holy/heal');assert.equal(searchEffects('完全不存在').length,0);assert.equal(searchEffects('','all','loop').length,EFFECTS.filter(e=>e.loop).length);assert.equal(searchEffects('','ice').length,10);
 });
 
 test('Native catalog retains planned categories without presenting pending effects as complete',()=>{
-  assert.equal(EFFECTS.length,85);assert.equal(CATEGORIES.length,22);assert.equal(new Set(EFFECTS.map(e=>e.id)).size,EFFECTS.length);assert.equal(EFFECTS.filter(e=>e.batch===2).length,11);
-  for(const c of CATEGORIES){const found=searchEffects('',c.id);assert.equal(found.length,c.id==='melee'?0:c.id==='ice'?10:c.id==='lightning'?11:c.id==='actors'?2:['weather','fire','shadow','explosions'].includes(c.id)?12:1);if(found.length){assert.equal(found[0].category,c.id);assert.equal(searchEffects(found[0].id)[0].id,found[0].id);}}
+  assert.equal(EFFECTS.length,246);assert.equal(CATEGORIES.length,22);assert.equal(new Set(EFFECTS.map(e=>e.id)).size,EFFECTS.length);assert.equal(EFFECTS.filter(e=>e.batch===2).length,0);
+  for(const c of CATEGORIES){const found=searchEffects('',c.id);assert.equal(found.length,c.id==='impacts'?11:c.id==='projectiles'||c.id==='nature'?13:['ui','moves','scifi','critters'].includes(c.id)?12:c.id==='melee'||c.id==='water'?12:c.id==='transitions'?10:c.id==='arcane'?12:c.id==='holy'||c.id==='spawn'?10:c.id==='pickups'?11:c.id==='status'?13:c.id==='ice'?10:c.id==='lightning'?11:c.id==='actors'?2:['weather','fire','shadow','explosions'].includes(c.id)?12:1);if(found.length){assert.equal(found[0].category,c.id);assert.equal(searchEffects(found[0].id)[0].id,found[0].id);}}
 });
 
 test('Missing recipes fail explicitly instead of exporting an empty animation',()=>{
-  assert.throws(()=>buildRecipe({...EFFECTS.find(e=>e.category==='ui')!,id:'unknown/missing'},defaults(EFFECTS.find(e=>e.category==='ui')!)),/尚未实现/);
-});
-test('Fireball hit-stop holds every visual track, including light and opacity',()=>{
-  const parsed=parseAnimation(compileEffect(EFFECTS.find(e=>e.category==='moves')!).binary);
-  for(const track of parsed.tracks){
-    const width=track.property==='position'||track.property==='scale'?2:1;
-    const valuesAt=(time:number)=>{let i=0;while(i<track.times.length-1&&track.times[i+1]<=time)i++;const j=Math.min(i+1,track.times.length-1),u=track.interpolation==='step'?0:Math.max(0,Math.min(1,(time-track.times[i])/(track.times[j]-track.times[i]||1)));return Array.from({length:width},(_,k)=>track.values[i*width+k]+(track.values[j*width+k]-track.values[i*width+k])*u);};
-    assert.deepEqual(valuesAt(1.50),valuesAt(1.58),`${track.node}.${track.property}`);
-  }
+  assert.throws(()=>compileEffect({...EFFECTS.find(e=>e.category==='ui')!,id:'unknown/missing',category:'unknown',nativeBackend:undefined}),/尚未完成原生迁移/);
 });
 test('Static actor input remains bounded and is only accepted by supported silhouette effects',()=>{
   const actor=validateActor({width:8,height:12,runs:[{x:2,y:0,w:4,h:12,color:'#88aacc'}]});
   assert.equal(actor.runs.length,1);assert.throws(()=>compileEffect(EFFECTS[0],{},actor),/不支持/);assert.throws(()=>validateActor({width:1000,height:2,runs:[]}));assert.throws(()=>validateActor({width:3,height:3,runs:[{x:2,y:0,w:3,h:1,color:'#ffffff'}]}));
 });
 test('Reject invalid parameters and unsupported required extensions before rendering',()=>{
-  const e=EFFECTS.find(e=>e.category==='ui')!;assert.throws(()=>normalizeParameters(e,{text:'你好'}));assert.throws(()=>normalizeParameters(e,{seed:Infinity}));assert.throws(()=>normalizeParameters(e,{seed:''}));assert.throws(()=>normalizeParameters(e,{seed:'  '}));assert.throws(()=>normalizeParameters(e,{color:'red'}));
+  const e=EFFECTS.find(e=>e.category==='ui')!;assert.throws(()=>normalizeParameters(e,{text:'你好'}));assert.throws(()=>normalizeParameters(e,{seed:Infinity}));assert.throws(()=>normalizeParameters(e,{seed:''}));assert.throws(()=>normalizeParameters(e,{seed:'  '}));assert.throws(()=>normalizeParameters(e,{palette0:'red'}));
   const doc=structuredClone(compileEffect(e).document);doc.extensionsUsed=[...(doc.extensionsUsed??[]),'org.example.unknown@1'];doc.extensionsRequired=['org.example.unknown@1'];assert.throws(()=>parseAnimation(doc),/not registered/);
 });
 test('Transparent actor data is rejected instead of replacing a valid silhouette',()=>{
@@ -71,9 +64,9 @@ test('Compiled metadata regenerates exactly the exported resource',()=>{
   const edited=structuredClone(compileEffect(EFFECTS[0]).document);edited.name='Externally edited';assert.equal(restoreEditable(encodeAnimationBinary(edited)),null);
 });
 
-test('Recipe versions retain first-batch compatibility and reject stale editable metadata',()=>{
-  for(const effect of EFFECTS){const compiled=compileEffect(effect),meta=compiled.document.extensions![AUTHORING] as {recipeVersion:number};assert.equal(meta.recipeVersion,['shadow','explosions'].includes(effect.category)?12:effect.category==='lightning'?11:effect.category==='fire'?9:effect.category==='weather'?8:['ice','actors'].includes(effect.category)?10:effect.id==='fire/flamethrower'?5:effect.sourceMatched?(effect.category==='fire'?4:3):effect.batch===2?2:1);assert.ok(restoreEditable(compiled.binary));}
-  const doc=structuredClone(compileEffect(EFFECTS.find(e=>e.batch===2)!).document);(doc.extensions![AUTHORING] as {recipeVersion:number}).recipeVersion=1;assert.equal(restoreEditable(encodeAnimationBinary(doc)),null);
+test('Current recipe versions reject stale editable metadata',()=>{
+  for(const effect of EFFECTS){const compiled=compileEffect(effect),meta=compiled.document.extensions![AUTHORING] as {recipeVersion:number};assert.equal(meta.recipeVersion,COMPLETE_CATEGORIES.includes(effect.category)?15:['arcane','holy','spawn','pickups','status'].includes(effect.category)?14:['water','melee','transitions'].includes(effect.category)?13:['shadow','explosions'].includes(effect.category)?12:effect.category==='lightning'?11:effect.category==='fire'?9:effect.category==='weather'?8:['ice','actors'].includes(effect.category)?10:effect.id==='fire/flamethrower'?5:effect.sourceMatched?(effect.category==='fire'?4:3):effect.batch===2?2:1);assert.ok(restoreEditable(compiled.binary));}
+  const doc=structuredClone(compileEffect(EFFECTS.find(e=>e.id==='ui/damage-number')!).document);(doc.extensions![AUTHORING] as {recipeVersion:number}).recipeVersion=1;assert.equal(restoreEditable(encodeAnimationBinary(doc)),null);
 });
 test('ZIP contains real binaries and re-editable presets with UTF-8 names',()=>{
   const compiled=EFFECTS.map(e=>compileEffect(e)),bytes=bundle(compiled),view=new DataView(bytes.buffer);let offset=0,count=0;

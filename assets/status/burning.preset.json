@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/burning",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#8a1f17",
+    "palette2": "#c9281f",
+    "palette3": "#f2561d",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#ffe26b",
+    "palette7": "#fff3a6",
+    "palette8": "#ffffff",
+    "char0": "#120c0a",
+    "char1": "#2a1a14",
+    "char2": "#4a2c1c",
+    "smoke": "#5b5566",
+    "seed": 3
+  }
+}

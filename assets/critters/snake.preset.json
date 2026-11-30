@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/snake",
+  "parameters": {
+    "light": 1,
+    "palette0": "#081410",
+    "palette1": "#123a1e",
+    "palette2": "#1d5e2a",
+    "palette3": "#2f8a36",
+    "palette4": "#5cb848",
+    "palette5": "#a8e070",
+    "palette6": "#e8ffc0",
+    "belly0": "#4a3a14",
+    "belly1": "#b08a34",
+    "belly2": "#f0d878",
+    "seed": 1
+  }
+}

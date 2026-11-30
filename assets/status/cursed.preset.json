@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/cursed",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0c0612",
+    "palette1": "#1f0f2e",
+    "palette2": "#3a1a55",
+    "palette3": "#5e2a85",
+    "palette4": "#8a3fc0",
+    "palette5": "#b86ef0",
+    "palette6": "#e0b0ff",
+    "palette7": "#ffffff",
+    "seed": 9
+  }
+}

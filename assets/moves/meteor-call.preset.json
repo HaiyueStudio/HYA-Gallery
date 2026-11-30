@@ -1,0 +1,8 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "moves/meteor-call",
+  "parameters": {
+    "seed": 1
+  }
+}

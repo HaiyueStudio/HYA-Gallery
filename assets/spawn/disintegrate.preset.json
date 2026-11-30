@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/disintegrate",
+  "parameters": {
+    "light": 1,
+    "palette0": "#120a26",
+    "palette1": "#2a1658",
+    "palette2": "#3d2f9c",
+    "palette3": "#3f68d4",
+    "palette4": "#3fa8ec",
+    "palette5": "#86e0ff",
+    "palette6": "#d6f8ff",
+    "palette7": "#ffffff",
+    "accent0": "#7a3ae4",
+    "accent1": "#b682ff",
+    "accent2": "#ecd2ff",
+    "wind": 1,
+    "seed": 5
+  }
+}

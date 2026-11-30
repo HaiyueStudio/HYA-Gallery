@@ -1,0 +1,28 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/spore-burst",
+  "parameters": {
+    "light": 1,
+    "palette0": "#06141c",
+    "palette1": "#0c2a34",
+    "palette2": "#11484e",
+    "palette3": "#17706a",
+    "palette4": "#22a08a",
+    "palette5": "#4cd0a8",
+    "palette6": "#a8f4d0",
+    "palette7": "#f0fff6",
+    "cap0": "#1a0c1e",
+    "cap1": "#3a1438",
+    "cap2": "#62204e",
+    "cap3": "#8e3462",
+    "cap4": "#bc5276",
+    "cap5": "#e88a96",
+    "stem0": "#2a2230",
+    "stem1": "#5a4e5e",
+    "stem2": "#9a8e98",
+    "stem3": "#d8ccd0",
+    "stem4": "#f6eeee",
+    "seed": 9
+  }
+}

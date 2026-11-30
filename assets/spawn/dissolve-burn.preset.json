@@ -1,0 +1,20 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/dissolve-burn",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a0e08",
+    "palette1": "#5a1a0c",
+    "palette2": "#a8320f",
+    "palette3": "#e8601a",
+    "palette4": "#ff9a2e",
+    "palette5": "#ffd25a",
+    "palette6": "#fff3c0",
+    "palette7": "#ffffff",
+    "ash0": "#2a2428",
+    "ash1": "#4a4248",
+    "ash2": "#6e6670",
+    "seed": 16
+  }
+}

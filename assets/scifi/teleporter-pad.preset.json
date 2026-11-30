@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/teleporter-pad",
+  "parameters": {
+    "light": 1,
+    "palette0": "#120a26",
+    "palette1": "#26145a",
+    "palette2": "#3c2296",
+    "palette3": "#5a3ad2",
+    "palette4": "#7f66f0",
+    "palette5": "#b4a2ff",
+    "palette6": "#e6deff",
+    "palette7": "#ffffff",
+    "metal0": "#0e0d14",
+    "metal1": "#1e1c27",
+    "metal2": "#312e3e",
+    "metal3": "#4b4759",
+    "metal4": "#6f6a82",
+    "metal5": "#9d98b0",
+    "seed": 26
+  }
+}

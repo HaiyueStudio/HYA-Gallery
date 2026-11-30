@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/rage",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a0208",
+    "palette1": "#4a0612",
+    "palette2": "#8a0c1c",
+    "palette3": "#c81828",
+    "palette4": "#ff3040",
+    "palette5": "#ff7a7a",
+    "palette6": "#ffc8c8",
+    "palette7": "#ffffff",
+    "heat0": "#5a0a0a",
+    "heat1": "#c8281a",
+    "heat2": "#ff7a2a",
+    "heat3": "#ffd27a",
+    "steam": "#f2e8ee",
+    "seed": 6
+  }
+}

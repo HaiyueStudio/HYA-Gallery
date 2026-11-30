@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/loot-beam",
+  "parameters": {
+    "light": 1,
+    "palette0": "#140a24",
+    "palette1": "#2c1250",
+    "palette2": "#4b1d86",
+    "palette3": "#7330c0",
+    "palette4": "#a050f0",
+    "palette5": "#c890ff",
+    "palette6": "#ecd4ff",
+    "palette7": "#ffffff",
+    "seed": 4
+  }
+}

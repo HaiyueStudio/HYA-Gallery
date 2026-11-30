@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/gem-spin",
+  "parameters": {
+    "light": 1,
+    "palette0": "#16040e",
+    "palette1": "#3e0a1e",
+    "palette2": "#760e2e",
+    "palette3": "#b8163c",
+    "palette4": "#ec3250",
+    "palette5": "#ff7482",
+    "palette6": "#ffc4c8",
+    "palette7": "#ffffff",
+    "seed": 6
+  }
+}

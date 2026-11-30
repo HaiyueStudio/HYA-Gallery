@@ -3,9 +3,15 @@
   "version": 1,
   "effectId": "impacts/parry",
   "parameters": {
-    "color": "#ffd979",
-    "radius": 33,
-    "sparks": 36,
-    "seed": 7
+    "light": 1,
+    "palette0": "#2a1a08",
+    "palette1": "#6a4410",
+    "palette2": "#b07a1a",
+    "palette3": "#e8b030",
+    "palette4": "#ffe066",
+    "palette5": "#fff6c4",
+    "palette6": "#ffffff",
+    "height": 30,
+    "seed": 11
   }
 }

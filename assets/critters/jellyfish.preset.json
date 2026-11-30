@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/jellyfish",
+  "parameters": {
+    "light": 1,
+    "palette0": "#140b2b",
+    "palette1": "#2a1650",
+    "palette2": "#4b2386",
+    "palette3": "#7a3cb8",
+    "palette4": "#b066e0",
+    "palette5": "#e09cf5",
+    "palette6": "#ffd6ff",
+    "palette7": "#ffffff",
+    "glow0": "#0b3550",
+    "glow1": "#1f7fa8",
+    "glow2": "#4fd2e8",
+    "glow3": "#b8fbff",
+    "seed": 1
+  }
+}

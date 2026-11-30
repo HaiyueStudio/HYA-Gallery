@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/spear-sweep",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0f2a2a",
+    "palette1": "#18504a",
+    "palette2": "#22806e",
+    "palette3": "#3fb894",
+    "palette4": "#8fe6c0",
+    "palette5": "#dcfff0",
+    "palette6": "#ffffff",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d",
+    "stone": "#4a3f69",
+    "seed": 10
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "projectiles/arrow",
+  "parameters": {
+    "light": 1,
+    "palette0": "#7a1f2c",
+    "palette1": "#b8323c",
+    "palette2": "#e8e2d6",
+    "palette3": "#ffffff",
+    "wood0": "#3a2414",
+    "wood1": "#6e4422",
+    "wood2": "#a8723c",
+    "wood3": "#d8a868",
+    "steel0": "#2e3648",
+    "steel1": "#5a6680",
+    "steel2": "#9aa6ba",
+    "steel3": "#dfe7f2",
+    "wind": "#b8c8e8",
+    "seed": 3
+  }
+}

@@ -1,5 +1,365 @@
 [
   {
+    "id": "arcane/arcane-beam",
+    "sha256": "3b31e06883ae749c25bf5c8ec653cf044ef2b32558f618b7643b93b2a8e13c7f"
+  },
+  {
+    "id": "arcane/arcane-missiles",
+    "sha256": "5af37f0be46a8366c5e137b2556d8a1dd699266f60042b129e046aa37046ef99"
+  },
+  {
+    "id": "arcane/arcane-orb",
+    "sha256": "30e35405fd957518d33d6bc7361c415adea9d045fe5d8acf79c5281c8fd851c6"
+  },
+  {
+    "id": "arcane/blink-in",
+    "sha256": "c166ff27be8cbfb4d5ec7287b05a3bde587835804bd78c8d11528786c80004a5"
+  },
+  {
+    "id": "arcane/blink-out",
+    "sha256": "7f36e5e090eb035265e6f9fa9d3821f362080d84553fbddb6d8026f8d5b4c0b5"
+  },
+  {
+    "id": "arcane/magic-circle-cast",
+    "sha256": "65b8b3e3ee007d9d25370b78f68c0ab3173e867dee2fc5e2cbc6009d8e4c612a"
+  },
+  {
+    "id": "arcane/mana-burst",
+    "sha256": "f63491ee1aafa68a408d8336f61ec8168d50f00cbc8fc51eb3ba4cda533e6be0"
+  },
+  {
+    "id": "arcane/portal",
+    "sha256": "f9cf75e37db19b5c0be075e275326c15ef6d47d107faa35bc2a612b8153619ef"
+  },
+  {
+    "id": "arcane/rune-circle",
+    "sha256": "7b17f3f2b274cf2e857fe59aa0913f024e77492faa09769a763f2e21e0b11115"
+  },
+  {
+    "id": "arcane/spell-charge",
+    "sha256": "351a0f07a566defa7527d7cad5a09ba4cd1c4fa46a742af9d8f82487ce319f8e"
+  },
+  {
+    "id": "arcane/star-fall",
+    "sha256": "2b1009a1f2e6d981b608da3535dc5a7f9a238409c61df4e5faac4a9b6efb3dcb"
+  },
+  {
+    "id": "arcane/time-stop",
+    "sha256": "ccf44ea690164fc94250b78969d1f451f53a32a0841dd4e105d4bada01536606"
+  },
+  {
+    "id": "holy/blessing",
+    "sha256": "0c6faf474d56b2aea4506c041defc4b1eb3009a0c8b475435509b33d2b9dc7e4"
+  },
+  {
+    "id": "holy/divine-shield",
+    "sha256": "b4427e171df20609945755bbf08047c4df42dd27ca836425c992dce166fbc4d0"
+  },
+  {
+    "id": "holy/feather-burst",
+    "sha256": "03c5c1da69544d1b3a905297c40d658e4f88d3a73ff76bb365da9bf1fa52aa74"
+  },
+  {
+    "id": "holy/halo",
+    "sha256": "4581488357cf071c0305846831288f575134dd4b5a1cba550d7186f4ce3d2bde"
+  },
+  {
+    "id": "holy/heal-aoe",
+    "sha256": "9bbbfd9f37ebab4b28ec7606c166c325471fdf5bc3b48fd53d77c9d911dd0ad6"
+  },
+  {
+    "id": "holy/heal",
+    "sha256": "4aaf5671fe326fb85c6ffd626c0c21005e9d0323d4b7e11f50771ee372ba31c6"
+  },
+  {
+    "id": "holy/holy-pillar",
+    "sha256": "07c0af1ac0970d63310b4e1832269afcdb486cb3a6526c7f40ac4f354dfabdae"
+  },
+  {
+    "id": "holy/resurrection",
+    "sha256": "84e5da75c2afd579718d1819694326448dcfc3474b9f062c52c68e0e5ea59e16"
+  },
+  {
+    "id": "holy/smite",
+    "sha256": "946b1288d51df4f784af30d9fc315303d820099dc069157d8b20c2a2c4cdeb59"
+  },
+  {
+    "id": "holy/sunburst",
+    "sha256": "bbb72142fed1b7714df0e6ebe644df2f15084f91d33e7841367a64a87566e358"
+  },
+  {
+    "id": "spawn/coin-drop",
+    "sha256": "36c618bfe205d8c49fea3820cb3c58245a64c6aea1afecdee077f7083da98b19"
+  },
+  {
+    "id": "spawn/disintegrate",
+    "sha256": "4869e69f3a0eef949fc0760a14efd05c9d79df22c652726ece32544846aa630d"
+  },
+  {
+    "id": "spawn/dissolve-burn",
+    "sha256": "a3bce3e3146fa220402ba598843ccefaf5e034ee1ff407634a74cb0adb4d7e5c"
+  },
+  {
+    "id": "spawn/egg-hatch",
+    "sha256": "ff0230570813363a27efd0f7ad51f21aaf12195eee9c8fd76687f880376017c3"
+  },
+  {
+    "id": "spawn/poof",
+    "sha256": "dc0150bf4baa8f430c183d07b2efd13c105a7245816af44ea9055b4c3cb177af"
+  },
+  {
+    "id": "spawn/respawn-beam",
+    "sha256": "5faee2afd98f8d17ba72cb1f73eb0a0b38b32d9229bb89f68b2706ff49c05d9b"
+  },
+  {
+    "id": "spawn/shatter-death",
+    "sha256": "2ebe52c32de6c6ad2cb4e334222af96d97d66f1749dfd83585959b874091485e"
+  },
+  {
+    "id": "spawn/soul-rise",
+    "sha256": "0cd960395d8914e927d7640d87c2e5c10ff787355263247784204178b10b5161"
+  },
+  {
+    "id": "spawn/spawn-portal",
+    "sha256": "7a5b175e88a76c9ce4163b0819d69cebba4173aedcaa4c168b1999ce41c97d7d"
+  },
+  {
+    "id": "spawn/summon-rise",
+    "sha256": "d843ba6c535de23b32c131cb76192e16e86fefe2aac86ad1c01099162a6b88a4"
+  },
+  {
+    "id": "pickups/chest-open",
+    "sha256": "72e3489e52a63282234fe58100879e3d1bcf56e91e00fd1d7bc2b00eec3c9d71"
+  },
+  {
+    "id": "pickups/coin-spin",
+    "sha256": "544daea40a7a8ffec15a9fced98cd57da7dc12e157fdc36b13c416f9253b0f1f"
+  },
+  {
+    "id": "pickups/collect-burst",
+    "sha256": "48ebf14c0977996c737d09f4ac40804aed52fa5213a0b7e67ce040a537e6558b"
+  },
+  {
+    "id": "pickups/crystal-shard",
+    "sha256": "27297c727f3882efb86eae4bf587dfb7aa3cc96eea2e274f8a297ba7d8a70f92"
+  },
+  {
+    "id": "pickups/gem-spin",
+    "sha256": "57825b3c7a8f6bba6bc0f6b8fb8943e43923c021ce1f399ea93bd625e776a9b5"
+  },
+  {
+    "id": "pickups/heart-pickup",
+    "sha256": "c0227e89ed60b09c05872c7de146d5e96fbead55ffd971f7ba5be303826d148f"
+  },
+  {
+    "id": "pickups/key-glint",
+    "sha256": "6220dd32af393f080fce13d8a2edc6c9ba37cc2ea0dffb7d8700d15550725bc8"
+  },
+  {
+    "id": "pickups/loot-beam",
+    "sha256": "41226eb21dc198057ff89322c240d1fcabfdc098ffa47f4489c24b2b39517c72"
+  },
+  {
+    "id": "pickups/potion",
+    "sha256": "9feaad6c73ac36c3392ef28f13a2b9a7f6c383a7984c925cc06361da37cdbe1c"
+  },
+  {
+    "id": "pickups/power-star",
+    "sha256": "35a1660da536ff4fa7618fb66b8e3f2144e4c989cf027fba7f1d2da8a201b4f9"
+  },
+  {
+    "id": "pickups/xp-orb",
+    "sha256": "7125956a30680112264b3ed2ac9ec0ff67dd1243a785bf271e2083c6045fd97f"
+  },
+  {
+    "id": "status/bleeding",
+    "sha256": "2556787067a0e12154021ef6b2a3eba0240ed068e620716eb093682143fe9ab6"
+  },
+  {
+    "id": "status/burning",
+    "sha256": "991beb6fa1b71156dfba2b69e08c9ff09ff27a99c48d2574797f69c9693bc0df"
+  },
+  {
+    "id": "status/charmed",
+    "sha256": "db1156b1be79a0672ef61215b89f1bb39399d140cdad0b383f1fbcdb890bee00"
+  },
+  {
+    "id": "status/confused",
+    "sha256": "3186680c837e3d508e4b04388c964b13f934e9dfc6ed1da3088a09617bf2f11a"
+  },
+  {
+    "id": "status/cursed",
+    "sha256": "5caaddb761c9b0c8a40a46a67eecf92e953b971bbbf051d61bad48ca4b14eea2"
+  },
+  {
+    "id": "status/frozen",
+    "sha256": "6c4861216779c29a688839da34d6f2b7331f4def88f2da07ff60acaf77491b21"
+  },
+  {
+    "id": "status/haste",
+    "sha256": "cf91f6f89768c0827efda87a047cf744e20fbe48b91c0cf1bee0efb5f05c7ab0"
+  },
+  {
+    "id": "status/petrified",
+    "sha256": "16e982e55170d48f46f9f70a25862fb322f5c8216b9b22991ef39e1da99b815f"
+  },
+  {
+    "id": "status/poisoned",
+    "sha256": "2a926080062b448f81aae8b3b5d1d18c4aedcc0e2437932cb77b11a1cf8725e7"
+  },
+  {
+    "id": "status/rage",
+    "sha256": "0363f462e2416075aacf62f6de5446f3ff160998563812d48939194dd5d90d1f"
+  },
+  {
+    "id": "status/sleep",
+    "sha256": "b02fc18762c9f92a5a45a2ca16547dc3538dde8ecde122b06139bb39388cd63b"
+  },
+  {
+    "id": "status/slowed",
+    "sha256": "b74ba887de630cd102696d7f2432160ed0b17a45a16375a7263250321ce6e68f"
+  },
+  {
+    "id": "status/stunned",
+    "sha256": "12ec22d0acb8b902b0553c8a3d3ed3c137491ef639383ada284c1099efe1f289"
+  },
+  {
+    "id": "melee/claw-swipe",
+    "sha256": "0e7a6e1eea2990176f4a4583cfa909cdae07e0a33e2d82ac44ff273c786aad2a"
+  },
+  {
+    "id": "melee/dagger-flurry",
+    "sha256": "243bcf0af210edd90b56b9f3a4dd28510cb72dda506f22aa5d3a0c3c0ce4acce"
+  },
+  {
+    "id": "melee/double-slash",
+    "sha256": "1f0efa337313264680714df6870d8f8c1220d24c2e39fbadd51507be35c34f16"
+  },
+  {
+    "id": "melee/hammer-smash",
+    "sha256": "f5ecc2750457184fe98a511f36fc660488a3eac92d276e5a472171c18439bf1c"
+  },
+  {
+    "id": "melee/heavy-cleave",
+    "sha256": "4db49409ae35390802aa32f076070513283dd192c4ce3e597070d4817045b46d"
+  },
+  {
+    "id": "melee/scythe-reap",
+    "sha256": "a61f8c3b6d57d04b6e03e2fa4e99c54a994b10b18d11c01a1c31db977109d4dd"
+  },
+  {
+    "id": "melee/spear-sweep",
+    "sha256": "9cd94fdd15721bcfb6a7597cdd51e85c5212cf9fbc246add3d9b2a6d1427631a"
+  },
+  {
+    "id": "melee/spin-slash",
+    "sha256": "1270706c5f846256a6f608e8ba4231c9d8b794441eb5d912297e285533e5cb1f"
+  },
+  {
+    "id": "melee/sword-slash",
+    "sha256": "19d93e908442a3300164997295359f0efff53772b9f067b9ff1179f6d78085d0"
+  },
+  {
+    "id": "melee/thrust",
+    "sha256": "42337813ca87847e654f61e7f821fc3390d9af9b3c06420325e03eb32d1c9992"
+  },
+  {
+    "id": "melee/uppercut",
+    "sha256": "58b164a0e870fb9a046d0f9ed93d5c32584b34f13bf410b24c92d75ea324211c"
+  },
+  {
+    "id": "melee/whip-crack",
+    "sha256": "4b8766a821d0286faaccbc05ad755bb1e8a7b748140829ea49de94b9d3f8c147"
+  },
+  {
+    "id": "water/bubbles",
+    "sha256": "3364c45ff226833761b86156246d4ed54fdbde9bc57016ae01c88892aeed441e"
+  },
+  {
+    "id": "water/drip",
+    "sha256": "d76ff9a3ebb1eedc8926e79438a1eec9ee229413cc28efd2b20a67e0832a9dde"
+  },
+  {
+    "id": "water/fountain",
+    "sha256": "e9522604e21afce2b82edebd515b3816628725c184ee1cef2fbc1c6fbb5bfa70"
+  },
+  {
+    "id": "water/geyser",
+    "sha256": "77538780fb762266f45cb5f2a7ad6ae21538da48fc572975049db96cf186bcdb"
+  },
+  {
+    "id": "water/rain-splash",
+    "sha256": "f629ce6b6ed34c9f024ca97363e48b9a6d6ca7b81ee525745d853c34ce2fb6f1"
+  },
+  {
+    "id": "water/ripples",
+    "sha256": "2da5097fdde91a6cc50d068965b67a3ad03b505921fddedf6eb4323d534b2a60"
+  },
+  {
+    "id": "water/splash",
+    "sha256": "ed7002a36673801cd3c5cbb1b320c0e896e1a0a57137ca89f6d56b83272b57ee"
+  },
+  {
+    "id": "water/water-jet",
+    "sha256": "6beba5c40802e5698810624c678f8ba77692b15f3581d989c7cc2cfe0f433c93"
+  },
+  {
+    "id": "water/water-orb",
+    "sha256": "72638e660ee04664dedfbfe9cddf1451223fb04ac0ec84d26c2014b6dca55f1b"
+  },
+  {
+    "id": "water/waterfall",
+    "sha256": "a6e3d87367a0c800d3a7cbda88e7ac256409e56a86059c8ff08ca30040a66640"
+  },
+  {
+    "id": "water/wave-crash",
+    "sha256": "60ce2b979b09181d85afb65c3c024137c70506b70eeec8ee82557b826629f453"
+  },
+  {
+    "id": "water/whirlpool",
+    "sha256": "07c7f14b513b68a6e690d108a9a6e9f30d50b6cb28ab4992b3a717ebc35cd9e3"
+  },
+  {
+    "id": "transitions/blinds",
+    "sha256": "a95fb431058c862fd13b42738f96494eb42b09305101df52226b95d3077fd52c"
+  },
+  {
+    "id": "transitions/burn-away",
+    "sha256": "eadd3ba2d0140fd0086093ddc1da54ac4b4496204423864a8762990c0d75ec2f"
+  },
+  {
+    "id": "transitions/crt-off",
+    "sha256": "13b925c41ae2478bd5c304b3f50da7dac9ca62404b40b1358486cf3d44734787"
+  },
+  {
+    "id": "transitions/diamond-wipe",
+    "sha256": "e47cf912cb3f3c99adce0e80923e909cac2e778568ef373eaf43a0269f1f0903"
+  },
+  {
+    "id": "transitions/glitch-wipe",
+    "sha256": "a5c8510c7de31f5a2d469064973be68ee6ce87f74cf9be5173595b33423e0e13"
+  },
+  {
+    "id": "transitions/iris",
+    "sha256": "46f512055e71174a21166138ae6fcffc30f7f28a4eb9adb39bb1e5092e8208de"
+  },
+  {
+    "id": "transitions/pixel-dissolve",
+    "sha256": "12675d01349526c37cc52d603ffd73490269f3e21fb79efb765c95fa859b3052"
+  },
+  {
+    "id": "transitions/shatter-wipe",
+    "sha256": "d66467c2cdc22d1bbfa4d87737e32ff346eb83a5fdb969aa999550e828d76f7c"
+  },
+  {
+    "id": "transitions/slash-wipe",
+    "sha256": "7b515c7319503b76f03d7b947d67e034684fb86ea816e56f040ee88c1d34e109"
+  },
+  {
+    "id": "transitions/star-iris",
+    "sha256": "838ebc482074c76521f664e4c8f256cc222ced9ecb4469085bf863211421235f"
+  },
+  {
     "id": "fire/campfire",
     "sha256": "4e1c18fe9894db6ec24955fc865441d5fbe5a2536f6eff2c68feb2da180f0f6e"
   },
@@ -284,59 +644,343 @@
     "sha256": "8691780443704370915d7e24375806767dc5d676d17d809e449433d2b37a77c3"
   },
   {
-    "id": "ui/damage-number",
-    "sha256": "7316235c938083991826afa21bef5ba2fb192808357deefcd3a36188e424b838"
+    "id": "ui/achievement",
+    "sha256": "c69fb200b716cd317746624844275d6a0f9772c328116fe446f5eaceb04562e2"
   },
   {
-    "id": "transitions/burn-away",
-    "sha256": "35d3964a76a9922228cdcbfa4f0e3f730345b462c5f624855fe0678a478a0a70"
+    "id": "ui/coin-collect",
+    "sha256": "a8ce2b5cd4cfde142e3f85c153282619e4da1d035dcabab023c7499ba709e7b6"
+  },
+  {
+    "id": "ui/combo-counter",
+    "sha256": "e16cc6640123085bbf8fed1255bd7a373d350179a5c3e68f2935d4ace344c43f"
+  },
+  {
+    "id": "ui/confetti",
+    "sha256": "65fff4d53bc0083c98657a0e6df2a43a6046997bb1226d321d3ee0c055ceb73a"
+  },
+  {
+    "id": "ui/countdown",
+    "sha256": "1a45c52948dd252f8767f606842de970924c9a1def125bd4878a2fd7f4cee258"
+  },
+  {
+    "id": "ui/crit-number",
+    "sha256": "63f54fad1fe52deefc96413259b115674fb872270116b9a94a5f772799ece4c8"
+  },
+  {
+    "id": "ui/damage-number",
+    "sha256": "8caf41bcc2cbc9a5efd9eb1559133cf0ea2be55bf2e363792bae9da64255d033"
+  },
+  {
+    "id": "ui/exclamation",
+    "sha256": "a2e6a1ab34de6ce1788b52fbc2fb2cebbc7450893c8d33114d068140bdc865ce"
+  },
+  {
+    "id": "ui/health-bar-hit",
+    "sha256": "452a87cfd2195a4fac4102ce74b3a246349e1761b9bdfb5994309f10eef51223"
+  },
+  {
+    "id": "ui/heart-lost",
+    "sha256": "fbb778f327eb5a8dfcf8b59d5d259b5fdf80cb6fd76b6d9456c41de0897c18d5"
+  },
+  {
+    "id": "ui/level-up",
+    "sha256": "4800ee1fe8e973416cc95cd3c4071eec6a556b0e8d587437eb3c9ce6fe939b33"
+  },
+  {
+    "id": "ui/quest-complete",
+    "sha256": "24c530503aa50f54cc9df82fe7d5f2b5e20b7eaaba7f2fb71fc6efa3b5ef130f"
+  },
+  {
+    "id": "moves/arrow-shot",
+    "sha256": "42b45e75abd184433976e65331f53e8a8889da891c7f5b165ba97d3203d13ab4"
+  },
+  {
+    "id": "moves/dash-strike",
+    "sha256": "396e00c3a05e8345649e9b2f45a6bd2e79ccd8be25f5ee0ba4e67a89a6266536"
+  },
+  {
+    "id": "moves/earth-stomp",
+    "sha256": "c25c1ceb87131699138e4c6c183faf7108ceacf43448c521fd33e5bea70b8d39"
   },
   {
     "id": "moves/fireball-throw",
-    "sha256": "16bad95eaf68f511cd399338a7d227970a1f350c95a4c7b11906700720e0f0d4"
+    "sha256": "8743e9f4d43dfb3ac9beba46bba0d8993e42f8fc7d77970a26822195ac0fee85"
   },
   {
-    "id": "water/fountain",
-    "sha256": "13d19dcb04d82ace8e3b17333cb7c9b752f1fca4a11924c0eff57548f0b37eab"
+    "id": "moves/ground-pound",
+    "sha256": "4b1ba77d142c6be2d2977478b52415523b0c865d633a292a4c6547bef5c279ba"
+  },
+  {
+    "id": "moves/holy-smite",
+    "sha256": "e189029efddd0757b038ba470e72ff4e7ec585da53bab688cf4ac1f9204fd928"
+  },
+  {
+    "id": "moves/ice-lance-throw",
+    "sha256": "dcb4a2b1699f498a0858362078c3ce595b7a9227f3c243d82e0c71d10a9b134d"
+  },
+  {
+    "id": "moves/lightning-call",
+    "sha256": "c20d8d4d68d53787ee216da211a3575f915816552f3aa197814caffb470aafdf"
+  },
+  {
+    "id": "moves/meteor-call",
+    "sha256": "2490a49c279818e90dbaf2a39dea6867148ae8922e0675acec0cbf99a0ba8447"
+  },
+  {
+    "id": "moves/pistol-shots",
+    "sha256": "7433c9da2b050b33e1e1030adc2d2251fe6be96a5e8486442ba51442c13c52c8"
+  },
+  {
+    "id": "moves/rocket-launcher",
+    "sha256": "5002f36ae8d12137baae6a0517f8fa10c76562bf173bb32c3ce649bd462bf103"
+  },
+  {
+    "id": "moves/sword-combo",
+    "sha256": "4ed74bc3ce5650d32c49c3041f20e83f1bb35c0d2251fb203587acbeb7f909d1"
+  },
+  {
+    "id": "scifi/emp-blast",
+    "sha256": "73aea34e411d16aadb06250c3c59b888729259fd300660762a7031e49c6e6489"
+  },
+  {
+    "id": "scifi/energy-core",
+    "sha256": "88229a0798fc35231674e902401b3a8efe81cf5640a2b888618c8667e10b0301"
   },
   {
     "id": "scifi/force-field",
-    "sha256": "4023e13e76145ea274593b3a447026bc479436d350158c4e982eb26ce13c6f95"
+    "sha256": "3b1e41555939c136b884d9bb578f8d03d2449772707658cea4672362eb3b8a11"
+  },
+  {
+    "id": "scifi/glitch",
+    "sha256": "7c789abcaf744cb0517bd2f7de9e9f83928c68d4b656adb37ab80051cfd32530"
+  },
+  {
+    "id": "scifi/hologram",
+    "sha256": "a4495ade626b214ab5a72616cc5e045a89b4e411b55669965a82d76776826f70"
+  },
+  {
+    "id": "scifi/jetpack",
+    "sha256": "307871e27e1586d00928ddc4225d83b2ce851518e6334aa819869c36d0dfbe39"
+  },
+  {
+    "id": "scifi/laser-grid",
+    "sha256": "e1afb65e765579eddcfca485167c6fa1cbc5ae15b16308704a35be212bacc465"
+  },
+  {
+    "id": "scifi/scanner",
+    "sha256": "cbf8ea40a29516cbc8297ccaba88a9c2aa01265191d6ef6baee3ee06a766f42a"
+  },
+  {
+    "id": "scifi/teleporter-pad",
+    "sha256": "f5fe9816fa1ea8b13017e0c4a7597e0400e0463e33f0c6c0b69928d8da17adc3"
+  },
+  {
+    "id": "scifi/tractor-beam",
+    "sha256": "fb508aee1f85f8cdbb78ffd7c99df2c56530aa323723393e38523484459160a9"
+  },
+  {
+    "id": "scifi/warp-in",
+    "sha256": "a962849259b4c50f4ae9aeb12fdf6aefa989f017f693d41dfad8a1ac1b3af7c6"
+  },
+  {
+    "id": "scifi/warp-out",
+    "sha256": "34e2d72ab53c3ab49635aeb397090197083c925241306a4eec0d593e85c75dcc"
+  },
+  {
+    "id": "impacts/blunt-hit",
+    "sha256": "f34fb40828ff2334fe0fac4d346fe2bca62fce472ccb8b3633e911a75e6027e8"
+  },
+  {
+    "id": "impacts/bullet-impact",
+    "sha256": "af6c5a7e5070954ff3d3f2135e9bc66b5c2f2f84089c2d8c6eb46a1ae1884d6c"
+  },
+  {
+    "id": "impacts/crit-hit",
+    "sha256": "32a8b972b4e3c279eb14b4681531a1967af4d3ad708efc2f065404e4679717e2"
+  },
+  {
+    "id": "impacts/ground-slam",
+    "sha256": "9ffc8e1ea4587716b013cd428f0c237e285e18408fbe79552ff232c7b77dfd63"
+  },
+  {
+    "id": "impacts/heavy-landing",
+    "sha256": "8d7fa8abb292047b85fd2087028a9ef6bbbbcc7e580f23cec9de4378683e6bbc"
+  },
+  {
+    "id": "impacts/hit-flash",
+    "sha256": "527d6d1536c7174c1bd060588cb0e8d97e8c0241cdc4724293730ba77eb20539"
+  },
+  {
+    "id": "impacts/hit-spark",
+    "sha256": "73ca9302f980592f81d3850e1a260af3441aa250f46b059b9b93f7859e6d4831"
+  },
+  {
+    "id": "impacts/impact-frame",
+    "sha256": "65ee9f1d15e7ce7043bc76f21cadbb8d2774eef635608d2868a2c46a182910d0"
   },
   {
     "id": "impacts/parry",
-    "sha256": "fb7f145cea551ca61049ee71936a6def63380eb3028cd718fcf9b3cf4e106777"
+    "sha256": "33c553af4379716b12fddb2175305aaf913d45311a9c588ab5b95b2f89ddc109"
+  },
+  {
+    "id": "impacts/ricochet",
+    "sha256": "c33fddb4917c289d6fc8cfd3950660b6e50781da8b710a16acbc8e9b3951b5a3"
+  },
+  {
+    "id": "impacts/shield-block",
+    "sha256": "0284855569c111bcaf53067ee01f7588fc171c98f86f20a2d6dc1e6b0baabaac"
+  },
+  {
+    "id": "projectiles/arrow",
+    "sha256": "a2bd267c96777f51a3809f24e2492474a880ca59c808638471f26989189f9b03"
+  },
+  {
+    "id": "projectiles/bullet-tracer",
+    "sha256": "2bf427517c9f67df0a00b47caaaa47c4ff6eebd89e9e68185fdf9b59e64690b8"
+  },
+  {
+    "id": "projectiles/cannonball",
+    "sha256": "7e68856087daef79cffb740c73d1ca50e6e454d4be323d35398ea45abc3d3054"
+  },
+  {
+    "id": "projectiles/energy-disc",
+    "sha256": "f02da919e091569eea701c28c92e2021379e7fd78fd115e420b020ba7e70de7e"
+  },
+  {
+    "id": "projectiles/flare",
+    "sha256": "a62bcfad085d9b03fad9f524d3931d5100576ec1980835e92087023c3237d61b"
+  },
+  {
+    "id": "projectiles/homing-missile",
+    "sha256": "1c60d9fedb2c46297ac1037d055b2991d54c809e79d20c34afac4eaecd6d7d17"
   },
   {
     "id": "projectiles/laser-bolt",
-    "sha256": "e0f38df27c86143421b10a17b9930877459138b54a16bb42897b912df460402a"
+    "sha256": "b9c14e661cbc2a7342ff13767f6269dc459b42974600ffa832d15dc672d0762b"
   },
   {
-    "id": "spawn/respawn-beam",
-    "sha256": "028308f08da4b71533eda9b46843640a75d708796a3146232fe0b489b978858c"
+    "id": "projectiles/magic-missile",
+    "sha256": "db369869d6003d95c69df82fd8a47b25d395874efa647d798ee99e2a68cf915d"
   },
   {
-    "id": "arcane/rune-circle",
-    "sha256": "0f774daa4f3670270b188b589ffdf0464f696fdb46ff1fef8221ad23eb57eaf2"
+    "id": "projectiles/muzzle-pistol",
+    "sha256": "bff46ec8dba9c9a73734cab9b7c029f7abe262b2b8e60cd7ee9c128fd2643d5e"
   },
   {
-    "id": "holy/heal",
-    "sha256": "bf275d8a0a438f1f1b41468f3ac0f56dbbe9f3c79c9e35e86235287769b41552"
+    "id": "projectiles/muzzle-shotgun",
+    "sha256": "f6f26625ea9d0922f36dd4c73dcbd469df6036888141b79ca7dfe3dc8a2e6e8a"
   },
   {
-    "id": "status/poisoned",
-    "sha256": "187c979e12b97f897dc615579957c226b7628b2cafee495cc55267274b9e6bfb"
+    "id": "projectiles/muzzle-smg",
+    "sha256": "e4987b597fc9fa4ef243701a0eef95b5253dd92ab76bfadad36cfa68fb449d59"
+  },
+  {
+    "id": "projectiles/plasma-shot",
+    "sha256": "3873d945add95a176e70db295aa98fdbf6eacc2343a6b1c4f7924a9aa200166a"
+  },
+  {
+    "id": "projectiles/rocket",
+    "sha256": "33b665d218978a06862b34b7a7e88c580448fae1fbe3816594b951fc554c09ea"
+  },
+  {
+    "id": "nature/acid-splash",
+    "sha256": "b34cee35870118c6d0139294c0e02b94323c96a78e7fdda857475acb3c2d5f34"
+  },
+  {
+    "id": "nature/boulder",
+    "sha256": "9d606e047808ed86cd49866861f5ebdf97a5ec0def1d081b9fdcc9efb572b0dc"
+  },
+  {
+    "id": "nature/earth-spike",
+    "sha256": "e2fe282c0cf32a0def3de0db28b8bd2c822729fe002be3a98667f8be8bbd48cb"
+  },
+  {
+    "id": "nature/healing-bloom",
+    "sha256": "3de743d5077a36f98032f875865c828e04e30eb39ff59851439b72202f058320"
   },
   {
     "id": "nature/leaf-storm",
-    "sha256": "84d038da800067ef77c39134eb8c5665eb74033bcae18cb692e916ffe9a1db0f"
+    "sha256": "4d7deee340ba04f402c1c19f7419df15af0aa3a20c79b147c8cec4e8d882b5a9"
   },
   {
-    "id": "pickups/coin-spin",
-    "sha256": "1b77d349745adb4e2cc2e5ffb6e9824b0d308c9110d926f330bdd3fd601030ad"
+    "id": "nature/poison-cloud",
+    "sha256": "6a30a7153980ae68cdb0c72775f8754f55665c174eb839f3cb4a09555e7231a3"
+  },
+  {
+    "id": "nature/quake",
+    "sha256": "cc8dd3f2b5055ddad1eda4fddf23147c80ab30c012c46e78fb905599cebba046"
+  },
+  {
+    "id": "nature/root-snare",
+    "sha256": "0cd63b363e3f4c06c167ab33ece12178351ed157bfe2847ccc10590933248cc5"
+  },
+  {
+    "id": "nature/spore-burst",
+    "sha256": "111253ca6ca74c710c7104f50bfaf18cb2f1ba88b3ab087fc6339660c7dee6ac"
+  },
+  {
+    "id": "nature/thorns",
+    "sha256": "37c766a664a41dd91ee84abbe35e296f33403b58560401d609f653a592312a6e"
+  },
+  {
+    "id": "nature/tornado",
+    "sha256": "f6be5fb733c669a752325e411f1f347f0da97d8d272627af8139628f4db8e18c"
+  },
+  {
+    "id": "nature/toxic-puddle",
+    "sha256": "14fae431475b3fc64be220c3d15f0ed70ebe148b3c9af0dacd3fdf2fc24cf99a"
+  },
+  {
+    "id": "nature/vine-whip",
+    "sha256": "3b84f86418a1caac379df3cf1ccf52d5c51719d07c50adf7797f3c789f1e3375"
+  },
+  {
+    "id": "critters/bat",
+    "sha256": "ea6bbc4fc1a1000ee4125a6bdbbfbac1b096333f4f91391a81196eafe3bddf40"
+  },
+  {
+    "id": "critters/bird",
+    "sha256": "b6588c33013135ee700f8d5d23c08a8e4895c11002a22f9f7d6a55637c79fce4"
   },
   {
     "id": "critters/butterfly",
-    "sha256": "6c386c2e485bb101400f9d8c050fb5aaef23df6d434a6166baabdbe72427ddc4"
+    "sha256": "a0d33f97ca7d03023cec47cc9b458675a020d631a703ef4c9f8e9b06a70f78de"
+  },
+  {
+    "id": "critters/eyeball",
+    "sha256": "def8f1e02889144c43d524790b0c9f47b2a8ba5eabf05a08f4cc8174baa3ca70"
+  },
+  {
+    "id": "critters/fish-school",
+    "sha256": "99b0eb7f394e0bc22e83e0854e05e118a0e20470240ab79614779966a22e0376"
+  },
+  {
+    "id": "critters/flying-skull",
+    "sha256": "46071206e80583ec1c2c3888f47d4fb13a5e733573d9c4e1f10e58a028f98f01"
+  },
+  {
+    "id": "critters/frog",
+    "sha256": "0072463892b04580b180c9804e2c3ddac716122af1764a84184553c1a6145b1b"
+  },
+  {
+    "id": "critters/ghost",
+    "sha256": "40608e119b22a2d7b0157b642d9880c21b8684deb0ccc71a3c94a882659b5353"
+  },
+  {
+    "id": "critters/jellyfish",
+    "sha256": "bd0f44b20a2e817b3ff5c1c58d6b10f0ed04ae60e3f1b16df5b074e32ea2fd2b"
+  },
+  {
+    "id": "critters/slime",
+    "sha256": "920294f6d0b5bc548a42c65a308e5beccb505f04ecae0a88016271d4be86da3a"
+  },
+  {
+    "id": "critters/snake",
+    "sha256": "49434509996a6dad4a72e3e2fadb2644795a1fb62219e164f444654c4b6410b0"
+  },
+  {
+    "id": "critters/wisp",
+    "sha256": "fc6852f45a2cc5a8cbc94601f6678f66105ae9d0cb6606bfb1b89030618f56c6"
   }
 ]

@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "transitions/shatter-wipe",
+  "parameters": {
+    "light": 1,
+    "color": "#0b0a10",
+    "seed": 2,
+    "palette0": "#0c1430",
+    "palette1": "#162c5c",
+    "palette2": "#1f4f94",
+    "palette3": "#2f7fcc",
+    "palette4": "#58b4ec",
+    "palette5": "#9bdcff",
+    "palette6": "#d8f4ff",
+    "palette7": "#ffffff"
+  }
+}

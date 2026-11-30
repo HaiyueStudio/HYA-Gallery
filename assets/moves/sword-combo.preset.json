@@ -1,0 +1,8 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "moves/sword-combo",
+  "parameters": {
+    "seed": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/petrified",
+  "parameters": {
+    "light": 1,
+    "palette0": "#16141c",
+    "palette1": "#2a2733",
+    "palette2": "#433f4d",
+    "palette3": "#5f5a6a",
+    "palette4": "#7d7889",
+    "palette5": "#a29dab",
+    "palette6": "#cdc8d2",
+    "palette7": "#f0edf3",
+    "seed": 3
+  }
+}

@@ -1,0 +1,12 @@
+// Static QA figures only. No comparison images are included in production assets.
+import {createRequire} from 'node:module';
+import {readFile,writeFile} from 'node:fs/promises';
+import {EFFECTS} from '../src/catalog.ts';
+import {COMPLETE_CATEGORIES} from '../src/complete-catalog.ts';
+const {chromium}=createRequire(new URL('../../UI/package.json',import.meta.url))('playwright');
+const categories=COMPLETE_CATEGORIES.filter(c=>!process.env.QA_CATEGORY_FILTER||new RegExp(process.env.QA_CATEGORY_FILTER).test(c));
+const browser=await chromium.launch({channel:'chrome',headless:true});
+try{const page=await browser.newPage({viewport:{width:1240,height:900},deviceScaleFactor:1});let html='<!doctype html><meta charset="utf-8"><style>*{box-sizing:border-box}body{margin:0;background:#11131c;color:#e9e8f2;font:14px "Microsoft YaHei",sans-serif}section{padding:24px}h2{margin:0 0 18px;font-size:24px}main{display:grid;grid-template-columns:1fr 1fr;gap:16px}figure{margin:0;padding:12px;border:1px solid #343342;border-radius:8px;background:#1a1b26}figcaption{font-size:16px;margin-bottom:4px}small{color:#aaa8bb}nav,.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}nav{padding:10px 0 4px;color:#aaa8bb;font-size:12px}.pair img{width:100%;height:194px;object-fit:contain;image-rendering:pixelated;background:#11131c}</style>';
+for(const category of categories){const effects=EFFECTS.filter(e=>e.category===category);html+='<section id="'+category+'"><h2>'+effects[0].categoryName+' · HYA / 原版</h2><main>';for(const e of effects){const frame=Math.floor(e.posterTime*30),prefix='.artifacts/complete-native-gpu/'+e.id.replace('/','-')+'-default-'+frame,images=await Promise.all(['hya','original'].map(async k=>'data:image/png;base64,'+(await readFile(prefix+'-'+k+'.png')).toString('base64')));html+='<figure><figcaption>'+e.name+'</figcaption><small>'+e.id+' · frame '+frame+'</small><nav><span>HYA 原生运行时</span><span>固定原版 JS</span></nav><div class="pair">'+images.map(src=>'<img src="'+src+'">').join('')+'</div></figure>';}html+='</main></section>';}
+await page.setContent(html);await page.evaluate(()=>Promise.all([...document.images].map(i=>i.decode())));await writeFile('.artifacts/complete-native/comparison.html',html);for(const category of categories)await page.locator('#'+category).screenshot({path:'docs/complete-'+category+'-comparison.png'});await page.screenshot({path:'docs/complete-native-comparison.png',fullPage:true});console.log('Wrote native/reference pairs for '+categories.join(', ')+'');
+}finally{await browser.close();}

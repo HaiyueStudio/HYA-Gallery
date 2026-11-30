@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/power-star",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1604",
+    "palette1": "#5e3208",
+    "palette2": "#a05c0c",
+    "palette3": "#e09414",
+    "palette4": "#ffc626",
+    "palette5": "#ffe866",
+    "palette6": "#fff8c4",
+    "palette7": "#ffffff",
+    "seed": 9
+  }
+}

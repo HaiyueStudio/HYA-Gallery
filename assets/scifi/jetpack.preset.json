@@ -1,0 +1,24 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/jetpack",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a0e12",
+    "palette1": "#5c1818",
+    "palette2": "#a02818",
+    "palette3": "#e0501a",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#fff3a6",
+    "palette7": "#ffffff",
+    "metal0": "#0e0d14",
+    "metal1": "#1e1c27",
+    "metal2": "#312e3e",
+    "metal3": "#4b4759",
+    "metal4": "#6f6a82",
+    "metal5": "#9d98b0",
+    "length": 26,
+    "seed": 30
+  }
+}

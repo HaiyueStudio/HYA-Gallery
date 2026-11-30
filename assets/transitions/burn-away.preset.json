@@ -3,9 +3,17 @@
   "version": 1,
   "effectId": "transitions/burn-away",
   "parameters": {
-    "color": "#ff9d48",
-    "roughness": 20,
-    "embers": 48,
-    "seed": 7
+    "light": 1,
+    "color": "#0b0a10",
+    "seed": 3,
+    "palette0": "#4a1712",
+    "palette1": "#8a1f17",
+    "palette2": "#c9281f",
+    "palette3": "#f2561d",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#ffe26b",
+    "palette7": "#fff3a6",
+    "palette8": "#ffffff"
   }
 }

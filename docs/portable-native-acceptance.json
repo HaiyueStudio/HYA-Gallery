@@ -1,0 +1,198 @@
+{
+  "status": "passed",
+  "qualified": true,
+  "partial": false,
+  "finishedAt": "2026-11-29T14:48:18.925Z",
+  "browser": "158.0.8127.37",
+  "effects": 117,
+  "categories": 22,
+  "sourceFaithful": 103,
+  "standaloneSubjects": 2,
+  "prototypes": 12,
+  "pending": 0,
+  "newEffects": 34,
+  "unchangedHya": 83,
+  "productSourcesChangedBetweenBrowserRuns": false,
+  "qaSamplingChanges": [
+    "Derived ZIP and catalog counts from the 117-item catalog; the stale 85/174 assertion is archived.",
+    "Poll Worker lifecycle with a 10-second failure limit; the old 100 ms wait preceded asynchronous disposal in the burn transition."
+  ],
+  "tests": {
+    "passed": 472,
+    "sha256": "a9b17c8b21bc99582882a4da7cfda8dca6465da7942bfcd176cc0a899051d5d0"
+  },
+  "cpu": {
+    "cases": 136,
+    "frames": 8240,
+    "seeks": 816,
+    "parameterResets": 34,
+    "arbitraryTimes": 816,
+    "differentChannels": 0
+  },
+  "gpu": {
+    "cases": 68,
+    "fullCycles": 34,
+    "comparisons": 2214,
+    "maxChannelError": 1
+  },
+  "functionalBrowserChecks": 29,
+  "mediaChecks": 6,
+  "pathChecks": 5,
+  "zip": {
+    "bytes": 5044387,
+    "entries": 238,
+    "sha256": "cad133df798a3d82e2bb55cdb920ab1c1fb58ef2b8e69d62cbcc93f92764d4eb"
+  },
+  "hyap": {
+    "bytes": 4897827,
+    "entries": 117,
+    "blobs": 105,
+    "sha256": "35a423719b50784f05828a9748bba58d26fd3287897588d03455dcfd8448d60d"
+  },
+  "upstreamCommit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+  "productionGraph": {
+    "status": "passed",
+    "referenceImports": [],
+    "modules": 218
+  },
+  "sourceHashes": {
+    "src/portable-catalog.ts": "709af6ae46812763afe2c32bf26e3c9262a44904e244e549899148616cf35ffd",
+    "src/compiler/portable-native.ts": "53ebd55efadc37778d101c27639287c37c8c6a5680faf3a6991def817ae4f15e",
+    "src/water-meta.ts": "fb460e06f51b95a35e9c1cec2cccb63b08d31f3f1a445d3412a1b155068f24b6",
+    "src/compiler/water-programs.ts": "8e0333f9940a89d1f9b40521bf74566f5536c404b819ed17ba22b9ee84b26c1e",
+    "native/water/manifest.json": "88374a34dcc19320fd4145e0df4b8a6c7d14083686418efaaff9262f012b7dd3",
+    "src/melee-meta.ts": "3f6fa7bed9c3e8bdd7a8098675ce6b8b7e648b58fdd2f576c95e194489b23ed0",
+    "src/compiler/melee-programs.ts": "5bd0b6b468163a3ec1ebc24dc4c0d4bee74806dddb4e8de655b0ac410f63b625",
+    "native/melee/manifest.json": "6cdf20649241caafc7bb6af5da3f02b41fbc238deb2120c0f25ede8a6c3839cb",
+    "src/transitions-meta.ts": "079042e78b0240865a44e1283893e80d37d8aa6247e95f8e24c5410e7b6d6e74",
+    "src/compiler/transitions-programs.ts": "07146642820e277afe071dd8735921dab802d76a1b43de015ae793e31ea22be3",
+    "native/transitions/manifest.json": "89ec2c80f042cadbc20ad3a66cf4eadb586048ef46f8170e24ffd9b866493063",
+    "src/element-catalog.ts": "b359c09a8f9455ac1a8a88a9b0ed0d1e2f700e4f965dc7a623dc1c1756f22a22",
+    "src/shadow-meta.ts": "8d518eee3461b2086c08aebe8b8a706319d1769bc389b23b6d15bbd7b3eda1c7",
+    "src/explosions-meta.ts": "288773513081eaf3f4689ce9c1a93cedd44115d939c60ff0ddc2f9186ba935b7",
+    "src/compiler/element-native.ts": "f2b912d8e277060d01a2a9841a9e47753d4821d83d1616e40ee9fcb7af37c72c",
+    "src/compiler/shadow-programs.ts": "184bc772ee4b8073a9f43ae1e842fb9be5c9e15445de4e925b51f8d0b4f4bd9b",
+    "src/compiler/explosions-programs.ts": "817a050ed3b4594b491905093f956178e44a51c1f89645c34cb99f7e21bc0b31",
+    "native/shadow/manifest.json": "8deb8be50d28b485b3b9899afb81f84d57d271fbdb99c5b8b349ce8b055e3e01",
+    "native/explosions/manifest.json": "a4fc190ce79d13863b66467ba1bc94e0343212dd983960327a0ce1f647e3824b",
+    "src/lightning-catalog.ts": "2a603d5681f1fa6fd3a5e9116af0896732de4327a12d7403c4c7bc79de8a9a9a",
+    "src/lightning-meta.ts": "946690e4990e5ccb602a5033e69deb6645c9126813aa811c7b246259b753c07b",
+    "src/compiler/lightning-native.ts": "5fde383950b9bde66d620b5b15b2686c09dc67fb006d1b644528382508bfe3d1",
+    "src/compiler/lightning-programs.ts": "1fb5d90b0db3d1fb7efcb2b2042a2808fec7bd6b46da954b16b5b8b77a3abb39",
+    "native/lightning/manifest.json": "5b6c74d4abaa2956060a722b418f5a3cc69d2c1e5bdf857226025f3fce23ae23",
+    "src/ice-meta.ts": "4ab5becd45f32b6e7548735214fa1fa3617f5bc0e571ff06b8be94c097787197",
+    "src/compiler/ice-native.ts": "c6302b62591adfda99cca2794476ae54c8e36bba83043ecda46c9c979c6a7182",
+    "src/compiler/ice-programs.ts": "e09afc3bf1c7bb3b7e631e0aa9cabc9296c31480f1c93ca9f5c260074a24932d",
+    "src/compiler/ice-input.ts": "67227e6269bfcafe05f4eb78b43c9ac4c13dbad03b5463e966c41edba81c2272",
+    "native/ice/manifest.json": "be85ebb52fc0386a4e2f802604c3a1cdbaad18452557f5bb3b1df8af278c5840",
+    "native/actors/manifest.json": "0f4d3601d7c30cfc1b6e444562b757e02f5af4ca659b31fe5bb528a7bc7c3b51",
+    "src/actor-catalog.ts": "d9e202792dffc3ab8fb3eb75a3c44ef50796cc0b3cc76319294e3eb359bdb4e0",
+    "src/compiler/actor-native.ts": "718560d58c4f6cd43bec573858a4624ce91d875c69e9d207888c0ac6446a1e4c",
+    "src/compiler/actor-programs.ts": "f7ed3f49a145c15270d5575a42b59d7df0f363e39cd2033413b26b55f9ddee8e",
+    "src/compiler/fire-native.ts": "8b6af3bc72eea8c02567dc4f2e2e016fc7732916a37b2b008c3bb77292d17941",
+    "src/compiler/fire-programs.ts": "825e6c13a7d05e1da47aba7db5aa32aee662e4cb92c948076f43c7a2d7dffe66",
+    "src/fire-meta.ts": "189006596475ff4a1ad5b19abf355b6e0c605cdf5cd1a961bea8d196a6e15525",
+    "native/fire/manifest.json": "716fee96158490f4a286113a0307d25f45f2ea544747709974d708af6eea1159",
+    "src/assemblyscript-notice.ts": "f8a8729c568cb18ddf917dedcd4162952d779aa6976a067c89a9bbe80927a4e5",
+    "src/compiler/weather-native.ts": "7ceaa28fe3700799e1888c7506af307e1ac41ff4847cd9fea53bf48df9b2a4f9",
+    "src/compiler/weather-programs.ts": "c3c0026b581981e55e7290492a1d55e9c803ce503c490df5097290e007ff71cf",
+    "src/weather-meta.ts": "a32d1658188161c2109045ae42a7e011962403010e14a0d9e93b00e5d26a2f99",
+    "native/weather/manifest.json": "5577e8dcf890154eb8953240d1c2b410e26942260a7474eb3964750be708438f",
+    "src/native-policy.ts": "547a005bcbd2da2e83c950d7f032de5ff27f43a0a786fef65200d9472d732cab",
+    "scripts/native-browser-qa.mjs": "e3d5f4ccdacec1bce216a6d562a38537e7b061e251542875a11c1b41f0dc50fc",
+    "AGENTS.md": "1493c33a74d64e043b47b883663c60a808f2a79dcc2b6b0e369c19fdd76e7698",
+    "src/app.ts": "adb930b5cd5beb5ff865288622d2e81926d1b3ee7373a56aacc59c7eac91cc4f",
+    "src/preview.ts": "61c950a197dec432576fa3c98127da93697784f5cefe91fd6cb8dc2aa77920c0",
+    "src/consumer.ts": "82a28760ea93a870205e69f4566a657c9e811210dcb244210cd6ae516f6505c4",
+    "src/gallery.html": "ff52edd16a4b46e0da057d13dd5a144776503d12e4f444cbe25a6956a2f26bed",
+    "src/consumer.html": "94ec4a621ccfa9e4b10ba718932f08853787ffdbc75c2eea8fd441e287da80a6",
+    "src/style.css": "c8dd6559f1509174c1f034b551dffbe0484ff3ff855ecc743ef99596f0097d23",
+    "src/catalog.ts": "198b92e5f5557998f353e4b3e94f8f4414e251cc83deaf534d649e1786ae61b9",
+    "src/compiler/actor.ts": "8b379aae7ce81e1fb7432ee341b3504b1a085e46d57a5961aa8716e2bcfa821d",
+    "src/compiler/index.ts": "59c393c27ab4a33471bcefcc9966101ba862aad38b10d465ac01ee6a1c824a1f",
+    "src/compiler/builder.ts": "e060acbcec7f35fd8d2326b14e792dd51bae15c606d8ec3757f2d18d6584e2ec",
+    "src/compiler/recipes.ts": "007a9e1d71840e8164bbb509faa655e53a34015bbe51682e241afcdd8687cb77",
+    "src/compiler/next-recipes.ts": "128a3cf28fcd9ee80c08f218fb32af8501f013d45f50fc22325edc20dc43d4c8",
+    "src/compiler/thumbnail.ts": "7cdcc6ac49e9ca1480a0a022ace4291375a0be7f51bb8ea562a58f69afb0a32f",
+    "src/export.ts": "4b3dcedc347f254112c597c09c8405b1bceeadd5608f5a99778eb23017ec2343",
+    "src/compiler/melee.ts": "efa9264fbd6e1be98ab9e5679ae2b0e87e12d157b98e73a85d0e89c9cd949edf",
+    "src/compiler/melee-source.js": "321362f4b80cbe2d34e6e1642143fedc38fc8cb04ab51a467af77ed5492461f5",
+    "src/compiler/png.ts": "4c74f96acbecdb99a3106f53f541760f56a8e3670fc17143df471ab5e8aa05ef",
+    "src/compiler/fire.ts": "eeaf5b2334d823746b034be8c09885ee05c20709817fcb7eea77b29a195f1d45",
+    "src/compiler/fire-source.js": "46728a60dc2e2133d235a739a882d2b7e4d1351796b29d61649e040e2be57709",
+    "src/compiler/refinements/flamethrower.js": "f6b5505f380a03508938adb0993ba84d8978fc565a305bd5421e6a257f2076f1",
+    "src/compiler/frame-atlas.ts": "808ae863ea262f7f557410e6b540b0b970470d0b1868043f64fe9442fcf27c63",
+    "src/fire-catalog.ts": "04bffe6280d7a11a09ce0359a8b4ce64c295443effe91ee084b28b456a629f13",
+    "src/ice-catalog.ts": "de2d2ee3422e694658f9609b25424772c6813af636632535d0c484aa3c485483",
+    "src/compiler/ice.ts": "851dcd37afd0f1637f0613685132e8b887adc52e182c54b2f078f686aa98875c",
+    "src/compiler/ice-source.js": "1a7924446782e92968147a713080e9c1d2dd88c27293a895155394360145a484",
+    "src/compiler/ice-actor.js": "c5f4ff28e9e16ce82a8f7840ac7db32561a855ee3d7d8ea4668779d6f1f06e2a",
+    "vendor/pixelfx/UPSTREAM.json": "b9bc19a1726c5a7b0af8ac31f2df3ea96e6b76b01f70baa027da3a76ca2e3607",
+    "src/melee-catalog.ts": "ea16722c7419d65275734ead8a6a5a5d1123d005bc7f06b2d7933042eae6cbbd",
+    "src/self-contained.ts": "dc2ebced79ba77f96ce19904220ba2174ec45cd750899882e6d60ee1c479cb2f",
+    "src/third-party.ts": "e353f698e8cbaf910b87fa4caf28060bdbaa3dfec6084b875e4aa32ba1bb950b",
+    "src/hya-format.ts": "e22de42982f4d1edc3b743e0ca64d4afb04c3b507c14c3e7556cefdd1975a2f9",
+    "src/compile-async.ts": "579f4d95ce75d8190f4e80ddc4c9fbafffa2152c8c7e44d83f02055e27c2415e",
+    "src/compiler-worker.ts": "560ea426e1f257497186064c67a10702aa1e622a3dd940dc1610fb5906cf6dbe",
+    "src/weather-catalog.ts": "f9edb70ebe1231a5f14e8a922513c6412b957ae4a7c768111d3606e8e02eab7d",
+    "src/compiler/weather.ts": "5921ab684f57057bea87b2048735e68dd36feca86e86f7432b8a369d9273777d",
+    "src/compiler/weather-source.js": "1cc35164ab65415fe2598a86d20507823cc99e56f3bd23e1a88758439db13cac",
+    "index.html": "15c582465facf23552e90a686031ddd19616a48024d3fb92970e123d79f110c0",
+    "examples/game-consumer/index.html": "8defd4a001312af0f7ce3c6a72f20df7d4cb83d8c2f9d55643fc9da9cd82799c",
+    "scripts/build.mjs": "d096c99784f55699cb531e694c00d11b4588a42fe9b6dfdaee610fced13e0c19",
+    "scripts/browser-qa.mjs": "c5ea06e970d00454e78fa94bf203744f3f7b219a1f51ab3b4ac712e1c2179995",
+    ".vscode/settings.json": "07b5a8da14b878a72c549ac7565327604c2f83b418ef6b1bdeb9930392af1282"
+  },
+  "bundleHashes": {
+    "chunks/opentype.module-Bm-G2bxo.js": "f52fbfe0b9dbd11c6b85738863923d4d0488eb0158b0619f62c946dc8e024089",
+    "chunks/preview-0aOAYnN8.js": "34d0036d660e94f5223daa82331909c7d9398616575c49d9b82b0a3ab576a4aa",
+    "consumer.html": "94ec4a621ccfa9e4b10ba718932f08853787ffdbc75c2eea8fd441e287da80a6",
+    "consumer.js": "8812b1985fa23cde32045807cbad9303ad796f04b2063a0ff9a22890f3bbf824",
+    "gallery.js": "1946c88daecd33551ae961ae099a074d1b005d4bc39e542b96a4ee24561b13c9",
+    "index.html": "ff52edd16a4b46e0da057d13dd5a144776503d12e4f444cbe25a6956a2f26bed",
+    "style.css": "c8dd6559f1509174c1f034b551dffbe0484ff3ff855ecc743ef99596f0097d23",
+    "ui-theme.css": "6597f6ba7b35318b9a38f266ad54faccd3fe240c374bae240a42ea01551490bd"
+  },
+  "provenance": [
+    {
+      "kind": "browser",
+      "path": ".artifacts/portable-browser/report.json",
+      "sha256": "72817cce9543ca30f447d9de082c14f20e95ec230553dd62f6f73589e2bcc29f"
+    },
+    {
+      "kind": "browserRemaining",
+      "path": ".artifacts/portable-browser-remaining/report.json",
+      "sha256": "a7e58643d820edc5a1184276c123a0638e455aa3e80cf4e727a838ff4d76252e"
+    },
+    {
+      "kind": "browserFinal",
+      "path": ".artifacts/portable-browser-final/report.json",
+      "sha256": "e3919d7d925172779ecd7fc50a01ede26ef95c8fc2c494390f16eb3cee8d65e6"
+    },
+    {
+      "kind": "browserSubjects",
+      "path": ".artifacts/portable-browser-subjects/report.json",
+      "sha256": "f7065fef92474221a9b338a25072efa20e0ae85d5e6aab9260a19a3c95da405d"
+    },
+    {
+      "kind": "media",
+      "path": ".artifacts/portable-media/report.json",
+      "sha256": "ed7419eb44af5c54d16bcb227200460f745cc575eeeaebf43ab446337a4efb79"
+    },
+    {
+      "kind": "paths",
+      "path": ".artifacts/portable-paths/report.json",
+      "sha256": "09f0f20f5456c46da5735745650887e1f63355072112955e97448ca41aab56fa"
+    },
+    {
+      "kind": "cpu",
+      "path": "docs/portable-native-cpu-acceptance.json",
+      "sha256": "62ebfc90c73666e52a76dfedc65895a889cf253f37bc2a1b66fb5637df8aca26"
+    },
+    {
+      "kind": "gpu",
+      "path": "docs/portable-native-gpu-acceptance.json",
+      "sha256": "5ea672b5644ad064a8c937c4c4350b19fce55d9ea654b9c554c7c1002cdd34c9"
+    }
+  ]
+}

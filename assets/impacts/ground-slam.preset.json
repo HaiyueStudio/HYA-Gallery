@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "impacts/ground-slam",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1712",
+    "palette1": "#5e2c1c",
+    "palette2": "#a4502a",
+    "palette3": "#e8893a",
+    "palette4": "#ffc764",
+    "palette5": "#fff0b4",
+    "palette6": "#ffffff",
+    "stone": "#4a3f69",
+    "reach": 104,
+    "seed": 5
+  }
+}

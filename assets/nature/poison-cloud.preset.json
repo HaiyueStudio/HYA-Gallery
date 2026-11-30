@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/poison-cloud",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0e0816",
+    "palette1": "#24123a",
+    "palette2": "#3e2056",
+    "palette3": "#5a3a62",
+    "palette4": "#6a6a3a",
+    "palette5": "#96aa30",
+    "palette6": "#cce040",
+    "palette7": "#f4ffa0",
+    "spread": 1,
+    "seed": 3
+  }
+}

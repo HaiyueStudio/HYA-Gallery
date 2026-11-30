@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/emp-blast",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0d0820",
+    "palette1": "#1c1658",
+    "palette2": "#2d2aa0",
+    "palette3": "#3f55e8",
+    "palette4": "#5a8eff",
+    "palette5": "#9cc4ff",
+    "palette6": "#dceaff",
+    "palette7": "#ffffff",
+    "fringe": "#ff5ad8",
+    "radius": 56,
+    "seed": 33
+  }
+}

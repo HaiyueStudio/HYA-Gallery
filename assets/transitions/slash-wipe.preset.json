@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "transitions/slash-wipe",
+  "parameters": {
+    "light": 1,
+    "color": "#0b0a10",
+    "seed": 2,
+    "palette0": "#151a3d",
+    "palette1": "#212f6b",
+    "palette2": "#2c58aa",
+    "palette3": "#3a8bd8",
+    "palette4": "#62c8f4",
+    "palette5": "#b8c9e8",
+    "palette6": "#e8f1ff",
+    "palette7": "#ffffff",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d"
+  }
+}

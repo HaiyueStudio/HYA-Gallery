@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/fish-school",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0a1a2a",
+    "palette1": "#123552",
+    "palette2": "#1d5a7e",
+    "palette3": "#2f8aa8",
+    "palette4": "#62bccc",
+    "palette5": "#bfe8e6",
+    "palette6": "#f4fff8",
+    "stripe0": "#5a1e14",
+    "stripe1": "#d8582a",
+    "stripe2": "#ffa04a",
+    "seed": 1
+  }
+}

@@ -1,0 +1,4694 @@
+{
+  "partial": false,
+  "filter": null,
+  "startedAt": "2026-11-30T00:20:33.288Z",
+  "base": "http://127.0.0.1:54553",
+  "effects": 246,
+  "categories": 22,
+  "batchTwo": [],
+  "checks": [
+    {
+      "name": "built static entry assets and Live Server root configuration",
+      "status": "passed",
+      "durationMs": 374,
+      "detail": [
+        {
+          "path": "/",
+          "status": 200,
+          "mime": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/ui-theme.css",
+          "status": 200,
+          "mime": "text/css"
+        },
+        {
+          "path": "/style.css",
+          "status": 200,
+          "mime": "text/css"
+        },
+        {
+          "path": "/gallery.js",
+          "status": 200,
+          "mime": "text/javascript"
+        },
+        {
+          "path": "/consumer.js",
+          "status": 200,
+          "mime": "text/javascript"
+        }
+      ]
+    },
+    {
+      "name": "all effects render, seek and export real HYA",
+      "status": "passed",
+      "durationMs": 446088,
+      "detail": [
+        {
+          "id": "arcane/arcane-beam",
+          "bytes": 38770,
+          "visuals": 1,
+          "sha256": "3b31e06883ae749c25bf5c8ec653cf044ef2b32558f618b7643b93b2a8e13c7f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/arcane-missiles",
+          "bytes": 45882,
+          "visuals": 1,
+          "sha256": "5af37f0be46a8366c5e137b2556d8a1dd699266f60042b129e046aa37046ef99",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/arcane-orb",
+          "bytes": 37581,
+          "visuals": 1,
+          "sha256": "30e35405fd957518d33d6bc7361c415adea9d045fe5d8acf79c5281c8fd851c6",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/blink-in",
+          "bytes": 47250,
+          "visuals": 1,
+          "sha256": "c166ff27be8cbfb4d5ec7287b05a3bde587835804bd78c8d11528786c80004a5",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/blink-out",
+          "bytes": 46857,
+          "visuals": 1,
+          "sha256": "7f36e5e090eb035265e6f9fa9d3821f362080d84553fbddb6d8026f8d5b4c0b5",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/magic-circle-cast",
+          "bytes": 59515,
+          "visuals": 1,
+          "sha256": "65b8b3e3ee007d9d25370b78f68c0ab3173e867dee2fc5e2cbc6009d8e4c612a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/mana-burst",
+          "bytes": 47518,
+          "visuals": 1,
+          "sha256": "f63491ee1aafa68a408d8336f61ec8168d50f00cbc8fc51eb3ba4cda533e6be0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/portal",
+          "bytes": 39833,
+          "visuals": 1,
+          "sha256": "f9cf75e37db19b5c0be075e275326c15ef6d47d107faa35bc2a612b8153619ef",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/rune-circle",
+          "bytes": 43276,
+          "visuals": 1,
+          "sha256": "7b17f3f2b274cf2e857fe59aa0913f024e77492faa09769a763f2e21e0b11115",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/spell-charge",
+          "bytes": 41906,
+          "visuals": 1,
+          "sha256": "351a0f07a566defa7527d7cad5a09ba4cd1c4fa46a742af9d8f82487ce319f8e",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/star-fall",
+          "bytes": 44926,
+          "visuals": 1,
+          "sha256": "2b1009a1f2e6d981b608da3535dc5a7f9a238409c61df4e5faac4a9b6efb3dcb",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "arcane/time-stop",
+          "bytes": 53047,
+          "visuals": 1,
+          "sha256": "ccf44ea690164fc94250b78969d1f451f53a32a0841dd4e105d4bada01536606",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/blessing",
+          "bytes": 42869,
+          "visuals": 1,
+          "sha256": "0c6faf474d56b2aea4506c041defc4b1eb3009a0c8b475435509b33d2b9dc7e4",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/divine-shield",
+          "bytes": 40838,
+          "visuals": 1,
+          "sha256": "b4427e171df20609945755bbf08047c4df42dd27ca836425c992dce166fbc4d0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/feather-burst",
+          "bytes": 48033,
+          "visuals": 1,
+          "sha256": "03c5c1da69544d1b3a905297c40d658e4f88d3a73ff76bb365da9bf1fa52aa74",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/halo",
+          "bytes": 34290,
+          "visuals": 1,
+          "sha256": "4581488357cf071c0305846831288f575134dd4b5a1cba550d7186f4ce3d2bde",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/heal-aoe",
+          "bytes": 50790,
+          "visuals": 1,
+          "sha256": "9bbbfd9f37ebab4b28ec7606c166c325471fdf5bc3b48fd53d77c9d911dd0ad6",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/heal",
+          "bytes": 52321,
+          "visuals": 1,
+          "sha256": "4aaf5671fe326fb85c6ffd626c0c21005e9d0323d4b7e11f50771ee372ba31c6",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/holy-pillar",
+          "bytes": 56254,
+          "visuals": 1,
+          "sha256": "07c0af1ac0970d63310b4e1832269afcdb486cb3a6526c7f40ac4f354dfabdae",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/resurrection",
+          "bytes": 80856,
+          "visuals": 1,
+          "sha256": "84e5da75c2afd579718d1819694326448dcfc3474b9f062c52c68e0e5ea59e16",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/smite",
+          "bytes": 55092,
+          "visuals": 1,
+          "sha256": "946b1288d51df4f784af30d9fc315303d820099dc069157d8b20c2a2c4cdeb59",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "holy/sunburst",
+          "bytes": 33961,
+          "visuals": 1,
+          "sha256": "bbb72142fed1b7714df0e6ebe644df2f15084f91d33e7841367a64a87566e358",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/coin-drop",
+          "bytes": 47835,
+          "visuals": 1,
+          "sha256": "36c618bfe205d8c49fea3820cb3c58245a64c6aea1afecdee077f7083da98b19",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/disintegrate",
+          "bytes": 51167,
+          "visuals": 1,
+          "sha256": "4869e69f3a0eef949fc0760a14efd05c9d79df22c652726ece32544846aa630d",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/dissolve-burn",
+          "bytes": 47996,
+          "visuals": 1,
+          "sha256": "a3bce3e3146fa220402ba598843ccefaf5e034ee1ff407634a74cb0adb4d7e5c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/egg-hatch",
+          "bytes": 69653,
+          "visuals": 1,
+          "sha256": "ff0230570813363a27efd0f7ad51f21aaf12195eee9c8fd76687f880376017c3",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/poof",
+          "bytes": 46882,
+          "visuals": 1,
+          "sha256": "dc0150bf4baa8f430c183d07b2efd13c105a7245816af44ea9055b4c3cb177af",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/respawn-beam",
+          "bytes": 52313,
+          "visuals": 1,
+          "sha256": "5faee2afd98f8d17ba72cb1f73eb0a0b38b32d9229bb89f68b2706ff49c05d9b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/shatter-death",
+          "bytes": 65007,
+          "visuals": 1,
+          "sha256": "2ebe52c32de6c6ad2cb4e334222af96d97d66f1749dfd83585959b874091485e",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/soul-rise",
+          "bytes": 47991,
+          "visuals": 1,
+          "sha256": "0cd960395d8914e927d7640d87c2e5c10ff787355263247784204178b10b5161",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/spawn-portal",
+          "bytes": 60908,
+          "visuals": 1,
+          "sha256": "7a5b175e88a76c9ce4163b0819d69cebba4173aedcaa4c168b1999ce41c97d7d",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "spawn/summon-rise",
+          "bytes": 69254,
+          "visuals": 1,
+          "sha256": "d843ba6c535de23b32c131cb76192e16e86fefe2aac86ad1c01099162a6b88a4",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/chest-open",
+          "bytes": 74922,
+          "visuals": 1,
+          "sha256": "72e3489e52a63282234fe58100879e3d1bcf56e91e00fd1d7bc2b00eec3c9d71",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/coin-spin",
+          "bytes": 34379,
+          "visuals": 1,
+          "sha256": "544daea40a7a8ffec15a9fced98cd57da7dc12e157fdc36b13c416f9253b0f1f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/collect-burst",
+          "bytes": 36846,
+          "visuals": 1,
+          "sha256": "48ebf14c0977996c737d09f4ac40804aed52fa5213a0b7e67ce040a537e6558b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/crystal-shard",
+          "bytes": 44141,
+          "visuals": 1,
+          "sha256": "27297c727f3882efb86eae4bf587dfb7aa3cc96eea2e274f8a297ba7d8a70f92",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/gem-spin",
+          "bytes": 39376,
+          "visuals": 1,
+          "sha256": "57825b3c7a8f6bba6bc0f6b8fb8943e43923c021ce1f399ea93bd625e776a9b5",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/heart-pickup",
+          "bytes": 36652,
+          "visuals": 1,
+          "sha256": "c0227e89ed60b09c05872c7de146d5e96fbead55ffd971f7ba5be303826d148f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/key-glint",
+          "bytes": 35530,
+          "visuals": 1,
+          "sha256": "6220dd32af393f080fce13d8a2edc6c9ba37cc2ea0dffb7d8700d15550725bc8",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/loot-beam",
+          "bytes": 39966,
+          "visuals": 1,
+          "sha256": "41226eb21dc198057ff89322c240d1fcabfdc098ffa47f4489c24b2b39517c72",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/potion",
+          "bytes": 37137,
+          "visuals": 1,
+          "sha256": "9feaad6c73ac36c3392ef28f13a2b9a7f6c383a7984c925cc06361da37cdbe1c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/power-star",
+          "bytes": 36492,
+          "visuals": 1,
+          "sha256": "35a1660da536ff4fa7618fb66b8e3f2144e4c989cf027fba7f1d2da8a201b4f9",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "pickups/xp-orb",
+          "bytes": 33631,
+          "visuals": 1,
+          "sha256": "7125956a30680112264b3ed2ac9ec0ff67dd1243a785bf271e2083c6045fd97f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/bleeding",
+          "bytes": 38929,
+          "visuals": 1,
+          "sha256": "2556787067a0e12154021ef6b2a3eba0240ed068e620716eb093682143fe9ab6",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/burning",
+          "bytes": 50027,
+          "visuals": 1,
+          "sha256": "991beb6fa1b71156dfba2b69e08c9ff09ff27a99c48d2574797f69c9693bc0df",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/charmed",
+          "bytes": 54197,
+          "visuals": 1,
+          "sha256": "db1156b1be79a0672ef61215b89f1bb39399d140cdad0b383f1fbcdb890bee00",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/confused",
+          "bytes": 53664,
+          "visuals": 1,
+          "sha256": "3186680c837e3d508e4b04388c964b13f934e9dfc6ed1da3088a09617bf2f11a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/cursed",
+          "bytes": 55705,
+          "visuals": 1,
+          "sha256": "5caaddb761c9b0c8a40a46a67eecf92e953b971bbbf051d61bad48ca4b14eea2",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/frozen",
+          "bytes": 60863,
+          "visuals": 1,
+          "sha256": "6c4861216779c29a688839da34d6f2b7331f4def88f2da07ff60acaf77491b21",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/haste",
+          "bytes": 38799,
+          "visuals": 1,
+          "sha256": "cf91f6f89768c0827efda87a047cf744e20fbe48b91c0cf1bee0efb5f05c7ab0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/petrified",
+          "bytes": 54168,
+          "visuals": 1,
+          "sha256": "16e982e55170d48f46f9f70a25862fb322f5c8216b9b22991ef39e1da99b815f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/poisoned",
+          "bytes": 56305,
+          "visuals": 1,
+          "sha256": "2a926080062b448f81aae8b3b5d1d18c4aedcc0e2437932cb77b11a1cf8725e7",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/rage",
+          "bytes": 59785,
+          "visuals": 1,
+          "sha256": "0363f462e2416075aacf62f6de5446f3ff160998563812d48939194dd5d90d1f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/sleep",
+          "bytes": 56654,
+          "visuals": 1,
+          "sha256": "b02fc18762c9f92a5a45a2ca16547dc3538dde8ecde122b06139bb39388cd63b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/slowed",
+          "bytes": 40617,
+          "visuals": 1,
+          "sha256": "b74ba887de630cd102696d7f2432160ed0b17a45a16375a7263250321ce6e68f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "status/stunned",
+          "bytes": 40658,
+          "visuals": 1,
+          "sha256": "12ec22d0acb8b902b0553c8a3d3ed3c137491ef639383ada284c1099efe1f289",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/claw-swipe",
+          "bytes": 45119,
+          "visuals": 1,
+          "sha256": "0e7a6e1eea2990176f4a4583cfa909cdae07e0a33e2d82ac44ff273c786aad2a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/dagger-flurry",
+          "bytes": 46739,
+          "visuals": 1,
+          "sha256": "243bcf0af210edd90b56b9f3a4dd28510cb72dda506f22aa5d3a0c3c0ce4acce",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/double-slash",
+          "bytes": 47273,
+          "visuals": 1,
+          "sha256": "1f0efa337313264680714df6870d8f8c1220d24c2e39fbadd51507be35c34f16",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/hammer-smash",
+          "bytes": 53248,
+          "visuals": 1,
+          "sha256": "f5ecc2750457184fe98a511f36fc660488a3eac92d276e5a472171c18439bf1c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/heavy-cleave",
+          "bytes": 53911,
+          "visuals": 1,
+          "sha256": "4db49409ae35390802aa32f076070513283dd192c4ce3e597070d4817045b46d",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/scythe-reap",
+          "bytes": 44236,
+          "visuals": 1,
+          "sha256": "a61f8c3b6d57d04b6e03e2fa4e99c54a994b10b18d11c01a1c31db977109d4dd",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/spear-sweep",
+          "bytes": 44242,
+          "visuals": 1,
+          "sha256": "9cd94fdd15721bcfb6a7597cdd51e85c5212cf9fbc246add3d9b2a6d1427631a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/spin-slash",
+          "bytes": 45105,
+          "visuals": 1,
+          "sha256": "1270706c5f846256a6f608e8ba4231c9d8b794441eb5d912297e285533e5cb1f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/sword-slash",
+          "bytes": 40445,
+          "visuals": 1,
+          "sha256": "19d93e908442a3300164997295359f0efff53772b9f067b9ff1179f6d78085d0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/thrust",
+          "bytes": 42043,
+          "visuals": 1,
+          "sha256": "42337813ca87847e654f61e7f821fc3390d9af9b3c06420325e03eb32d1c9992",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/uppercut",
+          "bytes": 46203,
+          "visuals": 1,
+          "sha256": "58b164a0e870fb9a046d0f9ed93d5c32584b34f13bf410b24c92d75ea324211c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "melee/whip-crack",
+          "bytes": 42277,
+          "visuals": 1,
+          "sha256": "4b8766a821d0286faaccbc05ad755bb1e8a7b748140829ea49de94b9d3f8c147",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/bubbles",
+          "bytes": 33751,
+          "visuals": 1,
+          "sha256": "3364c45ff226833761b86156246d4ed54fdbde9bc57016ae01c88892aeed441e",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/drip",
+          "bytes": 35012,
+          "visuals": 1,
+          "sha256": "d76ff9a3ebb1eedc8926e79438a1eec9ee229413cc28efd2b20a67e0832a9dde",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/fountain",
+          "bytes": 39098,
+          "visuals": 1,
+          "sha256": "e9522604e21afce2b82edebd515b3816628725c184ee1cef2fbc1c6fbb5bfa70",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/geyser",
+          "bytes": 64078,
+          "visuals": 1,
+          "sha256": "77538780fb762266f45cb5f2a7ad6ae21538da48fc572975049db96cf186bcdb",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/rain-splash",
+          "bytes": 36787,
+          "visuals": 1,
+          "sha256": "f629ce6b6ed34c9f024ca97363e48b9a6d6ca7b81ee525745d853c34ce2fb6f1",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/ripples",
+          "bytes": 31427,
+          "visuals": 1,
+          "sha256": "2da5097fdde91a6cc50d068965b67a3ad03b505921fddedf6eb4323d534b2a60",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/splash",
+          "bytes": 63687,
+          "visuals": 1,
+          "sha256": "ed7002a36673801cd3c5cbb1b320c0e896e1a0a57137ca89f6d56b83272b57ee",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/water-jet",
+          "bytes": 32476,
+          "visuals": 1,
+          "sha256": "6beba5c40802e5698810624c678f8ba77692b15f3581d989c7cc2cfe0f433c93",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/water-orb",
+          "bytes": 35048,
+          "visuals": 1,
+          "sha256": "72638e660ee04664dedfbfe9cddf1451223fb04ac0ec84d26c2014b6dca55f1b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/waterfall",
+          "bytes": 51026,
+          "visuals": 1,
+          "sha256": "a6e3d87367a0c800d3a7cbda88e7ac256409e56a86059c8ff08ca30040a66640",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/wave-crash",
+          "bytes": 56451,
+          "visuals": 1,
+          "sha256": "60ce2b979b09181d85afb65c3c024137c70506b70eeec8ee82557b826629f453",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "water/whirlpool",
+          "bytes": 31199,
+          "visuals": 1,
+          "sha256": "07c7f14b513b68a6e690d108a9a6e9f30d50b6cb28ab4992b3a717ebc35cd9e3",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/blinds",
+          "bytes": 35234,
+          "visuals": 1,
+          "sha256": "a95fb431058c862fd13b42738f96494eb42b09305101df52226b95d3077fd52c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/burn-away",
+          "bytes": 50222,
+          "visuals": 1,
+          "sha256": "eadd3ba2d0140fd0086093ddc1da54ac4b4496204423864a8762990c0d75ec2f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/crt-off",
+          "bytes": 30935,
+          "visuals": 1,
+          "sha256": "13b925c41ae2478bd5c304b3f50da7dac9ca62404b40b1358486cf3d44734787",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/diamond-wipe",
+          "bytes": 32257,
+          "visuals": 1,
+          "sha256": "e47cf912cb3f3c99adce0e80923e909cac2e778568ef373eaf43a0269f1f0903",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/glitch-wipe",
+          "bytes": 32926,
+          "visuals": 1,
+          "sha256": "a5c8510c7de31f5a2d469064973be68ee6ce87f74cf9be5173595b33423e0e13",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/iris",
+          "bytes": 42032,
+          "visuals": 1,
+          "sha256": "46f512055e71174a21166138ae6fcffc30f7f28a4eb9adb39bb1e5092e8208de",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/pixel-dissolve",
+          "bytes": 35684,
+          "visuals": 1,
+          "sha256": "12675d01349526c37cc52d603ffd73490269f3e21fb79efb765c95fa859b3052",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/shatter-wipe",
+          "bytes": 56056,
+          "visuals": 1,
+          "sha256": "d66467c2cdc22d1bbfa4d87737e32ff346eb83a5fdb969aa999550e828d76f7c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/slash-wipe",
+          "bytes": 46263,
+          "visuals": 1,
+          "sha256": "7b515c7319503b76f03d7b947d67e034684fb86ea816e56f040ee88c1d34e109",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "transitions/star-iris",
+          "bytes": 41737,
+          "visuals": 1,
+          "sha256": "838ebc482074c76521f664e4c8f256cc222ced9ecb4469085bf863211421235f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/campfire",
+          "bytes": 40055,
+          "visuals": 1,
+          "sha256": "4e1c18fe9894db6ec24955fc865441d5fbe5a2536f6eff2c68feb2da180f0f6e",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/torch",
+          "bytes": 36861,
+          "visuals": 1,
+          "sha256": "bbbc4ade0855fef2c40685654a629bddf82ddb41075b4d447c1a6fe3e6bdbd4e",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/candle",
+          "bytes": 33252,
+          "visuals": 1,
+          "sha256": "33a74e74c5bbfdc126c074352fe6519b378c9faab437e245c9ade2497a08b399",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/brazier",
+          "bytes": 39394,
+          "visuals": 1,
+          "sha256": "198a84fd980316f33e8eec0bf66d5b1f37aec1a2361d687c076d7916b7caee83",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/spirit-flame",
+          "bytes": 30296,
+          "visuals": 1,
+          "sha256": "7dc22c07afd77923e1b269f9942e664f088f268024165c254d814db1740cceb2",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/fireball",
+          "bytes": 36815,
+          "visuals": 1,
+          "sha256": "ca9a80ac90ac02bf44aabbc55b97a5b9d325f6fdb15bfca14cc023c34b22af97",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/fire-breath",
+          "bytes": 35622,
+          "visuals": 1,
+          "sha256": "65638aceb64a01bb4109d3c34ffb8bceb888b2526e6ecf395ee2482a1304bc65",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/flamethrower",
+          "bytes": 36686,
+          "visuals": 1,
+          "sha256": "06affd81190595014efc73c5828863b711e597a3a48104b35cae9c831a33cb13",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/fire-tornado",
+          "bytes": 33591,
+          "visuals": 1,
+          "sha256": "dc78d06c7457f4459bb5da521d5d4f29af525d6bf14e5e1832ed18f3e690b259",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/fire-ring",
+          "bytes": 72258,
+          "visuals": 1,
+          "sha256": "164913b9fec6c944138c165cbcd7e718150a2302043dcadf600029381c241aa0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/flame-pillar",
+          "bytes": 45189,
+          "visuals": 1,
+          "sha256": "eaca962c80dc51cb8914654cdf724e382c5c11d11c8426e8b51d5831afdebb7c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "fire/meteor",
+          "bytes": 45861,
+          "visuals": 1,
+          "sha256": "41df8e8b8bc41b37c81249888e492727088227a3947052254bea364ecacff00a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/freeze",
+          "bytes": 65000,
+          "visuals": 1,
+          "sha256": "e13415bc99856ad5cb1db18074f0eb4551b6e1a262890d0de2edb3472792f12f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/frost-nova",
+          "bytes": 46048,
+          "visuals": 1,
+          "sha256": "fdd1adebfceca78b6e1e311c7c1b7791fb2d44996022144fc29167af19a20068",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/ice-spikes",
+          "bytes": 53309,
+          "visuals": 1,
+          "sha256": "f405d1a2977db18e7890c046986b1891334a3ccc1746433fddca9d08b841d272",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/ice-shatter",
+          "bytes": 55321,
+          "visuals": 1,
+          "sha256": "2cb09e5366eca1e32b91ff87ccfa142aba6a01811e50f2582b879fcff26eaf65",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/icicle-fall",
+          "bytes": 52097,
+          "visuals": 1,
+          "sha256": "426f7fae2ead694178eeffc17eb9f1c840a6fd0a6a61c982e0f5043f42effe6d",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/snowflake-burst",
+          "bytes": 41303,
+          "visuals": 1,
+          "sha256": "199f6e416d2dd10984f114168a5a4ec6afef62a853dadf43544ae0c31e28b1a9",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/ice-crystal",
+          "bytes": 34042,
+          "visuals": 1,
+          "sha256": "f6ea40bd4ea6237da02e4a928037117c8f5c99f976f2130852d2b6add3b6e28c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/ice-lance",
+          "bytes": 32906,
+          "visuals": 1,
+          "sha256": "e88ec78af7f3b5d9cbf855abd8563f2a5842cd01fe12a75cb150034d47569213",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/frost-breath",
+          "bytes": 35133,
+          "visuals": 1,
+          "sha256": "9b15ea8c08bf1bb5bc8383cb117bc2a3c3a204c8c3fbbe6387c6b4e30267a63a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ice/blizzard-vortex",
+          "bytes": 32138,
+          "visuals": 1,
+          "sha256": "cf63ae4a453c22b724aa0980f922e56d836c18935207a678c7165dcc160afb52",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/ball-lightning",
+          "bytes": 34990,
+          "visuals": 1,
+          "sha256": "29c76f06b2cb436794e5d2ecec57ca23e0c706eb8d2d1f1473fb71071f864a00",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/chain-lightning",
+          "bytes": 46784,
+          "visuals": 1,
+          "sha256": "64df46f66ad459f0699104c91bfdf72fe6471ed28535973bc07278cb1ea01ad0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/charge-up",
+          "bytes": 48666,
+          "visuals": 1,
+          "sha256": "44cf8ca1f65b319e6db9bf6d5c5c1caf3074186553db18d1bb5d466b387963cc",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/electrified",
+          "bytes": 36378,
+          "visuals": 1,
+          "sha256": "16f2bbfc71ee77c416706bc03bb2a4717b97f32c125e599754823a53a633b4d5",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/lightning-strike",
+          "bytes": 50847,
+          "visuals": 1,
+          "sha256": "6467e2b6f2ecd645ca8f2bb9b462fd90d2a16c26d4af40a55d9ae3f42dd6843f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/plasma-ball",
+          "bytes": 33421,
+          "visuals": 1,
+          "sha256": "eca0c8653aba088101305d66519c20c137154b9a64c19d9ccfe53123775a1eac",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/spark-arc",
+          "bytes": 37796,
+          "visuals": 1,
+          "sha256": "2afca63b052fd962bedc0a6d169f3bee6f55f039b700bd0d9930db1473a70951",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/storm-cloud",
+          "bytes": 40780,
+          "visuals": 1,
+          "sha256": "da4c1b28d8b88bbfbc366542874740fc603662d1aecc38e5975e202c52138990",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/tesla-coil",
+          "bytes": 42413,
+          "visuals": 1,
+          "sha256": "e49554484c1ddb227cbc82f22691be2326d1223f68664700a7b738259c20f5c6",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/thunderclap",
+          "bytes": 48946,
+          "visuals": 1,
+          "sha256": "924b894fc3714163898313ad5b88eb76661cc50a1be54a28e7ce93239f165700",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "lightning/zap-hit",
+          "bytes": 43793,
+          "visuals": 1,
+          "sha256": "8f49a7452db3585ebad700f60399a6428c6c3e560b0af62b49583f756768e8bc",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/black-hole",
+          "bytes": 33706,
+          "visuals": 1,
+          "sha256": "2415ef27df7dc388a52f8cf59a1ecde479239f194b178ba52584cdbfe019385f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/curse",
+          "bytes": 56630,
+          "visuals": 1,
+          "sha256": "267752e35fc0a5f7417d19c7e3d77cab675fd749d75a2f1b77e026e8fc6d5463",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/dark-explosion",
+          "bytes": 57220,
+          "visuals": 1,
+          "sha256": "d402bccdf7a1be281d226170b7b5fa6d9e1ae6d0f2daf9e33f80f0c5948f4f1a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/eclipse",
+          "bytes": 30703,
+          "visuals": 1,
+          "sha256": "4b71d3c5250cbd5f91983f823094bbb093dd8b3080b12dccfd01f61affd2b9a0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/grasping-hands",
+          "bytes": 49823,
+          "visuals": 1,
+          "sha256": "e8625437697592b8a1116cbceb1f55fa4d2c42c293fc1746277147dddf87b802",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/hex-sigil",
+          "bytes": 47190,
+          "visuals": 1,
+          "sha256": "12fc34590ac0cd00adcdb787cb5666d0b2969c163de6357e927ab99269160ad7",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/life-steal",
+          "bytes": 43890,
+          "visuals": 1,
+          "sha256": "5cfb33f509ea034e369866d4abb680597cb61f2fde175a9426672400deb94f65",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/necro-skulls",
+          "bytes": 32715,
+          "visuals": 1,
+          "sha256": "1b0a626c65eac4f4b7b3db9a6f210a17d79c8b6bb65f8dc8332833a56634e676",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/shadow-flames",
+          "bytes": 31693,
+          "visuals": 1,
+          "sha256": "dd76c497530acab811036d3a3e6cdb142413d0b675c751e3d743a675869c2974",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/shadow-tendrils",
+          "bytes": 49366,
+          "visuals": 1,
+          "sha256": "41fc90234a1eb69411094c026fab5f12a662e2d17e6d71ccb6e0fb725b322a75",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/soul-drain",
+          "bytes": 32665,
+          "visuals": 1,
+          "sha256": "6cd1014164603fbcc9c3b49cff54fb5d8e4586d7ed1a995a3090ffa0b8ee6733",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "shadow/void-orb",
+          "bytes": 35414,
+          "visuals": 1,
+          "sha256": "40dde388e82a08ba8ef581e487f6d0f8595194c827a5becf8a6b4e42e281451a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/barrel-explosion",
+          "bytes": 49598,
+          "visuals": 1,
+          "sha256": "3916e666784af6c1cfbc49a3393cbbf4b5163c3d4e06a7c20ded17e6c7d961a0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/big-explosion",
+          "bytes": 61842,
+          "visuals": 1,
+          "sha256": "54ec16a8992241e60c52027ee2117bdb3e314eb8d28d799dd41ae14cc134ee6c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/cartoon-pow",
+          "bytes": 46906,
+          "visuals": 1,
+          "sha256": "c14634cbea627f423e0f5a3ed0d8e7a4e9052922840b1f7bc007048c4a9891de",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/dirt-explosion",
+          "bytes": 44803,
+          "visuals": 1,
+          "sha256": "489389621372f4c1810c9151cf210a586213515998d1440654531e48dda4b5c1",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/firework-burst",
+          "bytes": 40625,
+          "visuals": 1,
+          "sha256": "fb6611100498967de848b7a0df2120152a18a691ef53f14ec932e8e78ed6cb2b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/firework-rocket",
+          "bytes": 42348,
+          "visuals": 1,
+          "sha256": "553536f0c9c5afd9807b2798e92af9cf6a34f81be6998fa57ffb67aa49937c0f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/grenade",
+          "bytes": 47925,
+          "visuals": 1,
+          "sha256": "d40c698f55f2e60c7b6a0bfb8e4fcf1a7a687be0a9edf8a14a1991609639e287",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/implosion",
+          "bytes": 40526,
+          "visuals": 1,
+          "sha256": "595ce1f12e59818cdbe2b5af398a1a64014be10303bc33a88e059485c76b8b8a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/nuke",
+          "bytes": 55038,
+          "visuals": 1,
+          "sha256": "949a458153c2b4db48e0fc02ae4fe70c2a2f527ba40efc213c473946d4b2ee35",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/plasma-explosion",
+          "bytes": 42784,
+          "visuals": 1,
+          "sha256": "f92e819120fce2b9937bfbfcfc637e5f4d7877021491cf78dd420db8f7012d82",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/small-explosion",
+          "bytes": 45846,
+          "visuals": 1,
+          "sha256": "29f7a5aea73a7a725cdc2644956896b12adeb945052fb3d49f32851d167cc0e0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "explosions/smoke-bomb",
+          "bytes": 45850,
+          "visuals": 1,
+          "sha256": "6d515bf82b24457a6429a9724fb9ed2b3f81e806452bb043780fd873bace834f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "actors/ice-caster",
+          "bytes": 25003,
+          "visuals": 1,
+          "sha256": "88c3edd5b1dbb6f88c54572705dac467509d45732d5ef194431c43b4e7811abb",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "actors/training-dummy",
+          "bytes": 26526,
+          "visuals": 1,
+          "sha256": "25fcf168c78696a9bf787b1e45587575f048a58a6120501e7f62e460d05b0adc",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/rain",
+          "bytes": 36599,
+          "visuals": 1,
+          "sha256": "007ae6d99eaf406400d1cbdacd123977ac7f1be5e8a7f3949c3044b6fa0030fa",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/snow",
+          "bytes": 28538,
+          "visuals": 1,
+          "sha256": "f2c4fb91ebc4e2e3b8108b7d568422923317fc49ac506a8a646bccc1ea87ad57",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/blizzard",
+          "bytes": 34348,
+          "visuals": 1,
+          "sha256": "6fe4cd81080e5d3dc054f357bca4d0dab2d7fcdcfb9f3b235e2b34b4d8dc512d",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/storm",
+          "bytes": 47653,
+          "visuals": 1,
+          "sha256": "44e46918784229ab45e173c8feb953c7a135fbbce2bf3027e44951ff5e52be2e",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/fog",
+          "bytes": 32821,
+          "visuals": 1,
+          "sha256": "00da614127f64bd15847320f18140a976f54009105fb863aeac71fb60b0b68ca",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/clouds",
+          "bytes": 28129,
+          "visuals": 1,
+          "sha256": "3fe25097ff7f5156d46cf26339755cbaca5b057982517b78721e4c61047e9c2b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/aurora",
+          "bytes": 36945,
+          "visuals": 1,
+          "sha256": "0cefdac106943e1c99fd7c6456b9eeb70bace4a10495a1f7ca078af0892e22e4",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/shooting-stars",
+          "bytes": 29558,
+          "visuals": 1,
+          "sha256": "30e1f8800dceb63287b936568cc168333764e105d30cb5b580fb109d58ae3426",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/god-rays",
+          "bytes": 27763,
+          "visuals": 1,
+          "sha256": "3a4f77786eb29c120e9801d500a2450b1294427a749084fa043d1545b7c7022f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/fireflies",
+          "bytes": 29772,
+          "visuals": 1,
+          "sha256": "78c91853e54d825aa6968a2bb1b6946ad71349a4acec8cbf1ecce89a49c2e0dc",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/cherry-blossoms",
+          "bytes": 27740,
+          "visuals": 1,
+          "sha256": "20b1a117cd7c998b56b5eacf4a069f7f201011cf3b91b8ca4ad6e42e6b5313ba",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "weather/falling-leaves",
+          "bytes": 28564,
+          "visuals": 1,
+          "sha256": "8691780443704370915d7e24375806767dc5d676d17d809e449433d2b37a77c3",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/achievement",
+          "bytes": 93242,
+          "visuals": 1,
+          "sha256": "c69fb200b716cd317746624844275d6a0f9772c328116fe446f5eaceb04562e2",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/coin-collect",
+          "bytes": 99730,
+          "visuals": 1,
+          "sha256": "a8ce2b5cd4cfde142e3f85c153282619e4da1d035dcabab023c7499ba709e7b6",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/combo-counter",
+          "bytes": 97276,
+          "visuals": 1,
+          "sha256": "e16cc6640123085bbf8fed1255bd7a373d350179a5c3e68f2935d4ace344c43f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/confetti",
+          "bytes": 46980,
+          "visuals": 1,
+          "sha256": "65fff4d53bc0083c98657a0e6df2a43a6046997bb1226d321d3ee0c055ceb73a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/countdown",
+          "bytes": 100572,
+          "visuals": 1,
+          "sha256": "1a45c52948dd252f8767f606842de970924c9a1def125bd4878a2fd7f4cee258",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/crit-number",
+          "bytes": 100589,
+          "visuals": 1,
+          "sha256": "63f54fad1fe52deefc96413259b115674fb872270116b9a94a5f772799ece4c8",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/damage-number",
+          "bytes": 88886,
+          "visuals": 1,
+          "sha256": "8caf41bcc2cbc9a5efd9eb1559133cf0ea2be55bf2e363792bae9da64255d033",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/exclamation",
+          "bytes": 43889,
+          "visuals": 1,
+          "sha256": "a2e6a1ab34de6ce1788b52fbc2fb2cebbc7450893c8d33114d068140bdc865ce",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/health-bar-hit",
+          "bytes": 50026,
+          "visuals": 1,
+          "sha256": "452a87cfd2195a4fac4102ce74b3a246349e1761b9bdfb5994309f10eef51223",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/heart-lost",
+          "bytes": 50860,
+          "visuals": 1,
+          "sha256": "fbb778f327eb5a8dfcf8b59d5d259b5fdf80cb6fd76b6d9456c41de0897c18d5",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/level-up",
+          "bytes": 107482,
+          "visuals": 1,
+          "sha256": "4800ee1fe8e973416cc95cd3c4071eec6a556b0e8d587437eb3c9ce6fe939b33",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "ui/quest-complete",
+          "bytes": 95921,
+          "visuals": 1,
+          "sha256": "24c530503aa50f54cc9df82fe7d5f2b5e20b7eaaba7f2fb71fc6efa3b5ef130f",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/arrow-shot",
+          "bytes": 48942,
+          "visuals": 1,
+          "sha256": "42b45e75abd184433976e65331f53e8a8889da891c7f5b165ba97d3203d13ab4",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/dash-strike",
+          "bytes": 60396,
+          "visuals": 1,
+          "sha256": "396e00c3a05e8345649e9b2f45a6bd2e79ccd8be25f5ee0ba4e67a89a6266536",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/earth-stomp",
+          "bytes": 64926,
+          "visuals": 1,
+          "sha256": "c25c1ceb87131699138e4c6c183faf7108ceacf43448c521fd33e5bea70b8d39",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/fireball-throw",
+          "bytes": 73063,
+          "visuals": 1,
+          "sha256": "8743e9f4d43dfb3ac9beba46bba0d8993e42f8fc7d77970a26822195ac0fee85",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/ground-pound",
+          "bytes": 58278,
+          "visuals": 1,
+          "sha256": "4b1ba77d142c6be2d2977478b52415523b0c865d633a292a4c6547bef5c279ba",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/holy-smite",
+          "bytes": 55923,
+          "visuals": 1,
+          "sha256": "e189029efddd0757b038ba470e72ff4e7ec585da53bab688cf4ac1f9204fd928",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/ice-lance-throw",
+          "bytes": 65289,
+          "visuals": 1,
+          "sha256": "dcb4a2b1699f498a0858362078c3ce595b7a9227f3c243d82e0c71d10a9b134d",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/lightning-call",
+          "bytes": 54828,
+          "visuals": 1,
+          "sha256": "c20d8d4d68d53787ee216da211a3575f915816552f3aa197814caffb470aafdf",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/meteor-call",
+          "bytes": 78847,
+          "visuals": 1,
+          "sha256": "2490a49c279818e90dbaf2a39dea6867148ae8922e0675acec0cbf99a0ba8447",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/pistol-shots",
+          "bytes": 111993,
+          "visuals": 1,
+          "sha256": "7433c9da2b050b33e1e1030adc2d2251fe6be96a5e8486442ba51442c13c52c8",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/rocket-launcher",
+          "bytes": 88516,
+          "visuals": 1,
+          "sha256": "5002f36ae8d12137baae6a0517f8fa10c76562bf173bb32c3ce649bd462bf103",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "moves/sword-combo",
+          "bytes": 72821,
+          "visuals": 1,
+          "sha256": "4ed74bc3ce5650d32c49c3041f20e83f1bb35c0d2251fb203587acbeb7f909d1",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/emp-blast",
+          "bytes": 51650,
+          "visuals": 1,
+          "sha256": "73aea34e411d16aadb06250c3c59b888729259fd300660762a7031e49c6e6489",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/energy-core",
+          "bytes": 59120,
+          "visuals": 1,
+          "sha256": "88229a0798fc35231674e902401b3a8efe81cf5640a2b888618c8667e10b0301",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/force-field",
+          "bytes": 62303,
+          "visuals": 1,
+          "sha256": "3b1e41555939c136b884d9bb578f8d03d2449772707658cea4672362eb3b8a11",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/glitch",
+          "bytes": 36909,
+          "visuals": 1,
+          "sha256": "7c789abcaf744cb0517bd2f7de9e9f83928c68d4b656adb37ab80051cfd32530",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/hologram",
+          "bytes": 43963,
+          "visuals": 1,
+          "sha256": "a4495ade626b214ab5a72616cc5e045a89b4e411b55669965a82d76776826f70",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/jetpack",
+          "bytes": 51462,
+          "visuals": 1,
+          "sha256": "307871e27e1586d00928ddc4225d83b2ce851518e6334aa819869c36d0dfbe39",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/laser-grid",
+          "bytes": 53702,
+          "visuals": 1,
+          "sha256": "e1afb65e765579eddcfca485167c6fa1cbc5ae15b16308704a35be212bacc465",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/scanner",
+          "bytes": 71937,
+          "visuals": 1,
+          "sha256": "cbf8ea40a29516cbc8297ccaba88a9c2aa01265191d6ef6baee3ee06a766f42a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/teleporter-pad",
+          "bytes": 51213,
+          "visuals": 1,
+          "sha256": "f5fe9816fa1ea8b13017e0c4a7597e0400e0463e33f0c6c0b69928d8da17adc3",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/tractor-beam",
+          "bytes": 59618,
+          "visuals": 1,
+          "sha256": "fb508aee1f85f8cdbb78ffd7c99df2c56530aa323723393e38523484459160a9",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/warp-in",
+          "bytes": 55630,
+          "visuals": 1,
+          "sha256": "a962849259b4c50f4ae9aeb12fdf6aefa989f017f693d41dfad8a1ac1b3af7c6",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "scifi/warp-out",
+          "bytes": 47711,
+          "visuals": 1,
+          "sha256": "34e2d72ab53c3ab49635aeb397090197083c925241306a4eec0d593e85c75dcc",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/blunt-hit",
+          "bytes": 42237,
+          "visuals": 1,
+          "sha256": "f34fb40828ff2334fe0fac4d346fe2bca62fce472ccb8b3633e911a75e6027e8",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/bullet-impact",
+          "bytes": 45592,
+          "visuals": 1,
+          "sha256": "af6c5a7e5070954ff3d3f2135e9bc66b5c2f2f84089c2d8c6eb46a1ae1884d6c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/crit-hit",
+          "bytes": 53647,
+          "visuals": 1,
+          "sha256": "32a8b972b4e3c279eb14b4681531a1967af4d3ad708efc2f065404e4679717e2",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/ground-slam",
+          "bytes": 57883,
+          "visuals": 1,
+          "sha256": "9ffc8e1ea4587716b013cd428f0c237e285e18408fbe79552ff232c7b77dfd63",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/heavy-landing",
+          "bytes": 52526,
+          "visuals": 1,
+          "sha256": "8d7fa8abb292047b85fd2087028a9ef6bbbbcc7e580f23cec9de4378683e6bbc",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/hit-flash",
+          "bytes": 38081,
+          "visuals": 1,
+          "sha256": "527d6d1536c7174c1bd060588cb0e8d97e8c0241cdc4724293730ba77eb20539",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/hit-spark",
+          "bytes": 42237,
+          "visuals": 1,
+          "sha256": "73ca9302f980592f81d3850e1a260af3441aa250f46b059b9b93f7859e6d4831",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/impact-frame",
+          "bytes": 32709,
+          "visuals": 1,
+          "sha256": "65ee9f1d15e7ce7043bc76f21cadbb8d2774eef635608d2868a2c46a182910d0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/parry",
+          "bytes": 44034,
+          "visuals": 1,
+          "sha256": "33c553af4379716b12fddb2175305aaf913d45311a9c588ab5b95b2f89ddc109",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/ricochet",
+          "bytes": 44904,
+          "visuals": 1,
+          "sha256": "c33fddb4917c289d6fc8cfd3950660b6e50781da8b710a16acbc8e9b3951b5a3",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "impacts/shield-block",
+          "bytes": 45406,
+          "visuals": 1,
+          "sha256": "0284855569c111bcaf53067ee01f7588fc171c98f86f20a2d6dc1e6b0baabaac",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/arrow",
+          "bytes": 35759,
+          "visuals": 1,
+          "sha256": "a2bd267c96777f51a3809f24e2492474a880ca59c808638471f26989189f9b03",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/bullet-tracer",
+          "bytes": 39929,
+          "visuals": 1,
+          "sha256": "2bf427517c9f67df0a00b47caaaa47c4ff6eebd89e9e68185fdf9b59e64690b8",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/cannonball",
+          "bytes": 51841,
+          "visuals": 1,
+          "sha256": "7e68856087daef79cffb740c73d1ca50e6e454d4be323d35398ea45abc3d3054",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/energy-disc",
+          "bytes": 34974,
+          "visuals": 1,
+          "sha256": "f02da919e091569eea701c28c92e2021379e7fd78fd115e420b020ba7e70de7e",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/flare",
+          "bytes": 50138,
+          "visuals": 1,
+          "sha256": "a62bcfad085d9b03fad9f524d3931d5100576ec1980835e92087023c3237d61b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/homing-missile",
+          "bytes": 59379,
+          "visuals": 1,
+          "sha256": "1c60d9fedb2c46297ac1037d055b2991d54c809e79d20c34afac4eaecd6d7d17",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/laser-bolt",
+          "bytes": 33825,
+          "visuals": 1,
+          "sha256": "b9c14e661cbc2a7342ff13767f6269dc459b42974600ffa832d15dc672d0762b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/magic-missile",
+          "bytes": 45047,
+          "visuals": 1,
+          "sha256": "db369869d6003d95c69df82fd8a47b25d395874efa647d798ee99e2a68cf915d",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/muzzle-pistol",
+          "bytes": 51781,
+          "visuals": 1,
+          "sha256": "bff46ec8dba9c9a73734cab9b7c029f7abe262b2b8e60cd7ee9c128fd2643d5e",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/muzzle-shotgun",
+          "bytes": 51964,
+          "visuals": 1,
+          "sha256": "f6f26625ea9d0922f36dd4c73dcbd469df6036888141b79ca7dfe3dc8a2e6e8a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/muzzle-smg",
+          "bytes": 42902,
+          "visuals": 1,
+          "sha256": "e4987b597fc9fa4ef243701a0eef95b5253dd92ab76bfadad36cfa68fb449d59",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/plasma-shot",
+          "bytes": 36765,
+          "visuals": 1,
+          "sha256": "3873d945add95a176e70db295aa98fdbf6eacc2343a6b1c4f7924a9aa200166a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "projectiles/rocket",
+          "bytes": 54734,
+          "visuals": 1,
+          "sha256": "33b665d218978a06862b34b7a7e88c580448fae1fbe3816594b951fc554c09ea",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/acid-splash",
+          "bytes": 51420,
+          "visuals": 1,
+          "sha256": "b34cee35870118c6d0139294c0e02b94323c96a78e7fdda857475acb3c2d5f34",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/boulder",
+          "bytes": 52320,
+          "visuals": 1,
+          "sha256": "9d606e047808ed86cd49866861f5ebdf97a5ec0def1d081b9fdcc9efb572b0dc",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/earth-spike",
+          "bytes": 64674,
+          "visuals": 1,
+          "sha256": "e2fe282c0cf32a0def3de0db28b8bd2c822729fe002be3a98667f8be8bbd48cb",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/healing-bloom",
+          "bytes": 51842,
+          "visuals": 1,
+          "sha256": "3de743d5077a36f98032f875865c828e04e30eb39ff59851439b72202f058320",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/leaf-storm",
+          "bytes": 34977,
+          "visuals": 1,
+          "sha256": "4d7deee340ba04f402c1c19f7419df15af0aa3a20c79b147c8cec4e8d882b5a9",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/poison-cloud",
+          "bytes": 35518,
+          "visuals": 1,
+          "sha256": "6a30a7153980ae68cdb0c72775f8754f55665c174eb839f3cb4a09555e7231a3",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/quake",
+          "bytes": 51333,
+          "visuals": 1,
+          "sha256": "cc8dd3f2b5055ddad1eda4fddf23147c80ab30c012c46e78fb905599cebba046",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/root-snare",
+          "bytes": 52356,
+          "visuals": 1,
+          "sha256": "0cd63b363e3f4c06c167ab33ece12178351ed157bfe2847ccc10590933248cc5",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/spore-burst",
+          "bytes": 49065,
+          "visuals": 1,
+          "sha256": "111253ca6ca74c710c7104f50bfaf18cb2f1ba88b3ab087fc6339660c7dee6ac",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/thorns",
+          "bytes": 53615,
+          "visuals": 1,
+          "sha256": "37c766a664a41dd91ee84abbe35e296f33403b58560401d609f653a592312a6e",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/tornado",
+          "bytes": 44881,
+          "visuals": 1,
+          "sha256": "f6be5fb733c669a752325e411f1f347f0da97d8d272627af8139628f4db8e18c",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/toxic-puddle",
+          "bytes": 36685,
+          "visuals": 1,
+          "sha256": "14fae431475b3fc64be220c3d15f0ed70ebe148b3c9af0dacd3fdf2fc24cf99a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "nature/vine-whip",
+          "bytes": 56635,
+          "visuals": 1,
+          "sha256": "3b84f86418a1caac379df3cf1ccf52d5c51719d07c50adf7797f3c789f1e3375",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/bat",
+          "bytes": 41555,
+          "visuals": 1,
+          "sha256": "ea6bbc4fc1a1000ee4125a6bdbbfbac1b096333f4f91391a81196eafe3bddf40",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/bird",
+          "bytes": 40334,
+          "visuals": 1,
+          "sha256": "b6588c33013135ee700f8d5d23c08a8e4895c11002a22f9f7d6a55637c79fce4",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/butterfly",
+          "bytes": 39619,
+          "visuals": 1,
+          "sha256": "a0d33f97ca7d03023cec47cc9b458675a020d631a703ef4c9f8e9b06a70f78de",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/eyeball",
+          "bytes": 40095,
+          "visuals": 1,
+          "sha256": "def8f1e02889144c43d524790b0c9f47b2a8ba5eabf05a08f4cc8174baa3ca70",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/fish-school",
+          "bytes": 41527,
+          "visuals": 1,
+          "sha256": "99b0eb7f394e0bc22e83e0854e05e118a0e20470240ab79614779966a22e0376",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/flying-skull",
+          "bytes": 59033,
+          "visuals": 1,
+          "sha256": "46071206e80583ec1c2c3888f47d4fb13a5e733573d9c4e1f10e58a028f98f01",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/frog",
+          "bytes": 48390,
+          "visuals": 1,
+          "sha256": "0072463892b04580b180c9804e2c3ddac716122af1764a84184553c1a6145b1b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/ghost",
+          "bytes": 37738,
+          "visuals": 1,
+          "sha256": "40608e119b22a2d7b0157b642d9880c21b8684deb0ccc71a3c94a882659b5353",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/jellyfish",
+          "bytes": 44677,
+          "visuals": 1,
+          "sha256": "bd0f44b20a2e817b3ff5c1c58d6b10f0ed04ae60e3f1b16df5b074e32ea2fd2b",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/slime",
+          "bytes": 47605,
+          "visuals": 1,
+          "sha256": "920294f6d0b5bc548a42c65a308e5beccb505f04ecae0a88016271d4be86da3a",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/snake",
+          "bytes": 42541,
+          "visuals": 1,
+          "sha256": "49434509996a6dad4a72e3e2fadb2644795a1fb62219e164f444654c4b6410b0",
+          "packagedAssetEditable": true
+        },
+        {
+          "id": "critters/wisp",
+          "bytes": 43434,
+          "visuals": 1,
+          "sha256": "fc6852f45a2cc5a8cbc94601f6678f66105ae9d0cb6606bfb1b89030618f56c6",
+          "packagedAssetEditable": true
+        }
+      ]
+    },
+    {
+      "name": "external HYA is read-only and re-exports unchanged bytes",
+      "status": "passed",
+      "durationMs": 571,
+      "detail": {
+        "sha256": "f64a7d2ddb743403d876636138a24e3cf28e750a573535aecea0f3bdc8819f68"
+      }
+    },
+    {
+      "name": "playback, frame stepping, presentation controls and repeated switches",
+      "status": "passed",
+      "durationMs": 16356,
+      "detail": {
+        "switches": 44
+      }
+    },
+    {
+      "name": "desktop and mobile controls remain reachable",
+      "status": "passed",
+      "durationMs": 2386,
+      "detail": {
+        "height": 900,
+        "elements": [
+          {
+            "selector": "html",
+            "top": 0,
+            "bottom": 900,
+            "scrollTop": 0
+          },
+          {
+            "selector": "body",
+            "top": 0,
+            "bottom": 900,
+            "scrollTop": 0
+          },
+          {
+            "selector": ".app-shell",
+            "top": 72,
+            "bottom": 900,
+            "scrollTop": 0
+          },
+          {
+            "selector": ".sidebar",
+            "top": 72,
+            "bottom": 900,
+            "scrollTop": 0
+          },
+          {
+            "selector": ".workspace",
+            "top": 72,
+            "bottom": 900,
+            "scrollTop": 0
+          },
+          {
+            "selector": ".inspector",
+            "top": 72,
+            "bottom": 900,
+            "scrollTop": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "search, loop filters and all 22 categories expose pending migration honestly",
+      "status": "passed",
+      "durationMs": 3197,
+      "detail": {
+        "active": 246,
+        "pending": 0,
+        "categories": 22
+      }
+    },
+    {
+      "name": "all 85 new effects preserve every editable parameter through cold HYA and preset imports",
+      "status": "passed",
+      "durationMs": 510162,
+      "detail": [
+        {
+          "id": "ui/achievement",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "ribbon0",
+            "ribbon1",
+            "ribbon2",
+            "ribbon3",
+            "ribbon4",
+            "title",
+            "text",
+            "seed"
+          ],
+          "sha256": "5151b2624970e815b48c85c5894d77de245c215b2c717cd4739f5a587eeaff79",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/coin-collect",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "count",
+            "from",
+            "seed"
+          ],
+          "sha256": "e702a591bd4c4e247be8be5bae67fd0955d7dd8f9aee736de11bbbfbd03f7bf5",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/combo-counter",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "count",
+            "label",
+            "seed"
+          ],
+          "sha256": "737273bd1dbacfc026f3259956dd010de905b127dde750dc35edb1272bb0fe2c",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/confetti",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "seed"
+          ],
+          "sha256": "c2b007a51a9af49ca0d94008c1a7a920b2ddaef3e3c6441c13d6bbe00b9eb530",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/countdown",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "go0",
+            "go1",
+            "go2",
+            "go3",
+            "go4",
+            "go5",
+            "go6",
+            "go7",
+            "from",
+            "word",
+            "seed"
+          ],
+          "sha256": "08bb8691e72e8b6053d21aa05b7bad59c8aace0bdc0d2b9986b55658162f188b",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/crit-number",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "text",
+            "label",
+            "seed"
+          ],
+          "sha256": "08e9bf7558c23f535fa00e24659560919e1fdb3be580829fa6c480a1c7be31e1",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/damage-number",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "text",
+            "seed"
+          ],
+          "sha256": "9158e13c728f1fe753a3c4e3815bdc76b9de02d99c8950509e8ae93ec5ada0ee",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/exclamation",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "seed"
+          ],
+          "sha256": "7d6acbc704436e3d84a85595e566ded9c2598e7c9dcf94742242cf40290dcc99",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/health-bar-hit",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "from",
+            "to",
+            "seed"
+          ],
+          "sha256": "09a0885fa4f1dd37e23e49f8787d5a2f70e7ef3d0e68c2633b2114d046e22c4f",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/heart-lost",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "seed"
+          ],
+          "sha256": "1d2a0031e8e8defe47c4d141a6ec9bc2cfb265a7256a7b9943dac67f58454d1d",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/level-up",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "text",
+            "seed"
+          ],
+          "sha256": "2a8dda18b39cd2d3cd74eb44b775628b4d0abaa8c59619d97464a83f2bfc716a",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "ui/quest-complete",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "ribbon0",
+            "ribbon1",
+            "ribbon2",
+            "ribbon3",
+            "ribbon4",
+            "ribbon5",
+            "ribbon6",
+            "text",
+            "seed"
+          ],
+          "sha256": "96c9577384c9aeb98fcfab6020e469b20c7c7cb58a8b40e74b8be9b9fb143d59",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/arrow-shot",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "9708f23789efba9ddd49616bb944042ff7855026ca9df19958cccbed6b47a74a",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/dash-strike",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "1fe8f389e75e48d1feec57bcd7e08e80217b11bb634abe64f66207cf2438a426",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/earth-stomp",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "a9e930a46962fd2fee50f777702ded604c734ec8715a64be3878c5b1aa9a0268",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/fireball-throw",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "f67cbf76ba0046f3f23490816ef744de6c6b944a9aa910843e89ccf6d5df1ecc",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/ground-pound",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "296ec439488d3d8a573cc47e93667f0e0f9d2ee0eabcace631b76f3a21a22c46",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/holy-smite",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "51e1d2220e9267dc625ef766f17fb7463a30eb7750275b8728d4b152df47c166",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/ice-lance-throw",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "5590c03d32f7358d14c0ca3a99764f17fb3de8e9b777f1462562387c1c99945b",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/lightning-call",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "08da5bd2133f4c9a345e2e3ed2c597fd59f0576b52f447709c61e3291bff5164",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/meteor-call",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "4edce707695b140dd887a60fd9f8d4f8d921105a7d24a368a739e32dcbbbc360",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/pistol-shots",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "36ac87117e1cd7afd66993a5c12603cb0d27218d290a7d5d733cda748c23cb70",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/rocket-launcher",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "dc501487b5287f5b7b542814964ed8e58a08af8db785e5c7a33c59af48d29612",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "moves/sword-combo",
+          "parameters": [
+            "seed"
+          ],
+          "sha256": "a95a6b5fee2fcee276a6a7dae25b5648a162945e5b16ce8aece76ea98c9535a4",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/emp-blast",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "fringe",
+            "radius",
+            "seed"
+          ],
+          "sha256": "671abde3c23e14d345bf91afaa5260dc465895a1e19c65b1c268b22b02de87d1",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/energy-core",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "metal0",
+            "metal1",
+            "metal2",
+            "metal3",
+            "metal4",
+            "metal5",
+            "seed"
+          ],
+          "sha256": "9165967640f64c080f061af17b24010dd94d8d932b9d919774619a5ea6174866",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/force-field",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "sparks0",
+            "sparks1",
+            "sparks2",
+            "sparks3",
+            "radius",
+            "seed"
+          ],
+          "sha256": "f93d86bc7dea14a8e3597d193f85397f3dfada9fdafeb9f422f108c5997945f0",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/glitch",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "seed"
+          ],
+          "sha256": "b55a5d00a6157fe2a8b3da087a3188fb0f08db4e20acb302bf917815bedd47f1",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/hologram",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "metal0",
+            "metal1",
+            "metal2",
+            "metal3",
+            "metal4",
+            "metal5",
+            "split",
+            "seed"
+          ],
+          "sha256": "197f6ba0fff1378954bbb7846229fff3a670d95634ac9238ff25dbf38ccf25d3",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/jetpack",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "metal0",
+            "metal1",
+            "metal2",
+            "metal3",
+            "metal4",
+            "metal5",
+            "length",
+            "seed"
+          ],
+          "sha256": "5ad9e2cb20aac84cafca78cd5ebeab90223e2b332d37dad8461889d8c5029f2b",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/laser-grid",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "metal0",
+            "metal1",
+            "metal2",
+            "metal3",
+            "metal4",
+            "metal5",
+            "seed"
+          ],
+          "sha256": "bf744b41830a8dbc51d959321698c57758cb8381e38e990f4e0f2818dae70b09",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/scanner",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "seed"
+          ],
+          "sha256": "d105e33e016cd70c0aa3b2c59d36a23fe31a4e19a9a271fcfa482d9ab52a49db",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/teleporter-pad",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "metal0",
+            "metal1",
+            "metal2",
+            "metal3",
+            "metal4",
+            "metal5",
+            "seed"
+          ],
+          "sha256": "0963ee2ac91f0db019253bd066d42b1beae74c3db39d5cd3051e963aae5716f1",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/tractor-beam",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "hull0",
+            "hull1",
+            "hull2",
+            "hull3",
+            "hull4",
+            "hull5",
+            "stone0",
+            "stone1",
+            "stone2",
+            "stone3",
+            "stone4",
+            "seed"
+          ],
+          "sha256": "0f211c0007721d3501f564b190d0c788ccebb6611807b7f7219b5376fc9d283d",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/warp-in",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "width",
+            "seed"
+          ],
+          "sha256": "b4846f6142a03d4feaf2cdbb9f7499179ccea10b8d16cc7ec48162f3e23d0b2c",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "scifi/warp-out",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "seed"
+          ],
+          "sha256": "1b5465e954933d286aebdf645feb92d5519d310cad6a1befdf46705160bb5589",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/blunt-hit",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "warm",
+            "dust",
+            "clod",
+            "height",
+            "seed"
+          ],
+          "sha256": "56916e6f8f0c16f0c3c2dff0c35ea841ada41f47a12a7348dd2463f5487ee41e",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/bullet-impact",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "stone",
+            "height",
+            "seed"
+          ],
+          "sha256": "9ee323f33f02fbf08bd931cd67be28a63731a0c07487aac82fe19d61d34581b7",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/crit-hit",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "height",
+            "aim",
+            "seed"
+          ],
+          "sha256": "9bbbc7a35413167cb2ffbb1b3fd3bf20af5debd8cf74f18262782e94f2dd0d61",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/ground-slam",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "stone",
+            "reach",
+            "seed"
+          ],
+          "sha256": "f496e663081b1cb4f9be571b0c851971671ac4421efbe77f9cfe6d915c928dc2",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/heavy-landing",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "stone",
+            "seed"
+          ],
+          "sha256": "27a42191a691c71dd658b9ea9bb1da946c7a567a629e1b2fd8b4537bdd18441d",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/hit-flash",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "lines",
+            "side",
+            "seed"
+          ],
+          "sha256": "b40a11fbec796af1b07031c2001efcba9b39815a2d079e5fc4b4f9cdd8d51202",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/hit-spark",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "height",
+            "aim",
+            "seed"
+          ],
+          "sha256": "f94c0f77755ca1072683f26c7c0364ffbf6133408026c0f6014bd4957aba10db",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/impact-frame",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "lines",
+            "seed"
+          ],
+          "sha256": "2bec703f47bebda67d5b19861268a9ecc97906f75e05897a303dae3b1496ddf9",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/parry",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "height",
+            "seed"
+          ],
+          "sha256": "7f51b9182bd632d250e5549c5d0c32439976047e96a981e94e3ce5686ba88239",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/ricochet",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "stone",
+            "seed"
+          ],
+          "sha256": "805063678cef334a0b185a1ab4b4469026336dfea999dcc3ddddc92805c9f9b2",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "impacts/shield-block",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "sparks0",
+            "sparks1",
+            "sparks2",
+            "sparks3",
+            "seed"
+          ],
+          "sha256": "31daa22e3a7310df97dfe12db14d8539a320aed27d05b74c8ad82d9b60e64746",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/arrow",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "wood0",
+            "wood1",
+            "wood2",
+            "wood3",
+            "steel0",
+            "steel1",
+            "steel2",
+            "steel3",
+            "wind",
+            "seed"
+          ],
+          "sha256": "c698689f663fd5411d52dab102dd9f35c0301b42d844a57a7447a54c4b07b984",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/bullet-tracer",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "palette8",
+            "smoke0",
+            "smoke1",
+            "smoke2",
+            "smoke3",
+            "smoke4",
+            "length",
+            "speed",
+            "seed"
+          ],
+          "sha256": "c19c1b3d0625abdbb6cc65f90af5512b068c9121ae2d366cd296faee608b6618",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/cannonball",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "palette8",
+            "smoke0",
+            "smoke1",
+            "smoke2",
+            "smoke3",
+            "smoke4",
+            "smoke5",
+            "smoke6",
+            "iron0",
+            "iron1",
+            "iron2",
+            "iron3",
+            "height",
+            "seed"
+          ],
+          "sha256": "6e13807eb871444e570b5488776a434df69d6909f7866a27f4c9c6abdc53fe7d",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/energy-disc",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "size",
+            "teeth",
+            "speed",
+            "seed"
+          ],
+          "sha256": "0b7ae4e8b3a3e734346a328963a324caa6fbb516814714528801333147753180",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/flare",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "smoke0",
+            "smoke1",
+            "smoke2",
+            "smoke3",
+            "smoke4",
+            "smoke5",
+            "smoke6",
+            "height",
+            "seed"
+          ],
+          "sha256": "72296b52bd98f6d3b7d8e689300bd83b1d4c641d3b9865817b706f76ba4f327d",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/homing-missile",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "palette8",
+            "metal0",
+            "metal1",
+            "metal2",
+            "metal3",
+            "metal4",
+            "smoke0",
+            "smoke1",
+            "smoke2",
+            "smoke3",
+            "smoke4",
+            "smoke5",
+            "smoke6",
+            "stone",
+            "seed"
+          ],
+          "sha256": "4eee622badc09b8add83c6395d851e8c2121396d12daa964a88ba59ab3707a37",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/laser-bolt",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "length",
+            "seed"
+          ],
+          "sha256": "5c80f5483e74bcfffb52dd8f6ece1316f7223c4ac5807022dc8fea4c9c55c2ec",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/magic-missile",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "height",
+            "reach",
+            "seed"
+          ],
+          "sha256": "12fc5f79884740bb121435c982e1adc325501d3c1d83cd8bffa8502822966500",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/muzzle-pistol",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "palette8",
+            "brass0",
+            "brass1",
+            "brass2",
+            "brass3",
+            "smoke0",
+            "smoke1",
+            "smoke2",
+            "smoke3",
+            "smoke4",
+            "smoke5",
+            "smoke6",
+            "height",
+            "seed"
+          ],
+          "sha256": "582e33ae4011b3912660f3faaa63c40d31e594e0cfa518583e838b0babeb838d",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/muzzle-shotgun",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "palette8",
+            "smoke0",
+            "smoke1",
+            "smoke2",
+            "smoke3",
+            "smoke4",
+            "smoke5",
+            "smoke6",
+            "shell0",
+            "shell1",
+            "shell2",
+            "shell3",
+            "shell4",
+            "height",
+            "seed"
+          ],
+          "sha256": "bd4b177692a9d13c2abdba43b3762f189fd85aa143bfed30777049b6ae309e26",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/muzzle-smg",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "palette8",
+            "brass0",
+            "brass1",
+            "brass2",
+            "brass3",
+            "smoke0",
+            "smoke1",
+            "smoke2",
+            "smoke3",
+            "smoke4",
+            "smoke5",
+            "smoke6",
+            "height",
+            "seed"
+          ],
+          "sha256": "7a092393471bbc2c2163230dbbeb0f25cf156214346ae4b1c98b0279d4e5fa73",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/plasma-shot",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "size",
+            "speed",
+            "seed"
+          ],
+          "sha256": "ac0f6ecc0fa64fedbfa2fba027a23c38e3a3a327300734b9b4e297debc4391ee",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "projectiles/rocket",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "palette8",
+            "metal0",
+            "metal1",
+            "metal2",
+            "metal3",
+            "metal4",
+            "metal5",
+            "metal6",
+            "paint0",
+            "paint1",
+            "paint2",
+            "paint3",
+            "paint4",
+            "smoke0",
+            "smoke1",
+            "smoke2",
+            "smoke3",
+            "smoke4",
+            "smoke5",
+            "smoke6",
+            "speed",
+            "seed"
+          ],
+          "sha256": "f48df3351528c189adcd452cb35b32a0dd2ffe47c7849715131612d5339f2164",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/acid-splash",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "seed"
+          ],
+          "sha256": "917bd48ea42d850808a4ccc8ba8cc0b9659a51096ac9cb5ee66935eb919b0509",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/boulder",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "sparks0",
+            "sparks1",
+            "sparks2",
+            "sparks3",
+            "size",
+            "seed"
+          ],
+          "sha256": "1b809e43ffa0acaed1aa5e07d91ca611f58b5250bffce04c19be52ede6c8ed8f",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/earth-spike",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "glow0",
+            "glow1",
+            "glow2",
+            "glow3",
+            "glow4",
+            "height",
+            "seed"
+          ],
+          "sha256": "3f5a22cbd15489446556b4e89dcf0457c7317e9aa7bd3f5b663949f0d7b9f6c0",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/healing-bloom",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "petal0",
+            "petal1",
+            "petal2",
+            "petal3",
+            "heart0",
+            "heart1",
+            "heart2",
+            "heart3",
+            "seed"
+          ],
+          "sha256": "b33034ec6901124800757850e6c691362f42ffbb495f5983e56e180c027c72e0",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/leaf-storm",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "leaves0",
+            "leaves1",
+            "leaves2",
+            "leaves3",
+            "leaves4",
+            "leaves5",
+            "leaves6",
+            "leaves7",
+            "leaves8",
+            "leaves9",
+            "leaves10",
+            "leaves11",
+            "seed"
+          ],
+          "sha256": "03ba13709bc8fb157b6905277c1e9a2e5b3f245cb52f36acfb99acfbd3028b41",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/poison-cloud",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "spread",
+            "seed"
+          ],
+          "sha256": "c1818ff3ea66f342a988888fe57cf6e500388511529bf842f09afb6423490b79",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/quake",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "glow0",
+            "glow1",
+            "glow2",
+            "glow3",
+            "glow4",
+            "reach",
+            "seed"
+          ],
+          "sha256": "15c67f74912164da1f26ceb87b957e19c9d86c5f24cd89f3bf4da82ffb9c4093",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/root-snare",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "glow0",
+            "glow1",
+            "glow2",
+            "glow3",
+            "seed"
+          ],
+          "sha256": "b7de227a14d94f8dfe01a7fd09f36f947b7d54475ef8d188a16a0d8c07c2e08b",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/spore-burst",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "cap0",
+            "cap1",
+            "cap2",
+            "cap3",
+            "cap4",
+            "cap5",
+            "stem0",
+            "stem1",
+            "stem2",
+            "stem3",
+            "stem4",
+            "seed"
+          ],
+          "sha256": "a9630d3242f28f8b5e70f57ec211bca30e7a4215bd69f445c6b945b327db7019",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/thorns",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "glow0",
+            "glow1",
+            "glow2",
+            "glow3",
+            "soil0",
+            "soil1",
+            "soil2",
+            "soil3",
+            "soil4",
+            "soil5",
+            "soil6",
+            "soil7",
+            "count",
+            "seed"
+          ],
+          "sha256": "fba25beb1aceee2c894744d71055aad91bff54e9d2f68909028a96fc1249377c",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/tornado",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "dust0",
+            "dust1",
+            "dust2",
+            "dust3",
+            "dust4",
+            "leaves0",
+            "leaves1",
+            "leaves2",
+            "leaves3",
+            "leaves4",
+            "leaves5",
+            "leaves6",
+            "leaves7",
+            "height",
+            "seed"
+          ],
+          "sha256": "1990921656f6dcb4f3be552954e3283a892154967c1327e99373db69db7a9172",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/toxic-puddle",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "sheen0",
+            "sheen1",
+            "sheen2",
+            "sheen3",
+            "width",
+            "seed"
+          ],
+          "sha256": "6ea2af409d9013bbd9bf2e73fe2c96d52162490dc1873c25afdeee241582028a",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "nature/vine-whip",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "thorn0",
+            "thorn1",
+            "thorn2",
+            "thorn3",
+            "soil0",
+            "soil1",
+            "soil2",
+            "soil3",
+            "soil4",
+            "soil5",
+            "soil6",
+            "soil7",
+            "seed"
+          ],
+          "sha256": "084eb2416d041917c75daac974cd284e8b20ab56ec6130cf03461384ab0c1578",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/bat",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "eyes0",
+            "eyes1",
+            "eyes2",
+            "eyes3",
+            "seed"
+          ],
+          "sha256": "9badb69540ec0a028079d580c305eba807dcbdefb4c864afdf968a94fc0d27ea",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/bird",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "breast0",
+            "breast1",
+            "breast2",
+            "breast3",
+            "seed"
+          ],
+          "sha256": "4930c3fa3989dd81a24bde0757072fcd271bf1cef05ee648e1415dc6449b76f6",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/butterfly",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "spots0",
+            "spots1",
+            "spots2",
+            "spots3",
+            "seed"
+          ],
+          "sha256": "5571028ead6b8bbd296d666c2fdf7e4b685c3fd204753431dc6269b279369a2f",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/eyeball",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "flesh0",
+            "flesh1",
+            "flesh2",
+            "flesh3",
+            "flesh4",
+            "iris0",
+            "iris1",
+            "iris2",
+            "iris3",
+            "iris4",
+            "hover",
+            "seed"
+          ],
+          "sha256": "020bce2d9833c6da145cf3a742aab2804e5a8a1c96cc116043f93731ad1349c2",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/fish-school",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "stripe0",
+            "stripe1",
+            "stripe2",
+            "seed"
+          ],
+          "sha256": "0d544195b645f9f4ee167d510f2ed5ef3cb9d89617fb912764dd8aa90ba09de9",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/flying-skull",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "palette8",
+            "bone0",
+            "bone1",
+            "bone2",
+            "bone3",
+            "bone4",
+            "bone5",
+            "bone6",
+            "hover",
+            "floor",
+            "seed"
+          ],
+          "sha256": "6ae4369369cde37512ea30c42f01a3949686b07fa14bdc4769fc4586015c59f5",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/frog",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "belly0",
+            "belly1",
+            "belly2",
+            "seed"
+          ],
+          "sha256": "3df2cfac0e1092a410a08f96c5942b4a0bbf2b36a9d8dbc6955ac91069ff41b3",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/ghost",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "hover",
+            "seed"
+          ],
+          "sha256": "79335b41bc3d313ea85e5bce6fb266c285d7ee389e1651963b8fb94842d98271",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/jellyfish",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "palette7",
+            "glow0",
+            "glow1",
+            "glow2",
+            "glow3",
+            "seed"
+          ],
+          "sha256": "79448309f7e3ef8b20d633b54f22360b23ac65eb0812f9191b97be7663bba666",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/slime",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "hop",
+            "seed"
+          ],
+          "sha256": "c85a8047a6bee396bdc02386540ab507e3e066046b4509c89ce70c178d4efe6f",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/snake",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "belly0",
+            "belly1",
+            "belly2",
+            "seed"
+          ],
+          "sha256": "4795f61d854b93c61ff3138526344950b52fbaa921e092430f5766334a2940c9",
+          "coldHya": true,
+          "coldPreset": true
+        },
+        {
+          "id": "critters/wisp",
+          "parameters": [
+            "light",
+            "palette0",
+            "palette1",
+            "palette2",
+            "palette3",
+            "palette4",
+            "palette5",
+            "palette6",
+            "hover",
+            "seed"
+          ],
+          "sha256": "02693957a7a8b854338ce63675d25e82a9cfc35bd1561b00567515a1b6be7392",
+          "coldHya": true,
+          "coldPreset": true
+        }
+      ]
+    },
+    {
+      "name": "two independent UI text fields and 24-character limits survive round trips",
+      "status": "passed",
+      "durationMs": 2292,
+      "detail": {
+        "light": 1,
+        "palette0": "#2a1405",
+        "palette1": "#5c3008",
+        "palette2": "#9a5a0e",
+        "palette3": "#d48e18",
+        "palette4": "#f5b92c",
+        "palette5": "#ffde5e",
+        "palette6": "#fff4bc",
+        "palette7": "#ffffff",
+        "ribbon0": "#0c1430",
+        "ribbon1": "#1f3a7a",
+        "ribbon2": "#2f66c4",
+        "ribbon3": "#5aa0f0",
+        "ribbon4": "#a6d4ff",
+        "title": "HYA TITLE",
+        "text": "LEVEL UP!",
+        "seed": 9
+      }
+    },
+    {
+      "name": "invalid inputs preserve valid data and ZIP contains all 246 native effects",
+      "status": "passed",
+      "durationMs": 5925,
+      "detail": {
+        "entries": 496,
+        "bytes": 12059764,
+        "sha256": "3e085a801208c8dfe45de4c2219429a931cf5bf889c08b5b0b34683e01360212"
+      }
+    },
+    {
+      "name": "6 new custom silhouettes and an independent actor survive PNG HYA and preset imports",
+      "status": "passed",
+      "durationMs": 54416,
+      "detail": [
+        {
+          "id": "ui/level-up",
+          "sha256": "cdefdf82081f787c2be550ba6f3781bc3972071f061a63a0eed06ec7946b6d09",
+          "visibleChange": true,
+          "preset": true,
+          "coldHya": true,
+          "rejectedInputs": 2
+        },
+        {
+          "id": "scifi/glitch",
+          "sha256": "78f6cdb620d321b1a6cce8ef43192453cb21a841b1db8f4239efee8283c6aaec",
+          "visibleChange": true,
+          "preset": true,
+          "coldHya": true,
+          "rejectedInputs": 2
+        },
+        {
+          "id": "scifi/scanner",
+          "sha256": "3fb863813bb10b428909e369e57dce5af6ae54f5f5b37ac4d9be9bbfba8dc833",
+          "visibleChange": true,
+          "preset": true,
+          "coldHya": true,
+          "rejectedInputs": 2
+        },
+        {
+          "id": "scifi/warp-in",
+          "sha256": "f7280a3664b17266d216303fb1479ea92b69093dbc5509013fb46d6fe8326a3a",
+          "visibleChange": true,
+          "preset": true,
+          "coldHya": true,
+          "rejectedInputs": 2
+        },
+        {
+          "id": "scifi/warp-out",
+          "sha256": "6c52345619745205ee97de259b3a2e7f4ed408f06a3e24b34fc9d04bd0a86ffa",
+          "visibleChange": true,
+          "preset": true,
+          "coldHya": true,
+          "rejectedInputs": 2
+        },
+        {
+          "id": "impacts/hit-flash",
+          "sha256": "4c100a6dbf55d2d5c8e545523b02e6cee9687b07ab42af58089df2bd0deece17",
+          "visibleChange": true,
+          "preset": true,
+          "coldHya": true,
+          "rejectedInputs": 2
+        },
+        {
+          "id": "actors/ice-caster",
+          "sha256": "36d4b467f7cd7031657fc6e7fa14f06e709e24019e1a17bbf16bc1516b08d8a8",
+          "visibleChange": true,
+          "preset": true,
+          "coldHya": true,
+          "rejectedInputs": 2
+        }
+      ]
+    },
+    {
+      "name": "all 85 new HYA run in the independent game with isolated instances and local edited files",
+      "status": "passed",
+      "durationMs": 32862,
+      "detail": [
+        {
+          "id": "ui/achievement",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/coin-collect",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/combo-counter",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/confetti",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/countdown",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/crit-number",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/damage-number",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/exclamation",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/health-bar-hit",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/heart-lost",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/level-up",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "ui/quest-complete",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/arrow-shot",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/dash-strike",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/earth-stomp",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/fireball-throw",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/ground-pound",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/holy-smite",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/ice-lance-throw",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/lightning-call",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/meteor-call",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/pistol-shots",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/rocket-launcher",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "moves/sword-combo",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/emp-blast",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/energy-core",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/force-field",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/glitch",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/hologram",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/jetpack",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/laser-grid",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/scanner",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/teleporter-pad",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/tractor-beam",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/warp-in",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "scifi/warp-out",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/blunt-hit",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/bullet-impact",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/crit-hit",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/ground-slam",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/heavy-landing",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/hit-flash",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/hit-spark",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/impact-frame",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/parry",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/ricochet",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "impacts/shield-block",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/arrow",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/bullet-tracer",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/cannonball",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/energy-disc",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/flare",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/homing-missile",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/laser-bolt",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/magic-missile",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/muzzle-pistol",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/muzzle-shotgun",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/muzzle-smg",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/plasma-shot",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "projectiles/rocket",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/acid-splash",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/boulder",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/earth-spike",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/healing-bloom",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/leaf-storm",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/poison-cloud",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/quake",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/root-snare",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/spore-burst",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/thorns",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/tornado",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/toxic-puddle",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "nature/vine-whip",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/bat",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/bird",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/butterfly",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/eyeball",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/fish-school",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/flying-skull",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/frog",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/ghost",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/jellyfish",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/slime",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/snake",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        },
+        {
+          "id": "critters/wisp",
+          "twoWorkers": true,
+          "secondReleased": true,
+          "localEditedHya": true
+        }
+      ]
+    },
+    {
+      "name": "new custom overlays use interchangeable independent game actors",
+      "status": "passed",
+      "durationMs": 3741,
+      "detail": [
+        {
+          "id": "ui/level-up",
+          "customEffect": true,
+          "customActor": true,
+          "subjectReleased": true
+        },
+        {
+          "id": "scifi/glitch",
+          "customEffect": true,
+          "customActor": true,
+          "subjectReleased": true
+        },
+        {
+          "id": "scifi/scanner",
+          "customEffect": true,
+          "customActor": true,
+          "subjectReleased": true
+        },
+        {
+          "id": "scifi/warp-in",
+          "customEffect": true,
+          "customActor": true,
+          "subjectReleased": true
+        },
+        {
+          "id": "scifi/warp-out",
+          "customEffect": true,
+          "customActor": true,
+          "subjectReleased": true
+        },
+        {
+          "id": "impacts/hit-flash",
+          "customEffect": true,
+          "customActor": true,
+          "subjectReleased": true
+        }
+      ]
+    },
+    {
+      "name": "moves remain pure effects when Gallery actors change and expose authored hit cues",
+      "status": "passed",
+      "durationMs": 33737,
+      "detail": [
+        {
+          "id": "moves/arrow-shot",
+          "events": 1,
+          "pureSha256": "9708f23789efba9ddd49616bb944042ff7855026ca9df19958cccbed6b47a74a",
+          "actors": 2
+        },
+        {
+          "id": "moves/dash-strike",
+          "events": 1,
+          "pureSha256": "1fe8f389e75e48d1feec57bcd7e08e80217b11bb634abe64f66207cf2438a426",
+          "actors": 2
+        },
+        {
+          "id": "moves/earth-stomp",
+          "events": 2,
+          "pureSha256": "a9e930a46962fd2fee50f777702ded604c734ec8715a64be3878c5b1aa9a0268",
+          "actors": 2
+        },
+        {
+          "id": "moves/fireball-throw",
+          "events": 1,
+          "pureSha256": "f67cbf76ba0046f3f23490816ef744de6c6b944a9aa910843e89ccf6d5df1ecc",
+          "actors": 2
+        },
+        {
+          "id": "moves/ground-pound",
+          "events": 3,
+          "pureSha256": "296ec439488d3d8a573cc47e93667f0e0f9d2ee0eabcace631b76f3a21a22c46",
+          "actors": 2
+        },
+        {
+          "id": "moves/holy-smite",
+          "events": 1,
+          "pureSha256": "51e1d2220e9267dc625ef766f17fb7463a30eb7750275b8728d4b152df47c166",
+          "actors": 2
+        },
+        {
+          "id": "moves/ice-lance-throw",
+          "events": 2,
+          "pureSha256": "5590c03d32f7358d14c0ca3a99764f17fb3de8e9b777f1462562387c1c99945b",
+          "actors": 2
+        },
+        {
+          "id": "moves/lightning-call",
+          "events": 3,
+          "pureSha256": "08da5bd2133f4c9a345e2e3ed2c597fd59f0576b52f447709c61e3291bff5164",
+          "actors": 2
+        },
+        {
+          "id": "moves/meteor-call",
+          "events": 2,
+          "pureSha256": "4edce707695b140dd887a60fd9f8d4f8d921105a7d24a368a739e32dcbbbc360",
+          "actors": 2
+        },
+        {
+          "id": "moves/pistol-shots",
+          "events": 3,
+          "pureSha256": "36ac87117e1cd7afd66993a5c12603cb0d27218d290a7d5d733cda748c23cb70",
+          "actors": 2
+        },
+        {
+          "id": "moves/rocket-launcher",
+          "events": 2,
+          "pureSha256": "dc501487b5287f5b7b542814964ed8e58a08af8db785e5c7a33c59af48d29612",
+          "actors": 2
+        },
+        {
+          "id": "moves/sword-combo",
+          "events": 4,
+          "pureSha256": "a95a6b5fee2fcee276a6a7dae25b5648a162945e5b16ce8aece76ea98c9535a4",
+          "actors": 2
+        }
+      ]
+    },
+    {
+      "name": "subject origins align feet with the skill in screen-down and world-up coordinates, including mirror",
+      "status": "passed",
+      "durationMs": 3612,
+      "detail": [
+        {
+          "flip": false,
+          "foot": {
+            "y": 125,
+            "x0": 29,
+            "x1": 34,
+            "count": 752,
+            "width": 349,
+            "height": 150
+          },
+          "expectedX": 31.5,
+          "expectedY": 125
+        },
+        {
+          "flip": true,
+          "foot": {
+            "y": 125,
+            "x0": 314,
+            "x1": 319,
+            "count": 752,
+            "width": 349,
+            "height": 150
+          },
+          "expectedX": 316.5,
+          "expectedY": 125
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    "arcane-arcane-beam-default.png",
+    "arcane-arcane-missiles-default.png",
+    "arcane-arcane-orb-default.png",
+    "arcane-blink-in-default.png",
+    "arcane-blink-out-default.png",
+    "arcane-magic-circle-cast-default.png",
+    "arcane-mana-burst-default.png",
+    "arcane-portal-default.png",
+    "arcane-rune-circle-default.png",
+    "arcane-spell-charge-default.png",
+    "arcane-star-fall-default.png",
+    "arcane-time-stop-default.png",
+    "holy-blessing-default.png",
+    "holy-divine-shield-default.png",
+    "holy-feather-burst-default.png",
+    "holy-halo-default.png",
+    "holy-heal-aoe-default.png",
+    "holy-heal-default.png",
+    "holy-holy-pillar-default.png",
+    "holy-resurrection-default.png",
+    "holy-smite-default.png",
+    "holy-sunburst-default.png",
+    "spawn-coin-drop-default.png",
+    "spawn-disintegrate-default.png",
+    "spawn-dissolve-burn-default.png",
+    "spawn-egg-hatch-default.png",
+    "spawn-poof-default.png",
+    "spawn-respawn-beam-default.png",
+    "spawn-shatter-death-default.png",
+    "spawn-soul-rise-default.png",
+    "spawn-spawn-portal-default.png",
+    "spawn-summon-rise-default.png",
+    "pickups-chest-open-default.png",
+    "pickups-coin-spin-default.png",
+    "pickups-collect-burst-default.png",
+    "pickups-crystal-shard-default.png",
+    "pickups-gem-spin-default.png",
+    "pickups-heart-pickup-default.png",
+    "pickups-key-glint-default.png",
+    "pickups-loot-beam-default.png",
+    "pickups-potion-default.png",
+    "pickups-power-star-default.png",
+    "pickups-xp-orb-default.png",
+    "status-bleeding-default.png",
+    "status-burning-default.png",
+    "status-charmed-default.png",
+    "status-confused-default.png",
+    "status-cursed-default.png",
+    "status-frozen-default.png",
+    "status-haste-default.png",
+    "status-petrified-default.png",
+    "status-poisoned-default.png",
+    "status-rage-default.png",
+    "status-sleep-default.png",
+    "status-slowed-default.png",
+    "status-stunned-default.png",
+    "melee-claw-swipe-default.png",
+    "melee-dagger-flurry-default.png",
+    "melee-double-slash-default.png",
+    "melee-hammer-smash-default.png",
+    "melee-heavy-cleave-default.png",
+    "melee-scythe-reap-default.png",
+    "melee-spear-sweep-default.png",
+    "melee-spin-slash-default.png",
+    "melee-sword-slash-default.png",
+    "melee-thrust-default.png",
+    "melee-uppercut-default.png",
+    "melee-whip-crack-default.png",
+    "water-bubbles-default.png",
+    "water-drip-default.png",
+    "water-fountain-default.png",
+    "water-geyser-default.png",
+    "water-rain-splash-default.png",
+    "water-ripples-default.png",
+    "water-splash-default.png",
+    "water-water-jet-default.png",
+    "water-water-orb-default.png",
+    "water-waterfall-default.png",
+    "water-wave-crash-default.png",
+    "water-whirlpool-default.png",
+    "transitions-blinds-default.png",
+    "transitions-burn-away-default.png",
+    "transitions-crt-off-default.png",
+    "transitions-diamond-wipe-default.png",
+    "transitions-glitch-wipe-default.png",
+    "transitions-iris-default.png",
+    "transitions-pixel-dissolve-default.png",
+    "transitions-shatter-wipe-default.png",
+    "transitions-slash-wipe-default.png",
+    "transitions-star-iris-default.png",
+    "fire-campfire-default.png",
+    "fire-torch-default.png",
+    "fire-candle-default.png",
+    "fire-brazier-default.png",
+    "fire-spirit-flame-default.png",
+    "fire-fireball-default.png",
+    "fire-fire-breath-default.png",
+    "fire-flamethrower-default.png",
+    "fire-fire-tornado-default.png",
+    "fire-fire-ring-default.png",
+    "fire-flame-pillar-default.png",
+    "fire-meteor-default.png",
+    "ice-freeze-default.png",
+    "ice-frost-nova-default.png",
+    "ice-ice-spikes-default.png",
+    "ice-ice-shatter-default.png",
+    "ice-icicle-fall-default.png",
+    "ice-snowflake-burst-default.png",
+    "ice-ice-crystal-default.png",
+    "ice-ice-lance-default.png",
+    "ice-frost-breath-default.png",
+    "ice-blizzard-vortex-default.png",
+    "lightning-ball-lightning-default.png",
+    "lightning-chain-lightning-default.png",
+    "lightning-charge-up-default.png",
+    "lightning-electrified-default.png",
+    "lightning-lightning-strike-default.png",
+    "lightning-plasma-ball-default.png",
+    "lightning-spark-arc-default.png",
+    "lightning-storm-cloud-default.png",
+    "lightning-tesla-coil-default.png",
+    "lightning-thunderclap-default.png",
+    "lightning-zap-hit-default.png",
+    "shadow-black-hole-default.png",
+    "shadow-curse-default.png",
+    "shadow-dark-explosion-default.png",
+    "shadow-eclipse-default.png",
+    "shadow-grasping-hands-default.png",
+    "shadow-hex-sigil-default.png",
+    "shadow-life-steal-default.png",
+    "shadow-necro-skulls-default.png",
+    "shadow-shadow-flames-default.png",
+    "shadow-shadow-tendrils-default.png",
+    "shadow-soul-drain-default.png",
+    "shadow-void-orb-default.png",
+    "explosions-barrel-explosion-default.png",
+    "explosions-big-explosion-default.png",
+    "explosions-cartoon-pow-default.png",
+    "explosions-dirt-explosion-default.png",
+    "explosions-firework-burst-default.png",
+    "explosions-firework-rocket-default.png",
+    "explosions-grenade-default.png",
+    "explosions-implosion-default.png",
+    "explosions-nuke-default.png",
+    "explosions-plasma-explosion-default.png",
+    "explosions-small-explosion-default.png",
+    "explosions-smoke-bomb-default.png",
+    "actors-ice-caster-default.png",
+    "actors-training-dummy-default.png",
+    "weather-rain-default.png",
+    "weather-snow-default.png",
+    "weather-blizzard-default.png",
+    "weather-storm-default.png",
+    "weather-fog-default.png",
+    "weather-clouds-default.png",
+    "weather-aurora-default.png",
+    "weather-shooting-stars-default.png",
+    "weather-god-rays-default.png",
+    "weather-fireflies-default.png",
+    "weather-cherry-blossoms-default.png",
+    "weather-falling-leaves-default.png",
+    "ui-achievement-default.png",
+    "ui-coin-collect-default.png",
+    "ui-combo-counter-default.png",
+    "ui-confetti-default.png",
+    "ui-countdown-default.png",
+    "ui-crit-number-default.png",
+    "ui-damage-number-default.png",
+    "ui-exclamation-default.png",
+    "ui-health-bar-hit-default.png",
+    "ui-heart-lost-default.png",
+    "ui-level-up-default.png",
+    "ui-quest-complete-default.png",
+    "moves-arrow-shot-default.png",
+    "moves-dash-strike-default.png",
+    "moves-earth-stomp-default.png",
+    "moves-fireball-throw-default.png",
+    "moves-ground-pound-default.png",
+    "moves-holy-smite-default.png",
+    "moves-ice-lance-throw-default.png",
+    "moves-lightning-call-default.png",
+    "moves-meteor-call-default.png",
+    "moves-pistol-shots-default.png",
+    "moves-rocket-launcher-default.png",
+    "moves-sword-combo-default.png",
+    "scifi-emp-blast-default.png",
+    "scifi-energy-core-default.png",
+    "scifi-force-field-default.png",
+    "scifi-glitch-default.png",
+    "scifi-hologram-default.png",
+    "scifi-jetpack-default.png",
+    "scifi-laser-grid-default.png",
+    "scifi-scanner-default.png",
+    "scifi-teleporter-pad-default.png",
+    "scifi-tractor-beam-default.png",
+    "scifi-warp-in-default.png",
+    "scifi-warp-out-default.png",
+    "impacts-blunt-hit-default.png",
+    "impacts-bullet-impact-default.png",
+    "impacts-crit-hit-default.png",
+    "impacts-ground-slam-default.png",
+    "impacts-heavy-landing-default.png",
+    "impacts-hit-flash-default.png",
+    "impacts-hit-spark-default.png",
+    "impacts-impact-frame-default.png",
+    "impacts-parry-default.png",
+    "impacts-ricochet-default.png",
+    "impacts-shield-block-default.png",
+    "projectiles-arrow-default.png",
+    "projectiles-bullet-tracer-default.png",
+    "projectiles-cannonball-default.png",
+    "projectiles-energy-disc-default.png",
+    "projectiles-flare-default.png",
+    "projectiles-homing-missile-default.png",
+    "projectiles-laser-bolt-default.png",
+    "projectiles-magic-missile-default.png",
+    "projectiles-muzzle-pistol-default.png",
+    "projectiles-muzzle-shotgun-default.png",
+    "projectiles-muzzle-smg-default.png",
+    "projectiles-plasma-shot-default.png",
+    "projectiles-rocket-default.png",
+    "nature-acid-splash-default.png",
+    "nature-boulder-default.png",
+    "nature-earth-spike-default.png",
+    "nature-healing-bloom-default.png",
+    "nature-leaf-storm-default.png",
+    "nature-poison-cloud-default.png",
+    "nature-quake-default.png",
+    "nature-root-snare-default.png",
+    "nature-spore-burst-default.png",
+    "nature-thorns-default.png",
+    "nature-tornado-default.png",
+    "nature-toxic-puddle-default.png",
+    "nature-vine-whip-default.png",
+    "critters-bat-default.png",
+    "critters-bird-default.png",
+    "critters-butterfly-default.png",
+    "critters-eyeball-default.png",
+    "critters-fish-school-default.png",
+    "critters-flying-skull-default.png",
+    "critters-frog-default.png",
+    "critters-ghost-default.png",
+    "critters-jellyfish-default.png",
+    "critters-slime-default.png",
+    "critters-snake-default.png",
+    "critters-wisp-default.png",
+    "mobile-inspector.png",
+    "gallery-desktop.png",
+    "ui-level-up-custom-game.png",
+    "scifi-glitch-custom-game.png",
+    "scifi-scanner-custom-game.png",
+    "scifi-warp-in-custom-game.png",
+    "scifi-warp-out-custom-game.png",
+    "impacts-hit-flash-custom-game.png",
+    "subject-origin-false.png",
+    "subject-origin-true.png"
+  ],
+  "consoleErrors": [],
+  "sourceHashes": {
+    "src/complete-catalog.ts": "ecd2e7f0905d8db2ae1fd649a9821d6d897254b88a70ed9f490d30f2ee3f11ef",
+    "src/compiler/complete-native.ts": "63f30d6dba5de3c402ac33e8e754ecd966cd60a702fb0f986b9f5db798c009f5",
+    "src/ui-meta.ts": "a66c8dbcf9f3eeb191aaca8f95554603bd90e8acc71b8f6e7d00a83df8ef8f5a",
+    "src/compiler/ui-programs.ts": "344b8f34d7093be78a3d5abdb5d9b96880db92e902eb2eeeb2c662835b250140",
+    "native/ui/manifest.json": "8ea98e6539ad7b0e353856866e50e0b0f47b5728052ca17a95cb2e1e6f591190",
+    "src/moves-meta.ts": "96c227adb52218cf5cb1ef257ac5192f46409caa1684d508249620ff1fee972f",
+    "src/compiler/moves-programs.ts": "430345a1427cd8923438e3a916d4d288cdbf47a76d22016a9ff9d9e870a6c3d9",
+    "native/moves/manifest.json": "9ed4b9beb5ab4ed6ed01e7356c374d98cd5eb3fd0a690d07817255010e0eda59",
+    "src/scifi-meta.ts": "be95656388721e115b08429d8d513b766def4a4218b75ae5f9ad097eeae73a6f",
+    "src/compiler/scifi-programs.ts": "1a21a8c889b54cc05b1c79d9bdd0bde890accc8cd766686715965ea32eb487a5",
+    "native/scifi/manifest.json": "408f55b44b6bf503f3172735bb326d9cc4485353d23b4ca028ee50d7c6ea7004",
+    "src/impacts-meta.ts": "1cacf78f19634b8e527621b743af2af18616009581a61509a074ad9f483fc213",
+    "src/compiler/impacts-programs.ts": "46a31a43274805518f6671f6960a5327bf5a36ec9552977618617547e9030ef8",
+    "native/impacts/manifest.json": "785c134db0e8e552af549f4ed8f9649d2cbd9dad67f263dc430020b18f8d736d",
+    "src/projectiles-meta.ts": "0a218a837df6eba51132589783ad021b1db3c7cef7f72a33d5672a80573db183",
+    "src/compiler/projectiles-programs.ts": "c1199122829dcf338c36d1ae1a13ea172ca30e778ef4c874e668e48a05977984",
+    "native/projectiles/manifest.json": "ac0b4bd7aaab41c3504165d2dcd4c33a6a04a483a234c9085108f2a7d3ecf2d4",
+    "src/nature-meta.ts": "7e58ed36e4d4f3b8b7cf7496fef98d8affae93a30293d11122110e8254477de6",
+    "src/compiler/nature-programs.ts": "2cb96658c40d83a11a3cd34a654cd1838114a4abf84a50169997a0c41aa27a07",
+    "native/nature/manifest.json": "03b0465f1945652ed9bec7e1e5b9f787d73475a2fa8eeff0e96b68731326e73e",
+    "src/critters-meta.ts": "2e7bf8b919c1a3f13556ebd32201a0cc6f4a5b8ab18dff8b601813653993193a",
+    "src/compiler/critters-programs.ts": "fffffba490615070d16f02d5eff445fd752ba81a36d36c9e6fd381e5dbc346a8",
+    "native/critters/manifest.json": "310cb35ea3a482c68072f23101a7be9e3602a8cd21f00ade06e4161060f2d4ff",
+    "src/app.ts": "205ddc390be6debf00eb4d52361ec3e6ca4c8db98aa9c0c86167678617789f9e",
+    "src/preview.ts": "61c950a197dec432576fa3c98127da93697784f5cefe91fd6cb8dc2aa77920c0",
+    "src/consumer.ts": "82a28760ea93a870205e69f4566a657c9e811210dcb244210cd6ae516f6505c4",
+    "src/catalog.ts": "6e9f756bb953999cbbab4aa32e49d0e200aa194f6b6235c842c85068aff5d13e",
+    "src/compiler/index.ts": "23e02ce6f97fb4f64b0a6b7ca346d39dc83302476c66dca65f14cd042a3125cd",
+    "src/export.ts": "3152f15e4c8eaade0e674e70db015a71f613c33325b2e5ab1ed873546eb911ad",
+    "src/hya-format.ts": "e22de42982f4d1edc3b743e0ca64d4afb04c3b507c14c3e7556cefdd1975a2f9",
+    "src/compile-async.ts": "579f4d95ce75d8190f4e80ddc4c9fbafffa2152c8c7e44d83f02055e27c2415e",
+    "src/compiler-worker.ts": "560ea426e1f257497186064c67a10702aa1e622a3dd940dc1610fb5906cf6dbe",
+    "scripts/complete-browser-qa.mjs": "3ed921b89bbe6de44b5d6cbc05980ddc151dce86e9b6e28e7cdc7b9aaf2649f7",
+    "scripts/build.mjs": "d096c99784f55699cb531e694c00d11b4588a42fe9b6dfdaee610fced13e0c19",
+    "src/moves-cues.ts": "299977c751d1f83566125d2f81bc01584c8b5e40427cdc28b4e2491beb6c3133",
+    "AGENTS.md": "1493c33a74d64e043b47b883663c60a808f2a79dcc2b6b0e369c19fdd76e7698",
+    "vendor/pixelfx/UPSTREAM.json": "211721b4b168ec005ab057e0441affe71e459659d99631670ad439e3a21bb5ac"
+  },
+  "bundleHashes": {
+    "chunks/opentype.module-Bm-G2bxo.js": "f52fbfe0b9dbd11c6b85738863923d4d0488eb0158b0619f62c946dc8e024089",
+    "chunks/preview-CLN-LO7Y.js": "bb8bfc2b76f52b69ccb9042f3d81870f779f41d411bab72de348f801c0b0d3e5",
+    "consumer.html": "94ec4a621ccfa9e4b10ba718932f08853787ffdbc75c2eea8fd441e287da80a6",
+    "consumer.js": "fc1500a42cd4c9537acb72803ac16e2da4bc9b32ec2fd3fe3ff3b4fee5eb765f",
+    "gallery.js": "5d62b57839e2e72f750670af461867790fdeef484a6ac1650da7dea2cfec09ca",
+    "index.html": "ff52edd16a4b46e0da057d13dd5a144776503d12e4f444cbe25a6956a2f26bed",
+    "style.css": "c8dd6559f1509174c1f034b551dffbe0484ff3ff855ecc743ef99596f0097d23",
+    "ui-theme.css": "6597f6ba7b35318b9a38f266ad54faccd3fe240c374bae240a42ea01551490bd"
+  },
+  "browser": "158.0.8127.37",
+  "status": "passed",
+  "finishedAt": "2026-11-30T00:39:15.104Z"
+}

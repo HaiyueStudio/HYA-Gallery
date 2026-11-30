@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/potion",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a0516",
+    "palette1": "#3d0a33",
+    "palette2": "#701560",
+    "palette3": "#b0228f",
+    "palette4": "#f53cd1",
+    "palette5": "#ff86e6",
+    "palette6": "#ffd2f6",
+    "palette7": "#ffffff",
+    "seed": 5
+  }
+}

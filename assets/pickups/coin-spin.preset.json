@@ -3,9 +3,15 @@
   "version": 1,
   "effectId": "pickups/coin-spin",
   "parameters": {
-    "color": "#ffd35e",
-    "radius": 18,
-    "glints": 16,
-    "seed": 7
+    "light": 1,
+    "palette0": "#1e1206",
+    "palette1": "#4a2c08",
+    "palette2": "#86520c",
+    "palette3": "#c48412",
+    "palette4": "#f0b424",
+    "palette5": "#ffe066",
+    "palette6": "#fff6c4",
+    "palette7": "#ffffff",
+    "seed": 3
   }
 }

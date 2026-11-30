@@ -1,0 +1,63 @@
+{
+  "startedAt": "2026-11-30T00:29:58.277Z",
+  "checks": [
+    {
+      "name": "workspace-root",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:59420/?effect=arcane%2Frune-circle#preview",
+      "siteURL": "http://127.0.0.1:59420/dist/",
+      "hyaLoaded": 246,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    },
+    {
+      "name": "workspace-subdirectory",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:59420/projects/HYA-Gallery/index.html?effect=arcane%2Frune-circle#preview",
+      "siteURL": "http://127.0.0.1:59420/projects/HYA-Gallery/dist/",
+      "hyaLoaded": 246,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    },
+    {
+      "name": "built-subdirectory",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:59420/published/fx/index.html?effect=arcane%2Frune-circle#preview",
+      "siteURL": "http://127.0.0.1:59420/published/fx/",
+      "hyaLoaded": 246,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    },
+    {
+      "name": "example-entry",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:59420/projects/HYA-Gallery/examples/game-consumer/index.html#preview",
+      "siteURL": "http://127.0.0.1:59420/projects/HYA-Gallery/dist/",
+      "hyaLoaded": 246,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    },
+    {
+      "name": "live-server-package",
+      "status": "passed",
+      "entryURL": "http://127.0.0.1:59429/?effect=arcane%2Frune-circle#preview",
+      "siteURL": "http://127.0.0.1:59429/dist/",
+      "hyaLoaded": 246,
+      "rootPathRequests": [],
+      "errors": [],
+      "badResponses": []
+    }
+  ],
+  "screenshots": [
+    "workspace-root.png",
+    "workspace-subdirectory.png",
+    "built-subdirectory.png",
+    "live-server-package.png"
+  ],
+  "status": "passed",
+  "finishedAt": "2026-11-30T00:31:16.408Z"
+}

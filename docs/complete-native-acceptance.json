@@ -1,0 +1,182 @@
+{
+  "status": "passed",
+  "qualified": true,
+  "partial": false,
+  "finishedAt": "2026-11-30T00:43:02.670Z",
+  "browser": "158.0.8127.37",
+  "effects": 246,
+  "categories": 22,
+  "sourceFaithful": 244,
+  "standaloneSubjects": 2,
+  "prototypes": 0,
+  "pending": 0,
+  "newEffects": 85,
+  "unchangedHya": 161,
+  "customSilhouettes": 6,
+  "tests": {
+    "passed": 571,
+    "sha256": "a69f9e9fa0b19a124c2b6953a9f86155098f72f5e7c0104a2d49db7b1db71f9b"
+  },
+  "cpu": {
+    "cases": 346,
+    "frames": 26463,
+    "seeks": 2076,
+    "arbitraryTimes": 2076,
+    "parameterResets": 85,
+    "differentChannels": 0
+  },
+  "gpu": {
+    "cases": 176,
+    "fullCycles": 91,
+    "comparisons": 7360,
+    "maxChannelError": 1,
+    "peakMemoryBytes": 8388608
+  },
+  "functionalBrowserChecks": 14,
+  "mediaChecks": 6,
+  "pathChecks": 5,
+  "zip": {
+    "bytes": 12059764,
+    "entries": 496,
+    "sha256": "3e085a801208c8dfe45de4c2219429a931cf5bf889c08b5b0b34683e01360212"
+  },
+  "hyap": {
+    "bytes": 11777917,
+    "entries": 246,
+    "blobs": 246,
+    "sha256": "e881d0c2d2c3e62002a9e9420a3d64a7919346b9ebf26f2a1936e086038a16e2"
+  },
+  "upstreamCommit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+  "productionGraph": {
+    "status": "passed",
+    "referenceImports": [],
+    "modules": 192
+  },
+  "sourceHashes": {
+    "src/complete-catalog.ts": "ecd2e7f0905d8db2ae1fd649a9821d6d897254b88a70ed9f490d30f2ee3f11ef",
+    "src/compiler/complete-native.ts": "63f30d6dba5de3c402ac33e8e754ecd966cd60a702fb0f986b9f5db798c009f5",
+    "src/ui-meta.ts": "a66c8dbcf9f3eeb191aaca8f95554603bd90e8acc71b8f6e7d00a83df8ef8f5a",
+    "src/compiler/ui-programs.ts": "344b8f34d7093be78a3d5abdb5d9b96880db92e902eb2eeeb2c662835b250140",
+    "native/ui/manifest.json": "8ea98e6539ad7b0e353856866e50e0b0f47b5728052ca17a95cb2e1e6f591190",
+    "src/moves-meta.ts": "96c227adb52218cf5cb1ef257ac5192f46409caa1684d508249620ff1fee972f",
+    "src/compiler/moves-programs.ts": "430345a1427cd8923438e3a916d4d288cdbf47a76d22016a9ff9d9e870a6c3d9",
+    "native/moves/manifest.json": "9ed4b9beb5ab4ed6ed01e7356c374d98cd5eb3fd0a690d07817255010e0eda59",
+    "src/scifi-meta.ts": "be95656388721e115b08429d8d513b766def4a4218b75ae5f9ad097eeae73a6f",
+    "src/compiler/scifi-programs.ts": "1a21a8c889b54cc05b1c79d9bdd0bde890accc8cd766686715965ea32eb487a5",
+    "native/scifi/manifest.json": "408f55b44b6bf503f3172735bb326d9cc4485353d23b4ca028ee50d7c6ea7004",
+    "src/impacts-meta.ts": "1cacf78f19634b8e527621b743af2af18616009581a61509a074ad9f483fc213",
+    "src/compiler/impacts-programs.ts": "46a31a43274805518f6671f6960a5327bf5a36ec9552977618617547e9030ef8",
+    "native/impacts/manifest.json": "785c134db0e8e552af549f4ed8f9649d2cbd9dad67f263dc430020b18f8d736d",
+    "src/projectiles-meta.ts": "0a218a837df6eba51132589783ad021b1db3c7cef7f72a33d5672a80573db183",
+    "src/compiler/projectiles-programs.ts": "c1199122829dcf338c36d1ae1a13ea172ca30e778ef4c874e668e48a05977984",
+    "native/projectiles/manifest.json": "ac0b4bd7aaab41c3504165d2dcd4c33a6a04a483a234c9085108f2a7d3ecf2d4",
+    "src/nature-meta.ts": "7e58ed36e4d4f3b8b7cf7496fef98d8affae93a30293d11122110e8254477de6",
+    "src/compiler/nature-programs.ts": "2cb96658c40d83a11a3cd34a654cd1838114a4abf84a50169997a0c41aa27a07",
+    "native/nature/manifest.json": "03b0465f1945652ed9bec7e1e5b9f787d73475a2fa8eeff0e96b68731326e73e",
+    "src/critters-meta.ts": "2e7bf8b919c1a3f13556ebd32201a0cc6f4a5b8ab18dff8b601813653993193a",
+    "src/compiler/critters-programs.ts": "fffffba490615070d16f02d5eff445fd752ba81a36d36c9e6fd381e5dbc346a8",
+    "native/critters/manifest.json": "310cb35ea3a482c68072f23101a7be9e3602a8cd21f00ade06e4161060f2d4ff",
+    "src/app.ts": "205ddc390be6debf00eb4d52361ec3e6ca4c8db98aa9c0c86167678617789f9e",
+    "src/preview.ts": "61c950a197dec432576fa3c98127da93697784f5cefe91fd6cb8dc2aa77920c0",
+    "src/consumer.ts": "82a28760ea93a870205e69f4566a657c9e811210dcb244210cd6ae516f6505c4",
+    "src/catalog.ts": "6e9f756bb953999cbbab4aa32e49d0e200aa194f6b6235c842c85068aff5d13e",
+    "src/compiler/index.ts": "23e02ce6f97fb4f64b0a6b7ca346d39dc83302476c66dca65f14cd042a3125cd",
+    "src/export.ts": "3152f15e4c8eaade0e674e70db015a71f613c33325b2e5ab1ed873546eb911ad",
+    "src/hya-format.ts": "e22de42982f4d1edc3b743e0ca64d4afb04c3b507c14c3e7556cefdd1975a2f9",
+    "src/compile-async.ts": "579f4d95ce75d8190f4e80ddc4c9fbafffa2152c8c7e44d83f02055e27c2415e",
+    "src/compiler-worker.ts": "560ea426e1f257497186064c67a10702aa1e622a3dd940dc1610fb5906cf6dbe",
+    "scripts/complete-browser-qa.mjs": "3ed921b89bbe6de44b5d6cbc05980ddc151dce86e9b6e28e7cdc7b9aaf2649f7",
+    "scripts/build.mjs": "d096c99784f55699cb531e694c00d11b4588a42fe9b6dfdaee610fced13e0c19",
+    "src/moves-cues.ts": "299977c751d1f83566125d2f81bc01584c8b5e40427cdc28b4e2491beb6c3133",
+    "AGENTS.md": "1493c33a74d64e043b47b883663c60a808f2a79dcc2b6b0e369c19fdd76e7698",
+    "vendor/pixelfx/UPSTREAM.json": "211721b4b168ec005ab057e0441affe71e459659d99631670ad439e3a21bb5ac"
+  },
+  "bundleHashes": {
+    "chunks/opentype.module-Bm-G2bxo.js": "f52fbfe0b9dbd11c6b85738863923d4d0488eb0158b0619f62c946dc8e024089",
+    "chunks/preview-CLN-LO7Y.js": "bb8bfc2b76f52b69ccb9042f3d81870f779f41d411bab72de348f801c0b0d3e5",
+    "consumer.html": "94ec4a621ccfa9e4b10ba718932f08853787ffdbc75c2eea8fd441e287da80a6",
+    "consumer.js": "fc1500a42cd4c9537acb72803ac16e2da4bc9b32ec2fd3fe3ff3b4fee5eb765f",
+    "gallery.js": "5d62b57839e2e72f750670af461867790fdeef484a6ac1650da7dea2cfec09ca",
+    "index.html": "ff52edd16a4b46e0da057d13dd5a144776503d12e4f444cbe25a6956a2f26bed",
+    "style.css": "c8dd6559f1509174c1f034b551dffbe0484ff3ff855ecc743ef99596f0097d23",
+    "ui-theme.css": "6597f6ba7b35318b9a38f266ad54faccd3fe240c374bae240a42ea01551490bd"
+  },
+  "provenance": [
+    {
+      "kind": "cpu",
+      "path": "docs/complete-native-cpu-acceptance.json",
+      "sha256": "8439b9ddd19bc3509fb597f410e45909fc02a1e61eb032d36c0b189a8f3f6a0d"
+    },
+    {
+      "kind": "gpu",
+      "path": "docs/complete-native-gpu-acceptance.json",
+      "sha256": "81b97ea13e8d4d60bf853ee1cdfde0bae47bc25a6fdf08935b1bffd1a68bda57"
+    },
+    {
+      "kind": "browser",
+      "path": ".artifacts/complete-browser/report.json",
+      "sha256": "58431ab11a9d405103a4b76c45cef4f535f788e4a4f8b9a7a7e04cfa6f14467c"
+    },
+    {
+      "kind": "media",
+      "path": ".artifacts/complete-media/report.json",
+      "sha256": "4be7678a00f32af2d920729d0904eaed0299b4b3a0731876aa1ca8df78bc174b"
+    },
+    {
+      "kind": "paths",
+      "path": ".artifacts/complete-paths/report.json",
+      "sha256": "7f60d804432f896cee882e6d04d1ec2a4d4d8aeb1cd4da2745c90533412d7c95"
+    }
+  ],
+  "visualComparisons": [
+    {
+      "category": "ui",
+      "path": "docs/complete-ui-comparison.png",
+      "width": 1240,
+      "height": 1941,
+      "sha256": "33df123c77433ccd22723a351b61a6dd1d75c3de9843122ece4a4b96a175d6ef"
+    },
+    {
+      "category": "moves",
+      "path": "docs/complete-moves-comparison.png",
+      "width": 1240,
+      "height": 1941,
+      "sha256": "918abff61bcbd9c365f34d94a219264d9176c0544f0a2fb1e15c5f2f733da58c"
+    },
+    {
+      "category": "scifi",
+      "path": "docs/complete-scifi-comparison.png",
+      "width": 1240,
+      "height": 1941,
+      "sha256": "cc849a6675f92f75bfa2fd73bf8dd129008ae90052bedc543b62feaed3e6c7ba"
+    },
+    {
+      "category": "impacts",
+      "path": "docs/complete-impacts-comparison.png",
+      "width": 1240,
+      "height": 1941,
+      "sha256": "875eb0f8053fc67bc37c813ff0cd3bb7e5acee1755851c7189d5c436f1e65bb6"
+    },
+    {
+      "category": "projectiles",
+      "path": "docs/complete-projectiles-comparison.png",
+      "width": 1240,
+      "height": 2251,
+      "sha256": "b32908759d1ce14c436068ed08ff8c296a34b8231adbe1e3f0d6d69fb0609442"
+    },
+    {
+      "category": "nature",
+      "path": "docs/complete-nature-comparison.png",
+      "width": 1240,
+      "height": 2251,
+      "sha256": "10f2082a2773df4d4e4619efdb95ca97dbf8d4a4fd614cfedfd0de8a9a92c24f"
+    },
+    {
+      "category": "critters",
+      "path": "docs/complete-critters-comparison.png",
+      "width": 1240,
+      "height": 1941,
+      "sha256": "c02fb0fc1051cbea754610e41440821abe0c352559939449e968f3d4f9d64e5c"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "transitions/blinds",
+  "parameters": {
+    "light": 1,
+    "color": "#0b0a10",
+    "seed": 1,
+    "palette0": "#1a120c",
+    "palette1": "#33241a",
+    "palette2": "#5a4030",
+    "palette3": "#8a6848",
+    "palette4": "#c09a6a",
+    "palette5": "#e8cc98",
+    "palette6": "#fff0cc",
+    "palette7": "#ffffff"
+  }
+}

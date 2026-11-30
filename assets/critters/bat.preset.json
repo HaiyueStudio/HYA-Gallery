@@ -1,0 +1,20 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/bat",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0c0912",
+    "palette1": "#1f1629",
+    "palette2": "#382645",
+    "palette3": "#5b3f66",
+    "palette4": "#866089",
+    "palette5": "#b88fb0",
+    "palette6": "#e8cfe0",
+    "eyes0": "#8a1020",
+    "eyes1": "#ff3b30",
+    "eyes2": "#ffb04a",
+    "eyes3": "#fff0c0",
+    "seed": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/dagger-flurry",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1b1630",
+    "palette1": "#3a2f63",
+    "palette2": "#6150a3",
+    "palette3": "#9480d8",
+    "palette4": "#c7b8f5",
+    "palette5": "#efe9ff",
+    "palette6": "#ffffff",
+    "sparks0": "#ffffff",
+    "sparks1": "#efe9ff",
+    "sparks2": "#c7b8f5",
+    "sparks3": "#9480d8",
+    "seed": 12
+  }
+}

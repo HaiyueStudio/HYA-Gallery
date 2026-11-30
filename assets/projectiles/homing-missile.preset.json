@@ -1,0 +1,31 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "projectiles/homing-missile",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#8a1f17",
+    "palette2": "#c9281f",
+    "palette3": "#f2561d",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#ffe26b",
+    "palette7": "#fff3a6",
+    "palette8": "#ffffff",
+    "metal0": "#25243a",
+    "metal1": "#3e4058",
+    "metal2": "#61667f",
+    "metal3": "#8e97b0",
+    "metal4": "#c4cce0",
+    "smoke0": "#26222e",
+    "smoke1": "#3b3644",
+    "smoke2": "#544e5e",
+    "smoke3": "#6f6979",
+    "smoke4": "#8c8596",
+    "smoke5": "#aca5b5",
+    "smoke6": "#cbc4d2",
+    "stone": "#4a3f69",
+    "seed": 8
+  }
+}

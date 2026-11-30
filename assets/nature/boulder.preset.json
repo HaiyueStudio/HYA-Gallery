@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/boulder",
+  "parameters": {
+    "light": 1,
+    "palette0": "#100e12",
+    "palette1": "#1e1a22",
+    "palette2": "#302a36",
+    "palette3": "#463e4c",
+    "palette4": "#5e5464",
+    "palette5": "#7c7080",
+    "palette6": "#a0949e",
+    "palette7": "#cec4c8",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d",
+    "size": 11,
+    "seed": 11
+  }
+}

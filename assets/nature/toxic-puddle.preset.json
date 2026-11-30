@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/toxic-puddle",
+  "parameters": {
+    "light": 1,
+    "palette0": "#06070a",
+    "palette1": "#0c100c",
+    "palette2": "#141a10",
+    "palette3": "#1e2814",
+    "palette4": "#2e3c18",
+    "palette5": "#5a7a1c",
+    "palette6": "#a6d42a",
+    "palette7": "#ecff86",
+    "sheen0": "#2a1648",
+    "sheen1": "#5a2e8e",
+    "sheen2": "#1e7a86",
+    "sheen3": "#6adccc",
+    "width": 42,
+    "seed": 2
+  }
+}

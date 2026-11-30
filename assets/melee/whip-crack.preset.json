@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/whip-crack",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1a10",
+    "palette1": "#5c3a1e",
+    "palette2": "#9c6a34",
+    "palette3": "#d8a45a",
+    "palette4": "#ffd890",
+    "palette5": "#fff4d6",
+    "palette6": "#ffffff",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d",
+    "length": 76,
+    "seed": 3
+  }
+}

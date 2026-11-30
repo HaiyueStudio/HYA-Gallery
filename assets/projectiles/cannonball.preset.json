@@ -1,0 +1,30 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "projectiles/cannonball",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#8a1f17",
+    "palette2": "#c9281f",
+    "palette3": "#f2561d",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#ffe26b",
+    "palette7": "#fff3a6",
+    "palette8": "#ffffff",
+    "smoke0": "#3a3542",
+    "smoke1": "#55505e",
+    "smoke2": "#736d7c",
+    "smoke3": "#938d9b",
+    "smoke4": "#b3adba",
+    "smoke5": "#d2cdd6",
+    "smoke6": "#ece8ee",
+    "iron0": "#141218",
+    "iron1": "#2c2a34",
+    "iron2": "#4c4a58",
+    "iron3": "#8a8898",
+    "height": 12,
+    "seed": 4
+  }
+}

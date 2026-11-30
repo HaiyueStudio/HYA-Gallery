@@ -1,3 +1,5 @@
+import {COMPLETE_MASK_EFFECTS} from './complete-catalog.ts';
+import {MAGIC_MASK_EFFECTS} from './magic-catalog.ts';
 import {encodeHyaResourcePack,decodeHyaResourcePack,isHyaResourcePack,encodeHyaDataUri,hyaResourceSha256,type HyaResourcePack} from '@haiyue/animation-spec';
 import {inspectEmbeddedMedia,normalizeAttachments,MEDIA_LIMITS,type MediaAttachment} from './media.ts';
 import {HYA_PARSE_OPTIONS,MAX_HYA_BYTES} from './hya-format.ts';
@@ -38,7 +40,7 @@ selectOptions('background',[{label:'网格',value:'grid'},{label:'深色',value:
 selectOptions('zoom',[.75,1,1.5,2].map(n=>({label:`${n}×`,value:String(n)})),'1');
 selectOptions('preview-subject',[{label:'纯特效',value:''},...EFFECTS.filter(e=>e.category==='actors').map(e=>({label:e.name,value:e.id}))],'');
 selectOptions('category-filter',[{label:`全部分类（${EFFECTS.length}）`,value:'all'},...CATEGORIES.map(c=>({label:c.name,value:c.id}))],'all');
-set('effect-total',String(EFFECTS.length));set('migration-status',`天气 / 火焰 / 冰霜 / 雷电 / 黑暗 / 爆炸 69 项原生还原 · 2 项独立角色/靶子 · ${EFFECTS.filter(e=>!e.sourceMatched).length} 项原生原型 · ${PENDING_EFFECTS.length} 项待原生迁移`);set('library-description',`${EFFECTS.length} 项原生素材 · ${PENDING_EFFECTS.length} 项待原生迁移`);
+set('effect-total',String(EFFECTS.length));set('migration-status',`244 项原版原生还原 · 2 项独立角色/靶子 · ${EFFECTS.filter(e=>!e.sourceMatched).length} 项原生原型 · ${PENDING_EFFECTS.length} 项待原生迁移`);set('library-description',`${EFFECTS.length} 项原生素材 · ${PENDING_EFFECTS.length} 项待原生迁移`);
 const preview=new HyaPreview($<HTMLCanvasElement>('canvas'));
 function syncSubject():void{const id=$<HYSelect>('preview-subject').value;preview.setSubject(id?compileEffect(EFFECTS.find(e=>e.id===id)!,{},id==='actors/ice-caster'?actor:undefined).binary:null);document.body.dataset.subject=id;}
 $('preview-subject').addEventListener('value-change',syncSubject);
@@ -85,7 +87,7 @@ function renderDetails():void{
   $('media-tools').hidden=false;renderMedia();disable('reset',false);disable('save-preset',false);disable('copy-preset',false);
   const mode=$('parameters').previousElementSibling?.querySelector('span');if(mode)mode.textContent='修改后自动生成';
   set('selected-name',effect.name);set('selected-english',effect.english);set('stage-id',effect.id);set('detail-name',effect.name);set('detail-category',effect.categoryName);set('detail-description',effect.description);set('duration',`${effect.duration.toFixed(2)} s`);set('loop-label',effect.loop?'循环':'单次');$('effect-dot').style.background=effect.color;
-  $('actor-tools').hidden=!['ice/freeze','actors/ice-caster','lightning/electrified','lightning/charge-up','lightning/thunderclap','shadow/curse','shadow/life-steal'].includes(effect.id);set('actor-name',actor?'已使用自定义角色像素':effect.id!=='actors/ice-caster'?'默认轮廓 · 不包含角色底图':'独立角色 · 可替换 PNG');
+  $('actor-tools').hidden=!['ice/freeze','actors/ice-caster','lightning/electrified','lightning/charge-up','lightning/thunderclap','shadow/curse','shadow/life-steal',...MAGIC_MASK_EFFECTS,...COMPLETE_MASK_EFFECTS].includes(effect.id);set('actor-name',actor?'已使用自定义角色像素':effect.id!=='actors/ice-caster'?'默认轮廓 · 不包含角色底图':'独立角色 · 可替换 PNG');
   $('parameters').replaceChildren();
   for(const parameter of effect.parameters){
     const field=document.createElement('hy-form-item');field.setAttribute('label',parameter.label);const row=document.createElement('div');row.className='parameter-control';
@@ -98,7 +100,7 @@ function renderDetails():void{
     } else if(parameter.type==='boolean'){
       const input=document.createElement('hy-switch') as HYSwitch;input.checked=Boolean(params[parameter.key]);input.setAttribute('aria-label',parameter.label);input.addEventListener('checked-change',event=>{params[parameter.key]=detail<{checked:boolean}>(event).checked;schedule();});row.append(input);
     } else {
-      const input=document.createElement('hy-input') as HYInput;input.value=params[parameter.key] as string;input.setAttribute('aria-label',parameter.label);input.setAttribute('maxlength','12');onInput(input,value=>{if(params[parameter.key]===value)return;params[parameter.key]=value;schedule();});row.append(input);
+      const input=document.createElement('hy-input') as HYInput;input.value=params[parameter.key] as string;input.setAttribute('aria-label',parameter.label);input.setAttribute('maxlength',String(parameter.maxLength??12));onInput(input,value=>{if(params[parameter.key]===value)return;params[parameter.key]=value;schedule();});row.append(input);
     }
     field.append(row);$('parameters').append(field);
   }

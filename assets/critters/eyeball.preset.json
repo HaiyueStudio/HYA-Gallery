@@ -1,0 +1,26 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/eyeball",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1420",
+    "palette1": "#6a3040",
+    "palette2": "#b07078",
+    "palette3": "#dcbcb4",
+    "palette4": "#f4e9de",
+    "palette5": "#ffffff",
+    "flesh0": "#1e0c16",
+    "flesh1": "#4a1a2c",
+    "flesh2": "#7c2c40",
+    "flesh3": "#b04a58",
+    "flesh4": "#e07a80",
+    "iris0": "#0c2a14",
+    "iris1": "#1f6a2a",
+    "iris2": "#3fae3a",
+    "iris3": "#9be05a",
+    "iris4": "#e8ffb0",
+    "hover": 48,
+    "seed": 1
+  }
+}

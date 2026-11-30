@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/heart-pickup",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a0408",
+    "palette1": "#4a0a14",
+    "palette2": "#8a1222",
+    "palette3": "#d02436",
+    "palette4": "#ff4a56",
+    "palette5": "#ff8a8e",
+    "palette6": "#ffd0cc",
+    "palette7": "#ffffff",
+    "seed": 4
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/key-glint",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0e1018",
+    "palette1": "#222838",
+    "palette2": "#3c4660",
+    "palette3": "#5e6d8e",
+    "palette4": "#8c9cbc",
+    "palette5": "#bccae2",
+    "palette6": "#e6eeff",
+    "palette7": "#ffffff",
+    "seed": 7
+  }
+}

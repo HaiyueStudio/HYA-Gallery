@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/xp-orb",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0c1806",
+    "palette1": "#1e3a0a",
+    "palette2": "#36620e",
+    "palette3": "#5c9614",
+    "palette4": "#8cd024",
+    "palette5": "#c4f060",
+    "palette6": "#effcc0",
+    "palette7": "#ffffff",
+    "seed": 2
+  }
+}

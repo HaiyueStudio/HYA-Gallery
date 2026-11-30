@@ -3,10 +3,15 @@
   "version": 1,
   "effectId": "holy/heal",
   "parameters": {
-    "color": "#80efba",
-    "rise": 65,
-    "motes": 32,
-    "actor": true,
-    "seed": 7
+    "light": 1,
+    "palette0": "#3d2027",
+    "palette1": "#7d3f35",
+    "palette2": "#c97a4a",
+    "palette3": "#f2b46a",
+    "palette4": "#ffd994",
+    "palette5": "#fff0cf",
+    "palette6": "#fffaf2",
+    "palette7": "#ffffff",
+    "seed": 2
   }
 }

@@ -1,0 +1,25 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/healing-bloom",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0c1a10",
+    "palette1": "#173a1a",
+    "palette2": "#24582a",
+    "palette3": "#357a34",
+    "palette4": "#52a03e",
+    "palette5": "#86c84e",
+    "palette6": "#c4ec7a",
+    "palette7": "#f4ffd0",
+    "petal0": "#4a1a3a",
+    "petal1": "#a8406e",
+    "petal2": "#ec8ab0",
+    "petal3": "#ffd8e8",
+    "heart0": "#a8641a",
+    "heart1": "#f0b42e",
+    "heart2": "#ffe680",
+    "heart3": "#fffbe0",
+    "seed": 4
+  }
+}

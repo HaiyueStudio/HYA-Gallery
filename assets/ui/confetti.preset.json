@@ -1,0 +1,16 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ui/confetti",
+  "parameters": {
+    "light": 1,
+    "palette0": "#ff4a5a",
+    "palette1": "#ff9a2a",
+    "palette2": "#ffe03c",
+    "palette3": "#5ad84a",
+    "palette4": "#3cc8ff",
+    "palette5": "#7a6cff",
+    "palette6": "#f53cd1",
+    "seed": 11
+  }
+}

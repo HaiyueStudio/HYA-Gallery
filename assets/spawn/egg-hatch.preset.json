@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/egg-hatch",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1e1826",
+    "palette1": "#4a3e52",
+    "palette2": "#857684",
+    "palette3": "#c4b4ac",
+    "palette4": "#ece0d2",
+    "palette5": "#fffaf0",
+    "glow0": "#ff8a2a",
+    "glow1": "#ffd25a",
+    "glow2": "#fff3c0",
+    "speckle": "#9a6a52",
+    "seed": 31
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "projectiles/plasma-shot",
+  "parameters": {
+    "light": 1,
+    "palette0": "#061a1c",
+    "palette1": "#0b3b34",
+    "palette2": "#0f6a4a",
+    "palette3": "#18a05a",
+    "palette4": "#3fd46a",
+    "palette5": "#8cf57e",
+    "palette6": "#d6ffc4",
+    "palette7": "#ffffff",
+    "size": 6,
+    "speed": 200,
+    "seed": 3
+  }
+}

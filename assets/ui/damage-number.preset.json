@@ -3,10 +3,16 @@
   "version": 1,
   "effectId": "ui/damage-number",
   "parameters": {
-    "color": "#ff657f",
-    "text": "-128",
-    "size": 4,
-    "sparks": 22,
-    "seed": 7
+    "light": 1,
+    "palette0": "#1a0508",
+    "palette1": "#4a0b12",
+    "palette2": "#8c1420",
+    "palette3": "#d42a2e",
+    "palette4": "#ff5a4a",
+    "palette5": "#ff9a86",
+    "palette6": "#ffd8cc",
+    "palette7": "#ffffff",
+    "text": "-27",
+    "seed": 2
   }
 }

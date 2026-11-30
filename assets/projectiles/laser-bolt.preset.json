@@ -3,10 +3,16 @@
   "version": 1,
   "effectId": "projectiles/laser-bolt",
   "parameters": {
-    "color": "#5de4ff",
-    "distance": 184,
-    "width": 5,
-    "sparks": 24,
-    "seed": 7
+    "light": 1,
+    "palette0": "#2a0610",
+    "palette1": "#5c0d1c",
+    "palette2": "#9a1428",
+    "palette3": "#d8243a",
+    "palette4": "#ff4d5e",
+    "palette5": "#ff8a94",
+    "palette6": "#ffd0d4",
+    "palette7": "#ffffff",
+    "length": 40,
+    "seed": 2
   }
 }

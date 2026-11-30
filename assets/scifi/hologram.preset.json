@@ -1,0 +1,24 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/hologram",
+  "parameters": {
+    "light": 1,
+    "palette0": "#050c1e",
+    "palette1": "#0a1f48",
+    "palette2": "#123b80",
+    "palette3": "#1d64b8",
+    "palette4": "#2e98e8",
+    "palette5": "#6cd0ff",
+    "palette6": "#c8f0ff",
+    "palette7": "#ffffff",
+    "metal0": "#0e0d14",
+    "metal1": "#1e1c27",
+    "metal2": "#312e3e",
+    "metal3": "#4b4759",
+    "metal4": "#6f6a82",
+    "metal5": "#9d98b0",
+    "split": "#ff4fd8",
+    "seed": 21
+  }
+}

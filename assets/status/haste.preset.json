@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/haste",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4c25ab",
+    "palette1": "#773ae4",
+    "palette2": "#5b6cff",
+    "palette3": "#5eb0ff",
+    "palette4": "#a3dcff",
+    "palette5": "#ccf6ff",
+    "palette6": "#ffffff",
+    "dust": "#8a8090",
+    "seed": 4
+  }
+}

@@ -1,0 +1,1602 @@
+{
+  "partial": true,
+  "filter": "^(water melee transitions cold imports preserve palette seed geometry and isolated game instances|standalone game loads every native HYA, local edits and independent instances|weather palette, seed, light and density remain editable after cold HYA/preset import|all twelve weather HYA run in an independent game with two isolated workers and disposal|fire palette, seed, light and numeric controls remain editable after cold HYA/preset import|all twelve fire HYA run in an independent game with two isolated workers and disposal|fire ring pure/performance and flamethrower original/refined modes export editable native HYA|ice palette, seed, light and numeric controls remain editable after cold HYA/preset import|all ten ice HYA run in an independent game with two isolated workers and disposal|lightning palette, seed, light and numeric controls remain editable after cold HYA/preset import|all eleven lightning HYA run in an independent game with two isolated workers and disposal|shadow and explosion palettes, seed, light, text and size survive cold HYA/preset import|all twenty-four shadow and explosion HYA run in an independent game with isolated workers and disposal|custom freeze silhouettes and independent custom actors survive PNG, HYA and preset round trips|custom electrical and shadow overlays run with interchangeable independent game subjects|subjects can be swapped in Gallery and a game without changing pure skill exports|subject origins align feet with the skill in screen-down and world-up coordinates, including mirror)$",
+  "startedAt": "2026-11-29T14:17:23.687Z",
+  "base": "http://127.0.0.1:62553",
+  "effects": 117,
+  "categories": 22,
+  "batchTwo": [
+    "scifi/force-field",
+    "impacts/parry",
+    "projectiles/laser-bolt",
+    "spawn/respawn-beam",
+    "arcane/rune-circle",
+    "holy/heal",
+    "status/poisoned",
+    "nature/leaf-storm",
+    "pickups/coin-spin",
+    "critters/butterfly"
+  ],
+  "checks": [
+    {
+      "name": "water melee transitions cold imports preserve palette seed geometry and isolated game instances",
+      "status": "passed",
+      "durationMs": 464061,
+      "detail": [
+        {
+          "id": "melee/claw-swipe",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 45127,
+          "sha256": "918bfdf33b2b716437db4d3166d56cf59ec15a189b463f54f353df8f93700b36"
+        },
+        {
+          "id": "melee/dagger-flurry",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 46743,
+          "sha256": "17a894ab7dae32c082300a1832c5d403911d126b0f7aae93e5c5de8c5c837663"
+        },
+        {
+          "id": "melee/double-slash",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 47281,
+          "sha256": "5bdfb9f9eb1c06c76c86f37cd6d22fe8bf01bfba84b9bf88cec451486f3374d0"
+        },
+        {
+          "id": "melee/hammer-smash",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 53256,
+          "sha256": "4d4944fb072f5179a6e8960933703322f022c1e711af327b6adb5b4e7501c7b7"
+        },
+        {
+          "id": "melee/heavy-cleave",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 53919,
+          "sha256": "07378baaabc6182db8a7cde87ae28fa26fd8b81ba28fcecaa1b7586d434800de"
+        },
+        {
+          "id": "melee/scythe-reap",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 44244,
+          "sha256": "138cfbbc15eed910f02aab51ad6ecce6c1557c1c40b683683d7eeb229789556b"
+        },
+        {
+          "id": "melee/spear-sweep",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 44250,
+          "sha256": "0ca7a11e39807c039c626ca08606e16bd93f62cb84ed43ac65c170da137501fa"
+        },
+        {
+          "id": "melee/spin-slash",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 45113,
+          "sha256": "e13f02f789349e7e185963f5dee1f5b8eccb7cb1f244c34dfa3a75f3ab61236b"
+        },
+        {
+          "id": "melee/sword-slash",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 40453,
+          "sha256": "5ad5275e71629103e280fe544e361779960354f2a627144693d4a2a08afe5419"
+        },
+        {
+          "id": "melee/thrust",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 42051,
+          "sha256": "2ac3a571a117388f5ec3138d8b44cf81416c396dd7bc0973ee037c2b9330b4ea"
+        },
+        {
+          "id": "melee/uppercut",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 46211,
+          "sha256": "2b07bedf7a612508b3ecf011a505f6713abb58c772654dd5b95ca3fd16bb2941"
+        },
+        {
+          "id": "melee/whip-crack",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 42285,
+          "sha256": "8a2c0323e690fc492285f56d914fc21b2e4bff491974a703820cccb8b556ad22"
+        },
+        {
+          "id": "water/bubbles",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 33759,
+          "sha256": "20639291436b7d841761fc83015018b940d2e53c22fc0a7d364996c3903821f4"
+        },
+        {
+          "id": "water/drip",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 35020,
+          "sha256": "204d79a424906f312f1e9638f13ebe0c8151706d610b5df1a6268571e8698551"
+        },
+        {
+          "id": "water/fountain",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 39106,
+          "sha256": "0ebe4f32e2c8d23303d625110656e18dad47121dd0dd117fb30cda5efc4f0eac"
+        },
+        {
+          "id": "water/geyser",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 64086,
+          "sha256": "0dfb6b177529cba5f5b94faabdfff29b6201a149c54427a0b139c8a4525fec62"
+        },
+        {
+          "id": "water/rain-splash",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 36795,
+          "sha256": "51cc733cc7ee919c488f13fcb1dd30cc7bb133b271757706e002699a3db90b82"
+        },
+        {
+          "id": "water/ripples",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 31435,
+          "sha256": "0c35d91103547d25d6b737355f10ac72626df7f8679c5278ecd157a5ff979c35"
+        },
+        {
+          "id": "water/splash",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 63695,
+          "sha256": "4273740ebcefbebed73c5f7d823b3cfff79554c3247191587dbc5ddc372200cd"
+        },
+        {
+          "id": "water/water-jet",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 32484,
+          "sha256": "e93000a8b5e68cae7ac2192d845b0b0b3bf9bad0dac0221dd5490983518b8588"
+        },
+        {
+          "id": "water/water-orb",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 35056,
+          "sha256": "956cef9a8ecae7dc0752c794e9c65ebc135249e717a76e9ab8524d9714200690"
+        },
+        {
+          "id": "water/waterfall",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 51038,
+          "sha256": "af4e847b76bcd0165ef10f01f66dc5f00a4615dfafae676054f944490bfbe528"
+        },
+        {
+          "id": "water/wave-crash",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 56459,
+          "sha256": "dff87fc96afcc06d48bfcdd1b27e1dbaca79a71df03c6f27814f0f01b497bc5e"
+        },
+        {
+          "id": "water/whirlpool",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 31207,
+          "sha256": "0de9f43074947069234dafe7cdc962f8fec352016756f4af638b5326d96a5602"
+        },
+        {
+          "id": "transitions/blinds",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 35242,
+          "sha256": "90f7feaed7e451389ea785eb7ac858dc52b9d7b88aacd9428e4a3fa6b93a2dc8"
+        },
+        {
+          "id": "transitions/burn-away",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 50230,
+          "sha256": "99e99ee2095ce60b2fa87a8feb24d16fb7085a0a4d6957f5118d94210e8f58c7"
+        },
+        {
+          "id": "transitions/crt-off",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 30943,
+          "sha256": "f8db0246342debf057dcb06374f91f9aa1f9bfcb6c923c43a5b46f267c383fdc"
+        },
+        {
+          "id": "transitions/diamond-wipe",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 32265,
+          "sha256": "1d5749cd9650fddba852ad535cbb758367db6457bf92cc3da02bf1618b3e020d"
+        },
+        {
+          "id": "transitions/glitch-wipe",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 32934,
+          "sha256": "924d649d5ae683ce1a27834eff978d90738d240a5746b92be9d2f1ae0c391ab0"
+        },
+        {
+          "id": "transitions/iris",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 42040,
+          "sha256": "96f4e867587aa6d45b696101ea084f9a7201ddf8c6b5205f051e2815475fe4c0"
+        },
+        {
+          "id": "transitions/pixel-dissolve",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 35692,
+          "sha256": "400c1b0fd10c08637fe1759a414fb6140990d2f32be0dbb1a35d27ab8a34d082"
+        },
+        {
+          "id": "transitions/shatter-wipe",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 56064,
+          "sha256": "18718a55b57dba84d8af8e3a03dc5e36bd7bab4ee82563359b10c96193420a1b"
+        },
+        {
+          "id": "transitions/slash-wipe",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 46271,
+          "sha256": "17aebe2f0977bea2bf0f687e36b7f2205a9e401f0c4fb80fa148721558ed5431"
+        },
+        {
+          "id": "transitions/star-iris",
+          "coldHya": true,
+          "coldPreset": true,
+          "independentInstances": true,
+          "separateSubject": true,
+          "bytes": 41745,
+          "sha256": "0d5ee48c63da346018363eb01ea09d6ee71238a96b579cf10cefac4b42a3d7df"
+        }
+      ]
+    },
+    {
+      "name": "standalone game loads every native HYA, local edits and independent instances",
+      "status": "passed",
+      "durationMs": 54811,
+      "detail": {
+        "loaded": 117,
+        "localSha256": "ce0aa487dcd253f3eb23ea0001841f101f24875071b68c6fd8cdb7c447b66b4c",
+        "instancesReleased": true,
+        "atlasRejected": true
+      }
+    },
+    {
+      "name": "weather palette, seed, light and density remain editable after cold HYA/preset import",
+      "status": "passed",
+      "durationMs": 98615,
+      "detail": [
+        {
+          "id": "weather/rain",
+          "bytes": 36611,
+          "sha256": "ddd8a33b6d2e3f75c5c4f577205ddcfef45d98d6f8443756c50663ae375f58b0",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/snow",
+          "bytes": 28546,
+          "sha256": "ccc6b331d40a6967bda65b358cbb87cbf07b806b0da2e755418e2aea90f670d4",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/blizzard",
+          "bytes": 34356,
+          "sha256": "ff2cf4242140dce92f1fe94705f87101651545e9a861900979eab1fbdc4c93bf",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/storm",
+          "bytes": 47661,
+          "sha256": "b901d85207c325f5fb64d7b7492fe707805fb6d1c8775919c9ca02d88bd03b98",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/fog",
+          "bytes": 32829,
+          "sha256": "7844500282f45cba44a97185fdd6f0ec9b03be72527a24a4b3da75c8e24d4ca0",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/clouds",
+          "bytes": 28137,
+          "sha256": "208aac5a5f36b0fc14f66075b09795f1deb1577b2687e8879d113d36329de3dc",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/aurora",
+          "bytes": 36953,
+          "sha256": "0f61fd28c1bd267ed144ee754b5a33fbb7c61a22525eacde56a5809171eebe07",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/shooting-stars",
+          "bytes": 29566,
+          "sha256": "e680afc027636b14a1adb24cc37098a4af103b8b8e7274af7b008062af0fa57b",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/god-rays",
+          "bytes": 27771,
+          "sha256": "a80df23af953da76518cc3ef06c123b1881566dd2be135620a169bd09cc0f527",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/fireflies",
+          "bytes": 29780,
+          "sha256": "265c03a26724e1ea988bf098721400736c0f894e35cef57c4ef697f5f9d6bbee",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/cherry-blossoms",
+          "bytes": 27748,
+          "sha256": "213abfdef90f37c3614d485e23e5aa5827164fc2a6c72c6590e74138d3ea207d",
+          "coldEditable": true
+        },
+        {
+          "id": "weather/falling-leaves",
+          "bytes": 28572,
+          "sha256": "fa23fea7c7dae9951d5b80bb5fd402818bc05bcdeab18a1108fcbcbc487838dc",
+          "coldEditable": true
+        }
+      ]
+    },
+    {
+      "name": "all twelve weather HYA run in an independent game with two isolated workers and disposal",
+      "status": "passed",
+      "durationMs": 11855,
+      "detail": {
+        "effects": [
+          {
+            "id": "weather/rain",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/snow",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/blizzard",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/storm",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/fog",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/clouds",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/aurora",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/shooting-stars",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/god-rays",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/fireflies",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/cherry-blossoms",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "weather/falling-leaves",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          }
+        ],
+        "workersAfterNativeGeometrySwitch": 0
+      }
+    },
+    {
+      "name": "fire palette, seed, light and numeric controls remain editable after cold HYA/preset import",
+      "status": "passed",
+      "durationMs": 133256,
+      "detail": [
+        {
+          "id": "fire/campfire",
+          "bytes": 40063,
+          "sha256": "1f2ed15e1d115eef45896199fb49c67abc2e029623665caf2dc257c3f6a6ed36",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/torch",
+          "bytes": 36869,
+          "sha256": "5db3b791563e938be27f2ad562af98adb6e8bfb8ece596209936512d767af83c",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/candle",
+          "bytes": 33260,
+          "sha256": "0e64e8ce66336b99d25aa84d7af100b361e2796d44cbfd5117a53a746273705d",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/brazier",
+          "bytes": 39402,
+          "sha256": "a1cc403a8f86a8dd6f6305d880adcbe2509f91da54d6f093061604853dffada8",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/spirit-flame",
+          "bytes": 30304,
+          "sha256": "8bd362a934788b40cd720b087f31ce7f5bd8e77d59c5b0ec2efbb2ffd98e13ba",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/fireball",
+          "bytes": 36823,
+          "sha256": "ce467efbe16dd43f0841192e8ffcd1e6c8b577408ae6d26da28da34b759e6656",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/fire-breath",
+          "bytes": 35630,
+          "sha256": "4cf0e9be0a29f74464c4828f30903df8050e7098b2d298a346005745a54ecf42",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/flamethrower",
+          "bytes": 36694,
+          "sha256": "278e5ef7aa5fc49699a324ed2e8b14c06da3e0b7b92064890b17b421a076c921",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/fire-tornado",
+          "bytes": 33599,
+          "sha256": "3430f24c1962f5967f6e6af9f7a7d3fd7d140f88df59436c0ad6874aa66836dd",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/fire-ring",
+          "bytes": 72266,
+          "sha256": "30ec596c195e3d10b3f18185d357e0f56f7270f53ac72e8b411bb97c0a1d9778",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/flame-pillar",
+          "bytes": 45197,
+          "sha256": "ca60242b9b96ae04c822c58198a51945c338c9924189458d0871bedbd28b5275",
+          "coldEditable": true
+        },
+        {
+          "id": "fire/meteor",
+          "bytes": 45869,
+          "sha256": "4e3093f2e55758406a9b107ec909339a1efff146345e7b6a36b43754ebb4cc36",
+          "coldEditable": true
+        }
+      ]
+    },
+    {
+      "name": "all twelve fire HYA run in an independent game with two isolated workers and disposal",
+      "status": "passed",
+      "durationMs": 20577,
+      "detail": {
+        "effects": [
+          {
+            "id": "fire/campfire",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/torch",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/candle",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/brazier",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/spirit-flame",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/fireball",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/fire-breath",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/flamethrower",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/fire-tornado",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/fire-ring",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/flame-pillar",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "fire/meteor",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          }
+        ],
+        "workersAfterNativeGeometrySwitch": 0
+      }
+    },
+    {
+      "name": "fire ring pure/performance and flamethrower original/refined modes export editable native HYA",
+      "status": "passed",
+      "durationMs": 18201,
+      "detail": [
+        {
+          "id": "fire/fire-ring",
+          "performance": false,
+          "duration": 3.933333333333333,
+          "sha256": "c821133f380d2904edbdf5338378bb494412377f7967b18abf4e70479c357efc"
+        },
+        {
+          "id": "fire/fire-ring",
+          "performance": true,
+          "duration": 4.4,
+          "sha256": "164913b9fec6c944138c165cbcd7e718150a2302043dcadf600029381c241aa0"
+        },
+        {
+          "id": "fire/flamethrower",
+          "tipBlend": 0,
+          "sha256": "12493a12d0da04c889af1c71c94d85dccaaf03c6852af185d70d2aa3c9a463ae"
+        },
+        {
+          "id": "fire/flamethrower",
+          "tipBlend": 40,
+          "sha256": "9b6243c04b4fb1e50a66dc75d0cc67a8b448f0fd3785b6537584c6b8e30e75c2"
+        }
+      ]
+    },
+    {
+      "name": "ice palette, seed, light and numeric controls remain editable after cold HYA/preset import",
+      "status": "passed",
+      "durationMs": 83846,
+      "detail": [
+        {
+          "id": "ice/freeze",
+          "bytes": 65008,
+          "sha256": "3ae287e2eac4a0215b639c31aabf4673240508dee2f594c22485c9e894f4cc3b",
+          "coldEditable": true
+        },
+        {
+          "id": "ice/frost-nova",
+          "bytes": 46056,
+          "sha256": "8cc7b8a7d5068ed9a9ddc3655678ceacd98f1089afc85a0c43e806e1f12bd66e",
+          "coldEditable": true
+        },
+        {
+          "id": "ice/ice-spikes",
+          "bytes": 53317,
+          "sha256": "264e13833f6f8d5d7372dc72e10b7ccedfba031c29e757ee5d9f8e5203fc6db0",
+          "coldEditable": true
+        },
+        {
+          "id": "ice/ice-shatter",
+          "bytes": 55329,
+          "sha256": "5b6df6cbe22e33b79b730a98e9ed9cf4dca2f48a64431ef04158fbddba4b12a1",
+          "coldEditable": true
+        },
+        {
+          "id": "ice/icicle-fall",
+          "bytes": 52105,
+          "sha256": "3bf1d30eec03fcc5ea1314e5691687c28fdd35626d2250c927844645b4aa1cce",
+          "coldEditable": true
+        },
+        {
+          "id": "ice/snowflake-burst",
+          "bytes": 41311,
+          "sha256": "09b28013128daa1ed319d37ff415f9beb636c4020494bb5f4a4efa6e8ca558f4",
+          "coldEditable": true
+        },
+        {
+          "id": "ice/ice-crystal",
+          "bytes": 34046,
+          "sha256": "0203befe58c39d0c26346979b5fd37bf2b95bdda3f1bb7cf5179614c6555500a",
+          "coldEditable": true
+        },
+        {
+          "id": "ice/ice-lance",
+          "bytes": 32914,
+          "sha256": "e97481de5ce45e1738fb0d35a191cdadb3a55076bcd028de0359ac54a8565418",
+          "coldEditable": true
+        },
+        {
+          "id": "ice/frost-breath",
+          "bytes": 35141,
+          "sha256": "55c3f22082315e7af26ebf459a9c2c157e05a86cdd17deb428169d450bcd6800",
+          "coldEditable": true
+        },
+        {
+          "id": "ice/blizzard-vortex",
+          "bytes": 32142,
+          "sha256": "192ea17b66568f8bf20ce7336e9f780184ec083a095159559fb794992241e8ca",
+          "coldEditable": true
+        }
+      ]
+    },
+    {
+      "name": "all ten ice HYA run in an independent game with two isolated workers and disposal",
+      "status": "passed",
+      "durationMs": 23070,
+      "detail": {
+        "effects": [
+          {
+            "id": "ice/freeze",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "ice/frost-nova",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "ice/ice-spikes",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "ice/ice-shatter",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "ice/icicle-fall",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "ice/snowflake-burst",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "ice/ice-crystal",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "ice/ice-lance",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "ice/frost-breath",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "ice/blizzard-vortex",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          }
+        ],
+        "workersAfterNativeGeometrySwitch": 0
+      }
+    },
+    {
+      "name": "lightning palette, seed, light and numeric controls remain editable after cold HYA/preset import",
+      "status": "passed",
+      "durationMs": 101708,
+      "detail": [
+        {
+          "id": "lightning/ball-lightning",
+          "bytes": 34998,
+          "sha256": "b621d5622a2336e38a39667e2c4bba19f8469f1a0e06994fb9c6f4c8cd12e6d3",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/chain-lightning",
+          "bytes": 46792,
+          "sha256": "524d90000c795ca51c05bde9f12b9167b736d472829e7e90e635c4b16b95f199",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/charge-up",
+          "bytes": 48674,
+          "sha256": "0c9393036e02d0e22e1f4fc9d7641e1b0e0e4d58fcaa9afc35c92160f64b137a",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/electrified",
+          "bytes": 36386,
+          "sha256": "884fda4599638dfaebfcfd609a23b7bc55699c7521c84d232b868911f811af7e",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/lightning-strike",
+          "bytes": 50855,
+          "sha256": "46d4ba2e22d8bcc6914ad9af8ee7c5570e02c30260c72255ae7786db8922ebb0",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/plasma-ball",
+          "bytes": 33429,
+          "sha256": "3b36ea7d9a3f4d63d5c0e186d707da9bf5f068082b7fc1e271c9e26f3d9b2b10",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/spark-arc",
+          "bytes": 37804,
+          "sha256": "ae979d828d6e77dd5ca4a2ae22d492fe3e83d82eb70b0d51fa9c714d834ad22e",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/storm-cloud",
+          "bytes": 40788,
+          "sha256": "817a3d84246afcb08f711318426ef1d7d1fd09f066f4c28ff0ff6acb24df7c6a",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/tesla-coil",
+          "bytes": 42421,
+          "sha256": "dab6160f2bd9935ec8a7ddef687f6436b3a464e924a2a6d39b5ea70d73aa66c9",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/thunderclap",
+          "bytes": 48954,
+          "sha256": "b34ef292a12150cba460903d51fab7a0e983ee8df98863150a835a6e6cab579d",
+          "coldEditable": true
+        },
+        {
+          "id": "lightning/zap-hit",
+          "bytes": 43801,
+          "sha256": "632eca2c7e71700c45a057cbd9f79c88df0cac956a8f932e02e7ad22ae5377dc",
+          "coldEditable": true
+        }
+      ]
+    },
+    {
+      "name": "all eleven lightning HYA run in an independent game with two isolated workers and disposal",
+      "status": "passed",
+      "durationMs": 13811,
+      "detail": {
+        "effects": [
+          {
+            "id": "lightning/ball-lightning",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/chain-lightning",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/charge-up",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/electrified",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/lightning-strike",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/plasma-ball",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/spark-arc",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/storm-cloud",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/tesla-coil",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/thunderclap",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "lightning/zap-hit",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          }
+        ],
+        "workersAfterNativeGeometrySwitch": 0
+      }
+    },
+    {
+      "name": "shadow and explosion palettes, seed, light, text and size survive cold HYA/preset import",
+      "status": "passed",
+      "durationMs": 277625,
+      "detail": [
+        {
+          "id": "shadow/black-hole",
+          "bytes": 33714,
+          "sha256": "b0fe5606603f49a8ca2a1b688d8b962f65d6c14caa161c83017ef2ecd71f925e",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/curse",
+          "bytes": 56638,
+          "sha256": "51d0440f4b1b78c9740bfdee4d5c247fdad1fdd202703b57b089ad84e1c778de",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/dark-explosion",
+          "bytes": 57228,
+          "sha256": "82536f0dd37066a92079c77d0915e474d302a17665a31bdae47417f373c62391",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/eclipse",
+          "bytes": 30711,
+          "sha256": "11fb70f77823e2da8bdc871a0148eb10f79eb65be36ac1fd846ce674178a2191",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/grasping-hands",
+          "bytes": 49831,
+          "sha256": "808db5d281723acfff387f5e1203b759a11b40ab7161eb7dc9ca5cf498c2b473",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/hex-sigil",
+          "bytes": 47198,
+          "sha256": "469b0461023ea8cf59a3e85333fa7b9cfb4627ddc288b6638172b7886a5c175f",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/life-steal",
+          "bytes": 43898,
+          "sha256": "aacb280baaaf53c4b7026e85276127c42560d37148ec08faec306d6b85beb735",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/necro-skulls",
+          "bytes": 32723,
+          "sha256": "b177ee80f3eee17cc8863e33d12dac99b4acf539cc86b5ea597a0ba8b5f9545c",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/shadow-flames",
+          "bytes": 31697,
+          "sha256": "b7bb5989c063b89e90bfcb1f71b308c2fe39cb341de3ed710444d5e6a1c5f967",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/shadow-tendrils",
+          "bytes": 49374,
+          "sha256": "fbdb4aa80315b1ccf28ed12a2b1675393b5085273525a1fec9fd0b5c90ac6fa2",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/soul-drain",
+          "bytes": 32673,
+          "sha256": "c5427592699bdac358b397bafbfbbaf6f49b44395ce4fc22a6089050a785521e",
+          "coldEditable": true
+        },
+        {
+          "id": "shadow/void-orb",
+          "bytes": 35422,
+          "sha256": "657665b1a8b05e1f8c16ad8884a45773f811295879fbc6a77488ee07cb872741",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/barrel-explosion",
+          "bytes": 49606,
+          "sha256": "2f24f55582951e936a64610fee140a143dc43cd241b43d96bcd602b4c7f983a0",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/big-explosion",
+          "bytes": 61846,
+          "sha256": "bab1c86373c755bdba80dc1718d31b450491e8663473337dbe7070c712a163ba",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/cartoon-pow",
+          "bytes": 46914,
+          "sha256": "91cbeea2f50c062e95b125a87c844d81a78c416b01bf2bbeedca9600d8515514",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/dirt-explosion",
+          "bytes": 44811,
+          "sha256": "07d1b875614b350c7318e5e8376cd49a3b82a4ed3f886f9d763ad5477f9e346d",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/firework-burst",
+          "bytes": 40633,
+          "sha256": "e02244a78e35965fe3a87f875193f99cbf60e76b605eea90dcf0601d92572616",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/firework-rocket",
+          "bytes": 42352,
+          "sha256": "09a236185e087ba92c894b99b6837c9bc0a4e7a260904bd33223950d5db511c2",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/grenade",
+          "bytes": 47933,
+          "sha256": "11dd7334feca231ceec372a8736474b1f864da4aa90fcaee94de82c4ac05ef6d",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/implosion",
+          "bytes": 40534,
+          "sha256": "b655125e24c340ba144dd2129bac6683422f321b553583703f818ca2e5308f9a",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/nuke",
+          "bytes": 55046,
+          "sha256": "2a5ea87c424f836c08d2d6ecc819229655055f1cced2830430aed865a763e14e",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/plasma-explosion",
+          "bytes": 42792,
+          "sha256": "257cfa2b41f9df5b647953b3ca1350861cfbf03fc83a4285b44872b6d6edb6c4",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/small-explosion",
+          "bytes": 45862,
+          "sha256": "d9399a0f66d4abddd55cbc69f0e5122b9463efabafd86ff6491a56232dfb7f66",
+          "coldEditable": true
+        },
+        {
+          "id": "explosions/smoke-bomb",
+          "bytes": 45858,
+          "sha256": "3d431a839b322c843205f81c615158eee40770f35f496840ef4c0f3946884739",
+          "coldEditable": true
+        }
+      ]
+    },
+    {
+      "name": "all twenty-four shadow and explosion HYA run in an independent game with isolated workers and disposal",
+      "status": "passed",
+      "durationMs": 31520,
+      "detail": {
+        "effects": [
+          {
+            "id": "shadow/black-hole",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/curse",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/dark-explosion",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/eclipse",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/grasping-hands",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/hex-sigil",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/life-steal",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/necro-skulls",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/shadow-flames",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/shadow-tendrils",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/soul-drain",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "shadow/void-orb",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/barrel-explosion",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/big-explosion",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/cartoon-pow",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/dirt-explosion",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/firework-burst",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/firework-rocket",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/grenade",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/implosion",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/nuke",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/plasma-explosion",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/small-explosion",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          },
+          {
+            "id": "explosions/smoke-bomb",
+            "twoWorkers": true,
+            "secondReleased": true,
+            "localEditedHya": true
+          }
+        ],
+        "workersAfterNativeGeometrySwitch": 0
+      }
+    },
+    {
+      "name": "custom freeze silhouettes and independent custom actors survive PNG, HYA and preset round trips",
+      "status": "passed",
+      "durationMs": 138996,
+      "detail": {
+        "freezeSha256": "128cb04206f15929016d3407b3ed6b25eb1a1736007e34d0cde08319837dcfaf",
+        "subjectSha256": "36d4b467f7cd7031657fc6e7fa14f06e709e24019e1a17bbf16bc1516b08d8a8",
+        "independentCustomGame": true
+      }
+    },
+    {
+      "name": "custom electrical and shadow overlays run with interchangeable independent game subjects",
+      "status": "passed",
+      "durationMs": 12528,
+      "detail": [
+        {
+          "id": "lightning/electrified",
+          "customSkill": true,
+          "customSubject": true,
+          "twoIsolatedWorkers": true,
+          "subjectReleased": true
+        },
+        {
+          "id": "lightning/charge-up",
+          "customSkill": true,
+          "customSubject": true,
+          "twoIsolatedWorkers": true,
+          "subjectReleased": true
+        },
+        {
+          "id": "lightning/thunderclap",
+          "customSkill": true,
+          "customSubject": true,
+          "twoIsolatedWorkers": true,
+          "subjectReleased": true
+        },
+        {
+          "id": "shadow/curse",
+          "customSkill": true,
+          "customSubject": true,
+          "twoIsolatedWorkers": true,
+          "subjectReleased": true
+        },
+        {
+          "id": "shadow/life-steal",
+          "customSkill": true,
+          "customSubject": true,
+          "twoIsolatedWorkers": true,
+          "subjectReleased": true
+        }
+      ]
+    },
+    {
+      "name": "subjects can be swapped in Gallery and a game without changing pure skill exports",
+      "status": "failed",
+      "durationMs": 11353,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 2\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 2\n\n    at file:///D:/HaiyueStudio/HYA-Gallery/scripts/native-browser-qa.mjs:325:657\n    at async check (file:///D:/HaiyueStudio/HYA-Gallery/scripts/native-browser-qa.mjs:49:165)\n    at async file:///D:/HaiyueStudio/HYA-Gallery/scripts/native-browser-qa.mjs:321:3"
+    }
+  ],
+  "screenshots": [
+    "native-game-two-instances.png",
+    "weather-rain-palette-seed.png",
+    "weather-snow-palette-seed.png",
+    "weather-blizzard-palette-seed.png",
+    "weather-storm-palette-seed.png",
+    "weather-fog-palette-seed.png",
+    "weather-clouds-palette-seed.png",
+    "weather-aurora-palette-seed.png",
+    "weather-shooting-stars-palette-seed.png",
+    "weather-god-rays-palette-seed.png",
+    "weather-fireflies-palette-seed.png",
+    "weather-cherry-blossoms-palette-seed.png",
+    "weather-falling-leaves-palette-seed.png",
+    "weather-rain-game-dual.png",
+    "weather-snow-game-dual.png",
+    "weather-blizzard-game-dual.png",
+    "weather-storm-game-dual.png",
+    "weather-fog-game-dual.png",
+    "weather-clouds-game-dual.png",
+    "weather-aurora-game-dual.png",
+    "weather-shooting-stars-game-dual.png",
+    "weather-god-rays-game-dual.png",
+    "weather-fireflies-game-dual.png",
+    "weather-cherry-blossoms-game-dual.png",
+    "weather-falling-leaves-game-dual.png",
+    "fire-campfire-palette-seed.png",
+    "fire-torch-palette-seed.png",
+    "fire-candle-palette-seed.png",
+    "fire-brazier-palette-seed.png",
+    "fire-spirit-flame-palette-seed.png",
+    "fire-fireball-palette-seed.png",
+    "fire-fire-breath-palette-seed.png",
+    "fire-flamethrower-palette-seed.png",
+    "fire-fire-tornado-palette-seed.png",
+    "fire-fire-ring-palette-seed.png",
+    "fire-flame-pillar-palette-seed.png",
+    "fire-meteor-palette-seed.png",
+    "fire-campfire-game-dual.png",
+    "fire-torch-game-dual.png",
+    "fire-candle-game-dual.png",
+    "fire-brazier-game-dual.png",
+    "fire-spirit-flame-game-dual.png",
+    "fire-fireball-game-dual.png",
+    "fire-fire-breath-game-dual.png",
+    "fire-flamethrower-game-dual.png",
+    "fire-fire-tornado-game-dual.png",
+    "fire-fire-ring-game-dual.png",
+    "fire-flame-pillar-game-dual.png",
+    "fire-meteor-game-dual.png",
+    "flamethrower-tip-0.png",
+    "flamethrower-tip-40.png",
+    "ice-freeze-palette-seed.png",
+    "ice-frost-nova-palette-seed.png",
+    "ice-ice-spikes-palette-seed.png",
+    "ice-ice-shatter-palette-seed.png",
+    "ice-icicle-fall-palette-seed.png",
+    "ice-snowflake-burst-palette-seed.png",
+    "ice-ice-crystal-palette-seed.png",
+    "ice-ice-lance-palette-seed.png",
+    "ice-frost-breath-palette-seed.png",
+    "ice-blizzard-vortex-palette-seed.png",
+    "ice-freeze-game-dual.png",
+    "ice-frost-nova-game-dual.png",
+    "ice-ice-spikes-game-dual.png",
+    "ice-ice-shatter-game-dual.png",
+    "ice-icicle-fall-game-dual.png",
+    "ice-snowflake-burst-game-dual.png",
+    "ice-ice-crystal-game-dual.png",
+    "ice-ice-lance-game-dual.png",
+    "ice-frost-breath-game-dual.png",
+    "ice-blizzard-vortex-game-dual.png",
+    "lightning-ball-lightning-palette-seed.png",
+    "lightning-chain-lightning-palette-seed.png",
+    "lightning-charge-up-palette-seed.png",
+    "lightning-electrified-palette-seed.png",
+    "lightning-lightning-strike-palette-seed.png",
+    "lightning-plasma-ball-palette-seed.png",
+    "lightning-spark-arc-palette-seed.png",
+    "lightning-storm-cloud-palette-seed.png",
+    "lightning-tesla-coil-palette-seed.png",
+    "lightning-thunderclap-palette-seed.png",
+    "lightning-zap-hit-palette-seed.png",
+    "lightning-ball-lightning-game-dual.png",
+    "lightning-chain-lightning-game-dual.png",
+    "lightning-charge-up-game-dual.png",
+    "lightning-electrified-game-dual.png",
+    "lightning-lightning-strike-game-dual.png",
+    "lightning-plasma-ball-game-dual.png",
+    "lightning-spark-arc-game-dual.png",
+    "lightning-storm-cloud-game-dual.png",
+    "lightning-tesla-coil-game-dual.png",
+    "lightning-thunderclap-game-dual.png",
+    "lightning-zap-hit-game-dual.png",
+    "shadow-black-hole-palette-seed.png",
+    "shadow-curse-palette-seed.png",
+    "shadow-dark-explosion-palette-seed.png",
+    "shadow-eclipse-palette-seed.png",
+    "shadow-grasping-hands-palette-seed.png",
+    "shadow-hex-sigil-palette-seed.png",
+    "shadow-life-steal-palette-seed.png",
+    "shadow-necro-skulls-palette-seed.png",
+    "shadow-shadow-flames-palette-seed.png",
+    "shadow-shadow-tendrils-palette-seed.png",
+    "shadow-soul-drain-palette-seed.png",
+    "shadow-void-orb-palette-seed.png",
+    "explosions-barrel-explosion-palette-seed.png",
+    "explosions-big-explosion-palette-seed.png",
+    "explosions-cartoon-pow-palette-seed.png",
+    "explosions-dirt-explosion-palette-seed.png",
+    "explosions-firework-burst-palette-seed.png",
+    "explosions-firework-rocket-palette-seed.png",
+    "explosions-grenade-palette-seed.png",
+    "explosions-implosion-palette-seed.png",
+    "explosions-nuke-palette-seed.png",
+    "explosions-plasma-explosion-palette-seed.png",
+    "explosions-small-explosion-palette-seed.png",
+    "explosions-smoke-bomb-palette-seed.png",
+    "shadow-black-hole-game-dual.png",
+    "shadow-curse-game-dual.png",
+    "shadow-dark-explosion-game-dual.png",
+    "shadow-eclipse-game-dual.png",
+    "shadow-grasping-hands-game-dual.png",
+    "shadow-hex-sigil-game-dual.png",
+    "shadow-life-steal-game-dual.png",
+    "shadow-necro-skulls-game-dual.png",
+    "shadow-shadow-flames-game-dual.png",
+    "shadow-shadow-tendrils-game-dual.png",
+    "shadow-soul-drain-game-dual.png",
+    "shadow-void-orb-game-dual.png",
+    "explosions-barrel-explosion-game-dual.png",
+    "explosions-big-explosion-game-dual.png",
+    "explosions-cartoon-pow-game-dual.png",
+    "explosions-dirt-explosion-game-dual.png",
+    "explosions-firework-burst-game-dual.png",
+    "explosions-firework-rocket-game-dual.png",
+    "explosions-grenade-game-dual.png",
+    "explosions-implosion-game-dual.png",
+    "explosions-nuke-game-dual.png",
+    "explosions-plasma-explosion-game-dual.png",
+    "explosions-small-explosion-game-dual.png",
+    "explosions-smoke-bomb-game-dual.png",
+    "ice-freeze-custom-subject-game.png",
+    "lightning-electrified-custom-game.png",
+    "lightning-charge-up-custom-game.png",
+    "lightning-thunderclap-custom-game.png",
+    "shadow-curse-custom-game.png",
+    "shadow-life-steal-custom-game.png",
+    "nova-preview-ice-caster.png",
+    "nova-preview-training-dummy.png",
+    "nova-game-ice-caster.png"
+  ],
+  "consoleErrors": [],
+  "sourceHashes": {
+    "src/portable-catalog.ts": "709af6ae46812763afe2c32bf26e3c9262a44904e244e549899148616cf35ffd",
+    "src/compiler/portable-native.ts": "53ebd55efadc37778d101c27639287c37c8c6a5680faf3a6991def817ae4f15e",
+    "src/water-meta.ts": "fb460e06f51b95a35e9c1cec2cccb63b08d31f3f1a445d3412a1b155068f24b6",
+    "src/compiler/water-programs.ts": "8e0333f9940a89d1f9b40521bf74566f5536c404b819ed17ba22b9ee84b26c1e",
+    "native/water/manifest.json": "88374a34dcc19320fd4145e0df4b8a6c7d14083686418efaaff9262f012b7dd3",
+    "src/melee-meta.ts": "3f6fa7bed9c3e8bdd7a8098675ce6b8b7e648b58fdd2f576c95e194489b23ed0",
+    "src/compiler/melee-programs.ts": "5bd0b6b468163a3ec1ebc24dc4c0d4bee74806dddb4e8de655b0ac410f63b625",
+    "native/melee/manifest.json": "6cdf20649241caafc7bb6af5da3f02b41fbc238deb2120c0f25ede8a6c3839cb",
+    "src/transitions-meta.ts": "079042e78b0240865a44e1283893e80d37d8aa6247e95f8e24c5410e7b6d6e74",
+    "src/compiler/transitions-programs.ts": "07146642820e277afe071dd8735921dab802d76a1b43de015ae793e31ea22be3",
+    "native/transitions/manifest.json": "89ec2c80f042cadbc20ad3a66cf4eadb586048ef46f8170e24ffd9b866493063",
+    "src/element-catalog.ts": "b359c09a8f9455ac1a8a88a9b0ed0d1e2f700e4f965dc7a623dc1c1756f22a22",
+    "src/shadow-meta.ts": "8d518eee3461b2086c08aebe8b8a706319d1769bc389b23b6d15bbd7b3eda1c7",
+    "src/explosions-meta.ts": "288773513081eaf3f4689ce9c1a93cedd44115d939c60ff0ddc2f9186ba935b7",
+    "src/compiler/element-native.ts": "f2b912d8e277060d01a2a9841a9e47753d4821d83d1616e40ee9fcb7af37c72c",
+    "src/compiler/shadow-programs.ts": "184bc772ee4b8073a9f43ae1e842fb9be5c9e15445de4e925b51f8d0b4f4bd9b",
+    "src/compiler/explosions-programs.ts": "817a050ed3b4594b491905093f956178e44a51c1f89645c34cb99f7e21bc0b31",
+    "native/shadow/manifest.json": "8deb8be50d28b485b3b9899afb81f84d57d271fbdb99c5b8b349ce8b055e3e01",
+    "native/explosions/manifest.json": "a4fc190ce79d13863b66467ba1bc94e0343212dd983960327a0ce1f647e3824b",
+    "src/lightning-catalog.ts": "2a603d5681f1fa6fd3a5e9116af0896732de4327a12d7403c4c7bc79de8a9a9a",
+    "src/lightning-meta.ts": "946690e4990e5ccb602a5033e69deb6645c9126813aa811c7b246259b753c07b",
+    "src/compiler/lightning-native.ts": "5fde383950b9bde66d620b5b15b2686c09dc67fb006d1b644528382508bfe3d1",
+    "src/compiler/lightning-programs.ts": "1fb5d90b0db3d1fb7efcb2b2042a2808fec7bd6b46da954b16b5b8b77a3abb39",
+    "native/lightning/manifest.json": "5b6c74d4abaa2956060a722b418f5a3cc69d2c1e5bdf857226025f3fce23ae23",
+    "src/ice-meta.ts": "4ab5becd45f32b6e7548735214fa1fa3617f5bc0e571ff06b8be94c097787197",
+    "src/compiler/ice-native.ts": "c6302b62591adfda99cca2794476ae54c8e36bba83043ecda46c9c979c6a7182",
+    "src/compiler/ice-programs.ts": "e09afc3bf1c7bb3b7e631e0aa9cabc9296c31480f1c93ca9f5c260074a24932d",
+    "src/compiler/ice-input.ts": "67227e6269bfcafe05f4eb78b43c9ac4c13dbad03b5463e966c41edba81c2272",
+    "native/ice/manifest.json": "be85ebb52fc0386a4e2f802604c3a1cdbaad18452557f5bb3b1df8af278c5840",
+    "native/actors/manifest.json": "0f4d3601d7c30cfc1b6e444562b757e02f5af4ca659b31fe5bb528a7bc7c3b51",
+    "src/actor-catalog.ts": "d9e202792dffc3ab8fb3eb75a3c44ef50796cc0b3cc76319294e3eb359bdb4e0",
+    "src/compiler/actor-native.ts": "718560d58c4f6cd43bec573858a4624ce91d875c69e9d207888c0ac6446a1e4c",
+    "src/compiler/actor-programs.ts": "f7ed3f49a145c15270d5575a42b59d7df0f363e39cd2033413b26b55f9ddee8e",
+    "src/compiler/fire-native.ts": "8b6af3bc72eea8c02567dc4f2e2e016fc7732916a37b2b008c3bb77292d17941",
+    "src/compiler/fire-programs.ts": "825e6c13a7d05e1da47aba7db5aa32aee662e4cb92c948076f43c7a2d7dffe66",
+    "src/fire-meta.ts": "189006596475ff4a1ad5b19abf355b6e0c605cdf5cd1a961bea8d196a6e15525",
+    "native/fire/manifest.json": "716fee96158490f4a286113a0307d25f45f2ea544747709974d708af6eea1159",
+    "src/assemblyscript-notice.ts": "f8a8729c568cb18ddf917dedcd4162952d779aa6976a067c89a9bbe80927a4e5",
+    "src/compiler/weather-native.ts": "7ceaa28fe3700799e1888c7506af307e1ac41ff4847cd9fea53bf48df9b2a4f9",
+    "src/compiler/weather-programs.ts": "c3c0026b581981e55e7290492a1d55e9c803ce503c490df5097290e007ff71cf",
+    "src/weather-meta.ts": "a32d1658188161c2109045ae42a7e011962403010e14a0d9e93b00e5d26a2f99",
+    "native/weather/manifest.json": "5577e8dcf890154eb8953240d1c2b410e26942260a7474eb3964750be708438f",
+    "src/native-policy.ts": "547a005bcbd2da2e83c950d7f032de5ff27f43a0a786fef65200d9472d732cab",
+    "scripts/native-browser-qa.mjs": "0ea0bdd5f32668680540efe4e8dc5cdb335ebfcd58961cd92900ce2b463b2646",
+    "AGENTS.md": "1493c33a74d64e043b47b883663c60a808f2a79dcc2b6b0e369c19fdd76e7698",
+    "src/app.ts": "adb930b5cd5beb5ff865288622d2e81926d1b3ee7373a56aacc59c7eac91cc4f",
+    "src/preview.ts": "61c950a197dec432576fa3c98127da93697784f5cefe91fd6cb8dc2aa77920c0",
+    "src/consumer.ts": "82a28760ea93a870205e69f4566a657c9e811210dcb244210cd6ae516f6505c4",
+    "src/gallery.html": "ff52edd16a4b46e0da057d13dd5a144776503d12e4f444cbe25a6956a2f26bed",
+    "src/consumer.html": "94ec4a621ccfa9e4b10ba718932f08853787ffdbc75c2eea8fd441e287da80a6",
+    "src/style.css": "c8dd6559f1509174c1f034b551dffbe0484ff3ff855ecc743ef99596f0097d23",
+    "src/catalog.ts": "198b92e5f5557998f353e4b3e94f8f4414e251cc83deaf534d649e1786ae61b9",
+    "src/compiler/actor.ts": "8b379aae7ce81e1fb7432ee341b3504b1a085e46d57a5961aa8716e2bcfa821d",
+    "src/compiler/index.ts": "59c393c27ab4a33471bcefcc9966101ba862aad38b10d465ac01ee6a1c824a1f",
+    "src/compiler/builder.ts": "e060acbcec7f35fd8d2326b14e792dd51bae15c606d8ec3757f2d18d6584e2ec",
+    "src/compiler/recipes.ts": "007a9e1d71840e8164bbb509faa655e53a34015bbe51682e241afcdd8687cb77",
+    "src/compiler/next-recipes.ts": "128a3cf28fcd9ee80c08f218fb32af8501f013d45f50fc22325edc20dc43d4c8",
+    "src/compiler/thumbnail.ts": "7cdcc6ac49e9ca1480a0a022ace4291375a0be7f51bb8ea562a58f69afb0a32f",
+    "src/export.ts": "4b3dcedc347f254112c597c09c8405b1bceeadd5608f5a99778eb23017ec2343",
+    "src/compiler/melee.ts": "efa9264fbd6e1be98ab9e5679ae2b0e87e12d157b98e73a85d0e89c9cd949edf",
+    "src/compiler/melee-source.js": "321362f4b80cbe2d34e6e1642143fedc38fc8cb04ab51a467af77ed5492461f5",
+    "src/compiler/png.ts": "4c74f96acbecdb99a3106f53f541760f56a8e3670fc17143df471ab5e8aa05ef",
+    "src/compiler/fire.ts": "eeaf5b2334d823746b034be8c09885ee05c20709817fcb7eea77b29a195f1d45",
+    "src/compiler/fire-source.js": "46728a60dc2e2133d235a739a882d2b7e4d1351796b29d61649e040e2be57709",
+    "src/compiler/refinements/flamethrower.js": "f6b5505f380a03508938adb0993ba84d8978fc565a305bd5421e6a257f2076f1",
+    "src/compiler/frame-atlas.ts": "808ae863ea262f7f557410e6b540b0b970470d0b1868043f64fe9442fcf27c63",
+    "src/fire-catalog.ts": "04bffe6280d7a11a09ce0359a8b4ce64c295443effe91ee084b28b456a629f13",
+    "src/ice-catalog.ts": "de2d2ee3422e694658f9609b25424772c6813af636632535d0c484aa3c485483",
+    "src/compiler/ice.ts": "851dcd37afd0f1637f0613685132e8b887adc52e182c54b2f078f686aa98875c",
+    "src/compiler/ice-source.js": "1a7924446782e92968147a713080e9c1d2dd88c27293a895155394360145a484",
+    "src/compiler/ice-actor.js": "c5f4ff28e9e16ce82a8f7840ac7db32561a855ee3d7d8ea4668779d6f1f06e2a",
+    "vendor/pixelfx/UPSTREAM.json": "b9bc19a1726c5a7b0af8ac31f2df3ea96e6b76b01f70baa027da3a76ca2e3607",
+    "src/melee-catalog.ts": "ea16722c7419d65275734ead8a6a5a5d1123d005bc7f06b2d7933042eae6cbbd",
+    "src/self-contained.ts": "dc2ebced79ba77f96ce19904220ba2174ec45cd750899882e6d60ee1c479cb2f",
+    "src/third-party.ts": "e353f698e8cbaf910b87fa4caf28060bdbaa3dfec6084b875e4aa32ba1bb950b",
+    "src/hya-format.ts": "e22de42982f4d1edc3b743e0ca64d4afb04c3b507c14c3e7556cefdd1975a2f9",
+    "src/compile-async.ts": "579f4d95ce75d8190f4e80ddc4c9fbafffa2152c8c7e44d83f02055e27c2415e",
+    "src/compiler-worker.ts": "560ea426e1f257497186064c67a10702aa1e622a3dd940dc1610fb5906cf6dbe",
+    "src/weather-catalog.ts": "f9edb70ebe1231a5f14e8a922513c6412b957ae4a7c768111d3606e8e02eab7d",
+    "src/compiler/weather.ts": "5921ab684f57057bea87b2048735e68dd36feca86e86f7432b8a369d9273777d",
+    "src/compiler/weather-source.js": "1cc35164ab65415fe2598a86d20507823cc99e56f3bd23e1a88758439db13cac",
+    "index.html": "15c582465facf23552e90a686031ddd19616a48024d3fb92970e123d79f110c0",
+    "examples/game-consumer/index.html": "8defd4a001312af0f7ce3c6a72f20df7d4cb83d8c2f9d55643fc9da9cd82799c",
+    "scripts/build.mjs": "d096c99784f55699cb531e694c00d11b4588a42fe9b6dfdaee610fced13e0c19",
+    "scripts/browser-qa.mjs": "c5ea06e970d00454e78fa94bf203744f3f7b219a1f51ab3b4ac712e1c2179995",
+    ".vscode/settings.json": "07b5a8da14b878a72c549ac7565327604c2f83b418ef6b1bdeb9930392af1282"
+  },
+  "bundleHashes": {
+    "chunks/opentype.module-Bm-G2bxo.js": "f52fbfe0b9dbd11c6b85738863923d4d0488eb0158b0619f62c946dc8e024089",
+    "chunks/preview-0aOAYnN8.js": "34d0036d660e94f5223daa82331909c7d9398616575c49d9b82b0a3ab576a4aa",
+    "consumer.html": "94ec4a621ccfa9e4b10ba718932f08853787ffdbc75c2eea8fd441e287da80a6",
+    "consumer.js": "8812b1985fa23cde32045807cbad9303ad796f04b2063a0ff9a22890f3bbf824",
+    "gallery.js": "1946c88daecd33551ae961ae099a074d1b005d4bc39e542b96a4ee24561b13c9",
+    "index.html": "ff52edd16a4b46e0da057d13dd5a144776503d12e4f444cbe25a6956a2f26bed",
+    "style.css": "c8dd6559f1509174c1f034b551dffbe0484ff3ff855ecc743ef99596f0097d23",
+    "ui-theme.css": "6597f6ba7b35318b9a38f266ad54faccd3fe240c374bae240a42ea01551490bd"
+  },
+  "browser": "158.0.8127.37",
+  "status": "failed",
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 2\n",
+  "finishedAt": "2026-11-29T14:42:24.322Z"
+}

@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/root-snare",
+  "parameters": {
+    "light": 1,
+    "palette0": "#140c08",
+    "palette1": "#2a1a10",
+    "palette2": "#46301e",
+    "palette3": "#64462a",
+    "palette4": "#86623a",
+    "palette5": "#a8824e",
+    "palette6": "#ccaa70",
+    "palette7": "#ecd6a0",
+    "glow0": "#123818",
+    "glow1": "#2f7a2a",
+    "glow2": "#6cb83a",
+    "glow3": "#c8f070",
+    "seed": 7
+  }
+}

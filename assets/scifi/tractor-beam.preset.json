@@ -1,0 +1,28 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/tractor-beam",
+  "parameters": {
+    "light": 1,
+    "palette0": "#06161a",
+    "palette1": "#0b2e33",
+    "palette2": "#11505a",
+    "palette3": "#1a7f84",
+    "palette4": "#2bb5a8",
+    "palette5": "#7ef0c8",
+    "palette6": "#d6fff0",
+    "palette7": "#ffffff",
+    "hull0": "#0d0f17",
+    "hull1": "#1c2030",
+    "hull2": "#2e3448",
+    "hull3": "#4a5470",
+    "hull4": "#7a86a8",
+    "hull5": "#b8c4e0",
+    "stone0": "#1a1622",
+    "stone1": "#2e2838",
+    "stone2": "#4a4258",
+    "stone3": "#6d6480",
+    "stone4": "#9a90aa",
+    "seed": 9
+  }
+}

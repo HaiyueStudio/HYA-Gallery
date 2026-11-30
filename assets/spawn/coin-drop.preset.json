@@ -1,0 +1,22 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/coin-drop",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1606",
+    "palette1": "#5c3208",
+    "palette2": "#9a5a0c",
+    "palette3": "#d48c14",
+    "palette4": "#f5b82a",
+    "palette5": "#ffe066",
+    "palette6": "#fff6c4",
+    "palette7": "#ffffff",
+    "smoke0": "#3a3450",
+    "smoke1": "#6c6688",
+    "smoke2": "#a8a2c0",
+    "smoke3": "#dcd8ea",
+    "coins": 7,
+    "seed": 23
+  }
+}

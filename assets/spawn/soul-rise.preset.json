@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/soul-rise",
+  "parameters": {
+    "light": 1,
+    "palette0": "#101a33",
+    "palette1": "#1f3563",
+    "palette2": "#35609e",
+    "palette3": "#5c96d4",
+    "palette4": "#94c8f0",
+    "palette5": "#d2f0ff",
+    "palette6": "#ffffff",
+    "height": 50,
+    "seed": 27
+  }
+}

@@ -1,0 +1,27 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {EFFECTS,defaults,normalizeParameters,searchEffects} from '../src/catalog.ts';
+import {COMPLETE_CATEGORIES,COMPLETE_MASK_EFFECTS,COMPLETE_META} from '../src/complete-catalog.ts';
+import {compileEffect,restoreEditable,AUTHORING,presetOf} from '../src/compiler/index.ts';
+import {parseHya} from '../src/hya-format.ts';
+import {assertNativeAnimation} from '../src/native-policy.ts';
+const effects=EFFECTS.filter(e=>COMPLETE_CATEGORIES.includes(e.category));
+const sha=(b:Uint8Array)=>createHash('sha256').update(b).digest('hex');
+for(const effect of effects)test(`${effect.id}: standalone native HYA and editable round trip`,()=>{
+ const c=compileEffect(effect),d=parseHya(c.binary),component=d.nodes[0].components![0] as any,meta=d.extensions![AUTHORING] as any;
+ assertNativeAnimation(d);assert.equal(d.resources.length,0);assert.equal(d.nodes.length,1);assert.equal(d.tracks.length,0);assert.equal(component.type,'org.haiyue.procedural-raster@1');assert.equal(component.abi,'wasm32-rgba-v1');assert.ok(c.binary.byteLength<256*1024);assert.equal(meta.source.mode,'effect');assert.equal(meta.source.detachedActors,true);assert.equal(meta.source.path,'src/fx/'+effect.id+'.js');assert.equal(meta.recipeVersion,15);assert.equal(d.duration,COMPLETE_META[effect.id].duration+(effect.loop?0:1/30));assert.deepEqual(normalizeParameters(effect),defaults(effect));assert.deepEqual(restoreEditable(c.binary)?.parameters,defaults(effect));assert.deepEqual(presetOf(c).parameters,c.parameters);assert.ok(component.parameters.every(Number.isFinite));assert.ok(effect.name&&effect.description&&!effect.description.includes('undefined'));
+});
+test('All 244 pinned upstream effects are present with zero active prototypes',async()=>{
+ const upstream=JSON.parse(await readFile('vendor/pixelfx/UPSTREAM.json','utf8')),ids=upstream.files.filter((f:any)=>/^src\/fx\/[^/]+\/[^_][^/]*\.js$/.test(f.path)).map((f:any)=>f.path.slice(7,-3)).sort();assert.equal(ids.length,244);assert.deepEqual(EFFECTS.filter(e=>e.category!=='actors').map(e=>e.id).sort(),ids);assert.equal(EFFECTS.length,246);assert.equal(EFFECTS.filter(e=>!e.sourceMatched).length,0);assert.equal(effects.length,85);
+ for(const[c,n]of Object.entries({ui:12,moves:12,scifi:12,impacts:11,projectiles:13,nature:13,critters:12}))assert.equal(searchEffects('',c).length,n);
+ assert.equal(searchEffects('buterfly')[0].id,'critters/butterfly');assert.equal(searchEffects('电磁脉冲')[0].id,'scifi/emp-blast');
+});
+test('The other 161 accepted HYA preserve their exact bytes',async()=>{let count=0;for(const row of JSON.parse(await readFile('test/fixtures/pre-complete-hya-sha256.json','utf8'))){if(COMPLETE_CATEGORIES.includes(row.id.split('/')[0]))continue;assert.equal(sha(new Uint8Array(compileEffect(EFFECTS.find(e=>e.id===row.id)!).binary)),row.sha256,row.id);count++;}assert.equal(count,161);});
+test('All complete native sources and programs match their build manifests',async()=>{for(const c of COMPLETE_CATEGORIES){const m=JSON.parse(await readFile('native/'+c+'/manifest.json','utf8'));for(const[file,digest]of Object.entries(m.sources))assert.equal(sha(await readFile(file.startsWith('native/')||file.startsWith('scripts/')?file:'native/'+c+'/'+file)),digest,file);for(const[id,digest]of Object.entries(m.programs))assert.equal(sha(await readFile('native/'+c+'/build/'+id.split('/')[1]+'.wasm')),digest,id);}});
+test('New silhouette effects retain static inputs in HYA and presets',()=>{const actor={width:22,height:32,runs:[{x:7,y:0,w:8,h:7,color:'#ffddaa'},{x:3,y:8,w:16,h:10,color:'#aabbff'},{x:3,y:18,w:5,h:14,color:'#448899'},{x:14,y:18,w:5,h:14,color:'#448899'}]};for(const id of COMPLETE_MASK_EFFECTS){const c=compileEffect(EFFECTS.find(e=>e.id===id)!,{},actor);assert.deepEqual(restoreEditable(c.binary)?.actorImage,actor);assert.deepEqual(presetOf(c).actorImage,actor);assert.equal(c.document.resources.length,0);assert.equal((c.document.nodes[0].components![0] as any).parameters[5],1);}});
+
+test('Geometry-only effects reject unused custom silhouettes',()=>{const actor={width:4,height:6,runs:[{x:1,y:0,w:2,h:6,color:'#88aacc'}]};assert.equal(COMPLETE_MASK_EFFECTS.length,6);for(const id of ['ui/exclamation','scifi/force-field','impacts/heavy-landing','impacts/shield-block','nature/leaf-storm','nature/root-snare'])assert.throws(()=>compileEffect(EFFECTS.find(e=>e.id===id)!,{},actor),/不支持自定义角色轮廓/);});
+test('Editable UI text retains independent title and body slots and validates limits',()=>{const effect=EFFECTS.find(e=>e.id==='ui/achievement')!,c=compileEffect(effect,{title:'HYA TITLE',text:'READY!'}),restored=restoreEditable(c.binary)!;assert.equal(restored.parameters.title,'HYA TITLE');assert.equal(restored.parameters.text,'READY!');const values=(c.document.nodes[0].components![0] as any).parameters;assert.equal(values[64],9);assert.equal(values[96],6);assert.throws(()=>compileEffect(effect,{title:'A'.repeat(25)}),/24/);});
+test('Native moves retain authored hit cues and contain no base actors',()=>{for(const e of effects.filter(e=>e.category==='moves')){const c=compileEffect(e);assert.equal(c.document.nodes.length,1);assert.equal(c.document.tracks.length,0);assert.ok(c.cues.length>0,e.id);assert.ok(c.cues.every(c=>c.type==='hit'&&c.time>=0&&c.time<=e.duration));}});

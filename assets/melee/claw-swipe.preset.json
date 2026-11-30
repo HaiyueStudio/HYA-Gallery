@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/claw-swipe",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a0808",
+    "palette1": "#5c0f12",
+    "palette2": "#a51d1d",
+    "palette3": "#e2401f",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffd166",
+    "palette6": "#fff3c4",
+    "palette7": "#ffffff",
+    "sparks0": "#fff3c4",
+    "sparks1": "#ffd166",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#c42a1a",
+    "seed": 8
+  }
+}

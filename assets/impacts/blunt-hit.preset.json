@@ -1,0 +1,20 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "impacts/blunt-hit",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1d1620",
+    "palette1": "#4a3a3c",
+    "palette2": "#7d6a66",
+    "palette3": "#b09c90",
+    "palette4": "#dccab4",
+    "palette5": "#f6ead2",
+    "palette6": "#ffffff",
+    "warm": "#ffc98a",
+    "dust": "#b7a8a6",
+    "clod": "#6e5a5a",
+    "height": 22,
+    "seed": 9
+  }
+}

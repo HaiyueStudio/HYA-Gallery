@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/thrust",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1608",
+    "palette1": "#6b3c10",
+    "palette2": "#b8701a",
+    "palette3": "#f0b42e",
+    "palette4": "#ffe27a",
+    "palette5": "#fff6cf",
+    "palette6": "#ffffff",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d",
+    "reach": 66,
+    "seed": 4
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "transitions/pixel-dissolve",
+  "parameters": {
+    "light": 1,
+    "color": "#0b0a10",
+    "seed": 1,
+    "palette0": "#1a0516",
+    "palette1": "#3d0a33",
+    "palette2": "#701560",
+    "palette3": "#b0228f",
+    "palette4": "#f53cd1",
+    "palette5": "#ff86e6",
+    "palette6": "#ffd2f6",
+    "palette7": "#ffffff"
+  }
+}

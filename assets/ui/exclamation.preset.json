@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ui/exclamation",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1405",
+    "palette1": "#6a2e06",
+    "palette2": "#b85a0a",
+    "palette3": "#f08c14",
+    "palette4": "#ffc23a",
+    "palette5": "#ffe580",
+    "palette6": "#fff6c8",
+    "palette7": "#ffffff",
+    "seed": 3
+  }
+}

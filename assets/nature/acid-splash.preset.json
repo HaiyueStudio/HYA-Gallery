@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/acid-splash",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0e140a",
+    "palette1": "#1c3010",
+    "palette2": "#2c5214",
+    "palette3": "#457e18",
+    "palette4": "#6aae1c",
+    "palette5": "#a0dc2a",
+    "palette6": "#dcff6a",
+    "palette7": "#f8ffd0",
+    "seed": 6
+  }
+}

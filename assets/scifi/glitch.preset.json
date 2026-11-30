@@ -1,0 +1,16 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/glitch",
+  "parameters": {
+    "light": 1,
+    "palette0": "#14101f",
+    "palette1": "#3b1f5c",
+    "palette2": "#ff2e63",
+    "palette3": "#ff7aa8",
+    "palette4": "#2ef2ff",
+    "palette5": "#b4fbff",
+    "palette6": "#ffffff",
+    "seed": 7
+  }
+}

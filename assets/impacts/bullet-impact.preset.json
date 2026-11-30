@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "impacts/bullet-impact",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#c9281f",
+    "palette2": "#f2561d",
+    "palette3": "#ff8a2a",
+    "palette4": "#ffe26b",
+    "palette5": "#fff3a6",
+    "palette6": "#ffffff",
+    "stone": "#5b5079",
+    "height": 24,
+    "seed": 6
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/bird",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0a0e1e",
+    "palette1": "#18244a",
+    "palette2": "#24407a",
+    "palette3": "#3466aa",
+    "palette4": "#5a94d4",
+    "palette5": "#9cc8f0",
+    "palette6": "#eaf6ff",
+    "breast0": "#4a1a0e",
+    "breast1": "#a8441c",
+    "breast2": "#e8783a",
+    "breast3": "#ffb070",
+    "seed": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ui/crit-number",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a0710",
+    "palette1": "#5e0f16",
+    "palette2": "#a3191c",
+    "palette3": "#e0401c",
+    "palette4": "#ff7b22",
+    "palette5": "#ffb93b",
+    "palette6": "#ffe68a",
+    "palette7": "#ffffff",
+    "text": "128!",
+    "label": "CRIT",
+    "seed": 3
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/confused",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1e0f2e",
+    "palette1": "#4b2070",
+    "palette2": "#8a3ab0",
+    "palette3": "#c66ae0",
+    "palette4": "#f0a8ff",
+    "palette5": "#ffffff",
+    "marks0": "#2a1608",
+    "marks1": "#b0701a",
+    "marks2": "#ffd84a",
+    "marks3": "#fff4b8",
+    "seed": 6
+  }
+}

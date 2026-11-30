@@ -3,10 +3,15 @@
   "version": 1,
   "effectId": "spawn/respawn-beam",
   "parameters": {
-    "color": "#a3baff",
-    "height": 111,
-    "rays": 14,
-    "actor": true,
-    "seed": 7
+    "light": 1,
+    "palette0": "#061e1b",
+    "palette1": "#0c3e36",
+    "palette2": "#136a5a",
+    "palette3": "#1f9c80",
+    "palette4": "#45d1a8",
+    "palette5": "#a8f5d8",
+    "palette6": "#ffffff",
+    "width": 15,
+    "seed": 12
   }
 }

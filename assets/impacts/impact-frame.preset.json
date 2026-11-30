@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "impacts/impact-frame",
+  "parameters": {
+    "light": 1,
+    "palette0": "#000000",
+    "palette1": "#ffffff",
+    "lines": 64,
+    "seed": 19
+  }
+}

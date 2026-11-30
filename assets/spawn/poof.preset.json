@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/poof",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a2440",
+    "palette1": "#5e5878",
+    "palette2": "#9a94b4",
+    "palette3": "#cdc8e0",
+    "palette4": "#f2f0fa",
+    "palette5": "#ffffff",
+    "stars0": "#ffd84a",
+    "stars1": "#fff3a6",
+    "stars2": "#ffffff",
+    "seed": 21
+  }
+}

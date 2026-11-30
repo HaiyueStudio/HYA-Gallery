@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/shatter-death",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0e1636",
+    "palette1": "#1a2f66",
+    "palette2": "#2557a3",
+    "palette3": "#3488d6",
+    "palette4": "#5fc0f0",
+    "palette5": "#a2e6ff",
+    "palette6": "#dcf8ff",
+    "palette7": "#ffffff",
+    "seed": 14
+  }
+}

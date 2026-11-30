@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/wisp",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0a1f2e",
+    "palette1": "#0f3d52",
+    "palette2": "#14707e",
+    "palette3": "#1fa8a8",
+    "palette4": "#4fe0c8",
+    "palette5": "#a8fff0",
+    "palette6": "#ffffff",
+    "hover": 36,
+    "seed": 1
+  }
+}

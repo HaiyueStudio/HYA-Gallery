@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "transitions/glitch-wipe",
+  "parameters": {
+    "light": 1,
+    "color": "#0b0a10",
+    "seed": 1,
+    "palette0": "#041418",
+    "palette1": "#08303a",
+    "palette2": "#0c5260",
+    "palette3": "#108088",
+    "palette4": "#18b4b0",
+    "palette5": "#4ce8d8",
+    "palette6": "#b4fff0",
+    "palette7": "#ffffff",
+    "split": "#ff2d6f"
+  }
+}

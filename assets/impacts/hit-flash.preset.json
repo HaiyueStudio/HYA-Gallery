@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "impacts/hit-flash",
+  "parameters": {
+    "light": 1,
+    "palette0": "#14040a",
+    "palette1": "#3a0a14",
+    "palette2": "#6a101c",
+    "palette3": "#a01824",
+    "palette4": "#d42a30",
+    "palette5": "#ff5a50",
+    "palette6": "#ff9a8a",
+    "lines": 7,
+    "side": 1,
+    "seed": 17
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/quake",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0e0c14",
+    "palette1": "#1a1724",
+    "palette2": "#211d2d",
+    "palette3": "#2b2639",
+    "palette4": "#3a3450",
+    "palette5": "#4a4263",
+    "palette6": "#6a6088",
+    "palette7": "#8e86a8",
+    "glow0": "#4a1a0c",
+    "glow1": "#a8401a",
+    "glow2": "#ff8a2a",
+    "glow3": "#ffd27a",
+    "glow4": "#fff4d0",
+    "reach": 118,
+    "seed": 12
+  }
+}

@@ -3,9 +3,20 @@
   "version": 1,
   "effectId": "scifi/force-field",
   "parameters": {
-    "color": "#62dedb",
-    "radius": 47,
-    "panels": 19,
-    "seed": 7
+    "light": 1,
+    "palette0": "#0b1030",
+    "palette1": "#152a63",
+    "palette2": "#1d4f9e",
+    "palette3": "#2582d2",
+    "palette4": "#36b9ee",
+    "palette5": "#8ae8ff",
+    "palette6": "#d4fbff",
+    "palette7": "#ffffff",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d",
+    "radius": 44,
+    "seed": 5
   }
 }

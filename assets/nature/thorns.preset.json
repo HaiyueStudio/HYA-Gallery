@@ -1,0 +1,30 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/thorns",
+  "parameters": {
+    "light": 1,
+    "palette0": "#160c0e",
+    "palette1": "#2e1418",
+    "palette2": "#4e2224",
+    "palette3": "#743a30",
+    "palette4": "#9a5a3e",
+    "palette5": "#c08458",
+    "palette6": "#e2b484",
+    "palette7": "#fbe8c8",
+    "glow0": "#123818",
+    "glow1": "#2f7a2a",
+    "glow2": "#6cb83a",
+    "glow3": "#c8f070",
+    "soil0": "#120c0c",
+    "soil1": "#251917",
+    "soil2": "#3b2a24",
+    "soil3": "#553d31",
+    "soil4": "#715440",
+    "soil5": "#8f6e52",
+    "soil6": "#b8966e",
+    "soil7": "#e6d0a8",
+    "count": 6,
+    "seed": 8
+  }
+}

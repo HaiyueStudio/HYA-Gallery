@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/laser-grid",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a0408",
+    "palette1": "#4a0a12",
+    "palette2": "#8a1020",
+    "palette3": "#d01c2a",
+    "palette4": "#ff4a4a",
+    "palette5": "#ff9a90",
+    "palette6": "#ffe4e0",
+    "palette7": "#ffffff",
+    "metal0": "#0e0d14",
+    "metal1": "#1e1c27",
+    "metal2": "#312e3e",
+    "metal3": "#4b4759",
+    "metal4": "#6f6a82",
+    "metal5": "#9d98b0",
+    "seed": 31
+  }
+}

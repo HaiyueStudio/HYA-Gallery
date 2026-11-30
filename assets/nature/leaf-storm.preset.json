@@ -3,9 +3,25 @@
   "version": 1,
   "effectId": "nature/leaf-storm",
   "parameters": {
-    "color": "#86c86e",
-    "radius": 62,
-    "leaves": 36,
-    "seed": 7
+    "light": 1,
+    "palette0": "#1a2420",
+    "palette1": "#2e4038",
+    "palette2": "#4a6656",
+    "palette3": "#7a9a84",
+    "palette4": "#b4d0b8",
+    "palette5": "#eef8e8",
+    "leaves0": "#123818",
+    "leaves1": "#2f7a2a",
+    "leaves2": "#6cb83a",
+    "leaves3": "#c8f070",
+    "leaves4": "#4a2a08",
+    "leaves5": "#a8701c",
+    "leaves6": "#e8b42e",
+    "leaves7": "#fff09a",
+    "leaves8": "#3a1010",
+    "leaves9": "#9a2e1c",
+    "leaves10": "#e0642a",
+    "leaves11": "#ffb070",
+    "seed": 5
   }
 }

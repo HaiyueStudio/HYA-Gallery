@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/frog",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0a160c",
+    "palette1": "#173a18",
+    "palette2": "#256024",
+    "palette3": "#3a8a2e",
+    "palette4": "#62b440",
+    "palette5": "#a8e070",
+    "palette6": "#e8ffc0",
+    "belly0": "#5e5a24",
+    "belly1": "#bdb45a",
+    "belly2": "#efe9a8",
+    "seed": 1
+  }
+}

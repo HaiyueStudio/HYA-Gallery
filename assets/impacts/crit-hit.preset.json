@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "impacts/crit-hit",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a0510",
+    "palette1": "#5c0a1c",
+    "palette2": "#a3142a",
+    "palette3": "#e0302c",
+    "palette4": "#ff7a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#fff09a",
+    "palette7": "#ffffff",
+    "height": 26,
+    "aim": 0.12,
+    "seed": 3
+  }
+}

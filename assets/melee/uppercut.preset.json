@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/uppercut",
+  "parameters": {
+    "light": 1,
+    "palette0": "#3a1408",
+    "palette1": "#7a2a10",
+    "palette2": "#c4501a",
+    "palette3": "#f08a2a",
+    "palette4": "#ffc94a",
+    "palette5": "#fff2a8",
+    "palette6": "#ffffff",
+    "outline": "#2a0a08",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d",
+    "seed": 11
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/summon-rise",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a0608",
+    "palette1": "#3d0c0c",
+    "palette2": "#7a1a10",
+    "palette3": "#c0381a",
+    "palette4": "#f06a1e",
+    "palette5": "#ffae3a",
+    "palette6": "#ffe08a",
+    "palette7": "#ffffff",
+    "body0": "#060409",
+    "body1": "#0e0913",
+    "body2": "#170f1e",
+    "body3": "#211628",
+    "body4": "#2d2036",
+    "horn0": "#0c080c",
+    "horn1": "#201820",
+    "horn2": "#352a32",
+    "horn3": "#4e3f48",
+    "horn4": "#6e5c64",
+    "stone0": "#1a1424",
+    "stone1": "#2b2639",
+    "stone2": "#4a4263",
+    "stone3": "#6c6488",
+    "stone4": "#9a91b4",
+    "seed": 9
+  }
+}

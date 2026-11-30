@@ -1,0 +1,16 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/charmed",
+  "parameters": {
+    "light": 1,
+    "palette0": "#3a0a1e",
+    "palette1": "#7a1238",
+    "palette2": "#c4245a",
+    "palette3": "#f04e86",
+    "palette4": "#ff8ab0",
+    "palette5": "#ffc8da",
+    "palette6": "#ffffff",
+    "seed": 8
+  }
+}

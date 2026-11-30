@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/crystal-shard",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a0a04",
+    "palette1": "#3e1606",
+    "palette2": "#702a08",
+    "palette3": "#a8480c",
+    "palette4": "#e07818",
+    "palette5": "#ffa838",
+    "palette6": "#ffd890",
+    "palette7": "#ffffff",
+    "seed": 8
+  }
+}

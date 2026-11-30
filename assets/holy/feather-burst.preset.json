@@ -1,0 +1,16 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "holy/feather-burst",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a4560",
+    "palette1": "#7a7494",
+    "palette2": "#aaa5c2",
+    "palette3": "#d6d3e6",
+    "palette4": "#f4f3fa",
+    "palette5": "#ffffff",
+    "glow": "#fff0c0",
+    "seed": 4
+  }
+}

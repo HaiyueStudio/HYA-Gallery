@@ -1,0 +1,8 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "moves/arrow-shot",
+  "parameters": {
+    "seed": 1
+  }
+}

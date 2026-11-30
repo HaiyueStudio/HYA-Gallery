@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "spawn/spawn-portal",
+  "parameters": {
+    "light": 1,
+    "palette0": "#12081f",
+    "palette1": "#2a0f4d",
+    "palette2": "#481b8c",
+    "palette3": "#7330d0",
+    "palette4": "#a35cff",
+    "palette5": "#cf9bff",
+    "palette6": "#f1dcff",
+    "palette7": "#ffffff",
+    "width": 28,
+    "seed": 6
+  }
+}

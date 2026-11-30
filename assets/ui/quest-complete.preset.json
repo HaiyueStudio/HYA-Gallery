@@ -1,0 +1,25 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ui/quest-complete",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1405",
+    "palette1": "#5c3008",
+    "palette2": "#9a5a0e",
+    "palette3": "#d48e18",
+    "palette4": "#f5b92c",
+    "palette5": "#ffde5e",
+    "palette6": "#fff4bc",
+    "palette7": "#ffffff",
+    "ribbon0": "#1e0608",
+    "ribbon1": "#45101a",
+    "ribbon2": "#7a1a26",
+    "ribbon3": "#ad2632",
+    "ribbon4": "#d8433f",
+    "ribbon5": "#f27a5e",
+    "ribbon6": "#ffb79a",
+    "text": "QUEST COMPLETE",
+    "seed": 8
+  }
+}

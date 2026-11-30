@@ -1,0 +1,31 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "projectiles/muzzle-shotgun",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#8a1f17",
+    "palette2": "#c9281f",
+    "palette3": "#f2561d",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#ffe26b",
+    "palette7": "#fff3a6",
+    "palette8": "#ffffff",
+    "smoke0": "#221e2a",
+    "smoke1": "#36313f",
+    "smoke2": "#4e4858",
+    "smoke3": "#6a6474",
+    "smoke4": "#888192",
+    "smoke5": "#a8a1b1",
+    "smoke6": "#c8c1cf",
+    "shell0": "#4a0f14",
+    "shell1": "#9a1e22",
+    "shell2": "#d8423a",
+    "shell3": "#8c5c1c",
+    "shell4": "#e9b54a",
+    "height": 26,
+    "seed": 5
+  }
+}

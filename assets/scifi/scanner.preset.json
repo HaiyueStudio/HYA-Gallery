@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/scanner",
+  "parameters": {
+    "light": 1,
+    "palette0": "#03140a",
+    "palette1": "#06301a",
+    "palette2": "#0c5a2c",
+    "palette3": "#16893e",
+    "palette4": "#2cc256",
+    "palette5": "#7cf08c",
+    "palette6": "#d0ffd4",
+    "palette7": "#ffffff",
+    "seed": 22
+  }
+}

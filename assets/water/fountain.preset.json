@@ -3,9 +3,15 @@
   "version": 1,
   "effectId": "water/fountain",
   "parameters": {
-    "color": "#69cffa",
-    "height": 72,
-    "droplets": 42,
-    "seed": 7
+    "light": 1,
+    "palette0": "#0a1630",
+    "palette1": "#123063",
+    "palette2": "#1b5596",
+    "palette3": "#2a7fc4",
+    "palette4": "#45a9e3",
+    "palette5": "#86d3f5",
+    "palette6": "#cdf1ff",
+    "palette7": "#ffffff",
+    "seed": 3
   }
 }

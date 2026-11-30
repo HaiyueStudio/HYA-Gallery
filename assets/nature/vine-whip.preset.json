@@ -1,0 +1,29 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/vine-whip",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0c1a10",
+    "palette1": "#173a1a",
+    "palette2": "#24582a",
+    "palette3": "#357a34",
+    "palette4": "#52a03e",
+    "palette5": "#86c84e",
+    "palette6": "#c4ec7a",
+    "palette7": "#f4ffd0",
+    "thorn0": "#2a1410",
+    "thorn1": "#5e2a1a",
+    "thorn2": "#a04c2e",
+    "thorn3": "#e89a6a",
+    "soil0": "#120c0c",
+    "soil1": "#251917",
+    "soil2": "#3b2a24",
+    "soil3": "#553d31",
+    "soil4": "#715440",
+    "soil5": "#8f6e52",
+    "soil6": "#b8966e",
+    "soil7": "#e6d0a8",
+    "seed": 3
+  }
+}

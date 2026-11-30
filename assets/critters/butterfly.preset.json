@@ -3,9 +3,18 @@
   "version": 1,
   "effectId": "critters/butterfly",
   "parameters": {
-    "color": "#d38ce8",
-    "span": 29,
-    "motes": 20,
-    "seed": 7
+    "light": 1,
+    "palette0": "#0b0f24",
+    "palette1": "#16224f",
+    "palette2": "#1f3f8a",
+    "palette3": "#2f74c8",
+    "palette4": "#4fb4f0",
+    "palette5": "#a0e6ff",
+    "palette6": "#ffffff",
+    "spots0": "#3a1a08",
+    "spots1": "#c8641a",
+    "spots2": "#ffb43c",
+    "spots3": "#fff0b0",
+    "seed": 1
   }
 }

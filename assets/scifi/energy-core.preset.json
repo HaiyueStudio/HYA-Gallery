@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scifi/energy-core",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a0516",
+    "palette1": "#3d0a33",
+    "palette2": "#701560",
+    "palette3": "#b0228f",
+    "palette4": "#f53cd1",
+    "palette5": "#ff86e6",
+    "palette6": "#ffd2f6",
+    "palette7": "#ffffff",
+    "metal0": "#0e0d14",
+    "metal1": "#1e1c27",
+    "metal2": "#312e3e",
+    "metal3": "#4b4759",
+    "metal4": "#6f6a82",
+    "metal5": "#9d98b0",
+    "seed": 35
+  }
+}

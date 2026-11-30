@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/heavy-cleave",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a0c10",
+    "palette1": "#5c1414",
+    "palette2": "#a3241a",
+    "palette3": "#e0481c",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#fff0a0",
+    "palette7": "#ffffff",
+    "stone": "#4a3f69",
+    "seed": 5
+  }
+}

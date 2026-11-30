@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "transitions/crt-off",
+  "parameters": {
+    "light": 1,
+    "color": "#0b0a10",
+    "seed": 1,
+    "palette0": "#060a14",
+    "palette1": "#0e1a33",
+    "palette2": "#1a3360",
+    "palette3": "#2a5a9a",
+    "palette4": "#4a8fd0",
+    "palette5": "#8cc4f0",
+    "palette6": "#d4ecff",
+    "palette7": "#ffffff"
+  }
+}

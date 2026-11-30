@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "holy/resurrection",
+  "parameters": {
+    "light": 1,
+    "palette0": "#3b1d2a",
+    "palette1": "#7a3a2c",
+    "palette2": "#c4652e",
+    "palette3": "#f0a040",
+    "palette4": "#ffd25e",
+    "palette5": "#fff0a0",
+    "palette6": "#fffbe0",
+    "palette7": "#ffffff",
+    "ash0": "#16131c",
+    "ash1": "#26222f",
+    "ash2": "#3a3546",
+    "ash3": "#524c5e",
+    "ash4": "#6e6878",
+    "ash5": "#8c8796",
+    "seed": 5
+  }
+}

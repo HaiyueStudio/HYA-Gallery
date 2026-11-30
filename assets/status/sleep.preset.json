@@ -1,0 +1,15 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/sleep",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a1636",
+    "palette1": "#3c3a7a",
+    "palette2": "#6f78c8",
+    "palette3": "#a9b8f0",
+    "palette4": "#dfe6ff",
+    "palette5": "#ffffff",
+    "seed": 3
+  }
+}

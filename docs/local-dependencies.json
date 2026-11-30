@@ -4,12 +4,12 @@
       "name": "@haiyue/engine",
       "version": "0.2.4",
       "source": {
-        "sha256": "9ec950a2bcc84b5e2eeaad06e0f7dfd403d111111f78d3e732cd2e886972711b",
-        "files": 677
+        "sha256": "aeda955bacffa8375002a28e9bd442a9f36f84f0c0e95866fe5f601f08474f39",
+        "files": 684
       },
       "dist": {
-        "sha256": "1de58c2512e858963844162b9ae1e9e47e088e001ac13b70d41e29aa362e4bd2",
-        "files": 165
+        "sha256": "76374d2b58fa715ef2d13c55e3117e8c0dfafd611875c533e790d8d7c4408c47",
+        "files": 166
       }
     },
     {
@@ -28,12 +28,12 @@
       "name": "@haiyue/extensions",
       "version": "0.2.4",
       "source": {
-        "sha256": "b5d9680f2d06951b44203fda3c1b7b43bb09570c3104a6f3e6c6712920e4ff5c",
-        "files": 513
+        "sha256": "f3888e7b6b131adc92e0c082684b85f2f61c153b121a4c247cf4cb17e711987f",
+        "files": 520
       },
       "dist": {
-        "sha256": "8d3182f0314dfbf7c25c891f226bfe8d063648ccf4a2ae934c7028a67f7990ff",
-        "files": 103
+        "sha256": "8498418acc6f59782a559e5eacda8cc73676e49e48ec81c284034e4a97f4924a",
+        "files": 106
       }
     },
     {

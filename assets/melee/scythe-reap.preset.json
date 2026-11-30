@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/scythe-reap",
+  "parameters": {
+    "light": 1,
+    "palette0": "#07040c",
+    "palette1": "#140a22",
+    "palette2": "#24113a",
+    "palette3": "#3b1d58",
+    "palette4": "#5a3a82",
+    "palette5": "#7fd6c0",
+    "palette6": "#d8fff2",
+    "palette7": "#ffffff",
+    "seed": 13
+  }
+}

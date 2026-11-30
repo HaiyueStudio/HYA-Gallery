@@ -1,0 +1,23 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "nature/earth-spike",
+  "parameters": {
+    "light": 1,
+    "palette0": "#120c0c",
+    "palette1": "#251917",
+    "palette2": "#3b2a24",
+    "palette3": "#553d31",
+    "palette4": "#715440",
+    "palette5": "#8f6e52",
+    "palette6": "#b8966e",
+    "palette7": "#e6d0a8",
+    "glow0": "#4a1a0c",
+    "glow1": "#a8401a",
+    "glow2": "#ff8a2a",
+    "glow3": "#ffd27a",
+    "glow4": "#fff4d0",
+    "height": 62,
+    "seed": 5
+  }
+}

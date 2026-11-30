@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/hammer-smash",
+  "parameters": {
+    "light": 1,
+    "palette0": "#141834",
+    "palette1": "#242c5c",
+    "palette2": "#38479a",
+    "palette3": "#5a72d0",
+    "palette4": "#8fa8f0",
+    "palette5": "#c4d4ff",
+    "palette6": "#eef3ff",
+    "palette7": "#ffffff",
+    "stone": "#4a3f69",
+    "seed": 9
+  }
+}

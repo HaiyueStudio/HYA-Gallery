@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "impacts/heavy-landing",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1c1a24",
+    "palette1": "#2f2a3a",
+    "palette2": "#4a4258",
+    "palette3": "#6b6280",
+    "palette4": "#9088a4",
+    "palette5": "#bdb6cc",
+    "palette6": "#e6e1ee",
+    "stone": "#4a3f69",
+    "seed": 14
+  }
+}

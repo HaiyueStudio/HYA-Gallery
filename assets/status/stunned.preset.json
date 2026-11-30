@@ -1,0 +1,21 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/stunned",
+  "parameters": {
+    "light": 1,
+    "palette0": "#3a1e0c",
+    "palette1": "#8a4a12",
+    "palette2": "#d88a1c",
+    "palette3": "#f5c030",
+    "palette4": "#ffe36e",
+    "palette5": "#fff6c8",
+    "palette6": "#ffffff",
+    "birds0": "#1a1422",
+    "birds1": "#6a7fae",
+    "birds2": "#b8c8e8",
+    "birds3": "#f4f8ff",
+    "beak": "#ffae35",
+    "seed": 2
+  }
+}

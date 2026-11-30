@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "holy/blessing",
+  "parameters": {
+    "light": 1,
+    "palette0": "#3b1d2a",
+    "palette1": "#7a3a2c",
+    "palette2": "#c4652e",
+    "palette3": "#f0a040",
+    "palette4": "#ffd25e",
+    "palette5": "#fff0a0",
+    "palette6": "#fffbe0",
+    "palette7": "#ffffff",
+    "seed": 7
+  }
+}

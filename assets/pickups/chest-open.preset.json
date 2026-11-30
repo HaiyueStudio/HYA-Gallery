@@ -1,0 +1,25 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "pickups/chest-open",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1e1206",
+    "palette1": "#4a2c08",
+    "palette2": "#86520c",
+    "palette3": "#c48412",
+    "palette4": "#f0b424",
+    "palette5": "#ffe066",
+    "palette6": "#fff6c4",
+    "palette7": "#ffffff",
+    "wood0": "#110a10",
+    "wood1": "#24131a",
+    "wood2": "#3a1f1f",
+    "wood3": "#552d24",
+    "wood4": "#73402c",
+    "wood5": "#925737",
+    "wood6": "#b07246",
+    "coins": 12,
+    "seed": 3
+  }
+}

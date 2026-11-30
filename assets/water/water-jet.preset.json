@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "water/water-jet",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0a1630",
+    "palette1": "#123063",
+    "palette2": "#1b5596",
+    "palette3": "#2a7fc4",
+    "palette4": "#45a9e3",
+    "palette5": "#86d3f5",
+    "palette6": "#cdf1ff",
+    "palette7": "#ffffff",
+    "length": 118,
+    "seed": 3
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/flying-skull",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#8a1f17",
+    "palette2": "#c9281f",
+    "palette3": "#f2561d",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#ffe26b",
+    "palette7": "#fff3a6",
+    "palette8": "#ffffff",
+    "bone0": "#1a1114",
+    "bone1": "#3e2b2a",
+    "bone2": "#6b5144",
+    "bone3": "#9e8467",
+    "bone4": "#cdb892",
+    "bone5": "#efe2bf",
+    "bone6": "#fffaea",
+    "hover": 40,
+    "floor": true,
+    "seed": 1
+  }
+}

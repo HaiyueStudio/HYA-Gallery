@@ -1,0 +1,20 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "melee/double-slash",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a0a22",
+    "palette1": "#5e1238",
+    "palette2": "#a01f4e",
+    "palette3": "#e0386a",
+    "palette4": "#ff86a6",
+    "palette5": "#ffd2dd",
+    "palette6": "#ffffff",
+    "sparks0": "#fff3a6",
+    "sparks1": "#ffe26b",
+    "sparks2": "#ff8a2a",
+    "sparks3": "#f2561d",
+    "seed": 6
+  }
+}

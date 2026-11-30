@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/slowed",
+  "parameters": {
+    "light": 1,
+    "palette0": "#081a24",
+    "palette1": "#0e3446",
+    "palette2": "#165a6e",
+    "palette3": "#2a8a9a",
+    "palette4": "#52bcc4",
+    "palette5": "#9ee6e0",
+    "palette6": "#e2fff8",
+    "palette7": "#ffffff",
+    "seed": 7
+  }
+}

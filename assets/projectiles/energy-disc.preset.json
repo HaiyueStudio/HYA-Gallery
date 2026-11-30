@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "projectiles/energy-disc",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0a0f2e",
+    "palette1": "#172a78",
+    "palette2": "#2550d0",
+    "palette3": "#3f8cff",
+    "palette4": "#7cc8ff",
+    "palette5": "#c8f0ff",
+    "palette6": "#ffffff",
+    "size": 9,
+    "teeth": 8,
+    "speed": 220,
+    "seed": 5
+  }
+}

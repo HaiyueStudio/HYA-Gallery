@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+import {resolve} from 'node:path';
+import {mkdir,writeFile} from 'node:fs/promises';
+const require=createRequire(new URL('../../Engine/package.json',import.meta.url)),{rollup}=require('rollup'),{nodeResolve}=require('@rollup/plugin-node-resolve'),commonjs=require('@rollup/plugin-commonjs'),ts=require('typescript');
+const graph=await rollup({input:{gallery:resolve('src/app.ts'),consumer:resolve('src/consumer.ts')},plugins:[{name:'typescript',transform(code,id){if(id.endsWith('.ts'))return{code:ts.transpileModule(code,{compilerOptions:{target:ts.ScriptTarget.ES2023,module:ts.ModuleKind.ESNext,verbatimModuleSyntax:true}}).outputText,map:null};}},nodeResolve({browser:true,extensions:['.mjs','.js','.json','.ts']}),commonjs()],onwarn(w,h){if(w.code!=='CIRCULAR_DEPENDENCY')h(w);}});
+const output=await graph.generate({format:'es'});await graph.close();
+const modules=[...new Set(output.output.flatMap(chunk=>chunk.type==='chunk'?Object.entries(chunk.modules).filter(([,m])=>m.renderedLength>0).map(([id])=>id):[]))];
+const referenceImports=modules.filter(id=>/[/\\]vendor[/\\]pixelfx[/\\]|[/\\]scripts[/\\](?:magic-sources|magic-source-reference|native-magic)|[/\\]compiler[/\\](?:frame-atlas|.*-source)\./.test(id));assert.deepEqual(referenceImports,[]);
+const report={status:'passed',referenceImports,modules:modules.length};await mkdir('.artifacts/magic-native',{recursive:true});await writeFile('.artifacts/magic-native/production-graph.json',JSON.stringify(report,null,2)+'\n');console.log(report);

@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "holy/heal-aoe",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0e2a24",
+    "palette1": "#14472f",
+    "palette2": "#1d6e3a",
+    "palette3": "#2f9a45",
+    "palette4": "#5cc654",
+    "palette5": "#a0e46c",
+    "palette6": "#dcffb4",
+    "palette7": "#ffffff",
+    "reach": 104,
+    "seed": 6
+  }
+}

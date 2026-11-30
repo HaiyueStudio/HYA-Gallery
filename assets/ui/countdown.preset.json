@@ -1,0 +1,27 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ui/countdown",
+  "parameters": {
+    "light": 1,
+    "palette0": "#0a1030",
+    "palette1": "#142a66",
+    "palette2": "#1f4fae",
+    "palette3": "#2f86e6",
+    "palette4": "#5cc4ff",
+    "palette5": "#a8e8ff",
+    "palette6": "#e6fbff",
+    "palette7": "#ffffff",
+    "go0": "#0b2410",
+    "go1": "#16501c",
+    "go2": "#22882a",
+    "go3": "#3cc23a",
+    "go4": "#7ee84c",
+    "go5": "#c4ff8a",
+    "go6": "#f0ffd6",
+    "go7": "#ffffff",
+    "from": 3,
+    "word": "GO!",
+    "seed": 5
+  }
+}

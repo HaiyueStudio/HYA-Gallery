@@ -1,0 +1,4 @@
+import {readFile} from 'node:fs/promises';
+import {portableMeta,portableParameters} from './portable-source-reference.mjs';
+export * from './portable-source-reference.mjs';
+export async function portableRuntime(id,parameters={}){const spec=await portableMeta(id),module=await WebAssembly.compile(await readFile('native/'+id+'.wasm').catch(()=>readFile('native/'+id.split('/')[0]+'/build/'+id.split('/')[1]+'.wasm'))),{exports:e}=await WebAssembly.instantiate(module,{math:Math,env:{abort(){throw Error('Native procedural program aborted: '+id);}}}),values=portableParameters(spec.meta,parameters);new Float64Array(e.memory.buffer,e.parameters(),values.length).set(values);return{...spec,e,render(time){e.render(time);const data=new Uint8Array(e.memory.buffer,e.output(),spec.size[0]*spec.size[1]*4).slice();e.__collect?.();return data;}};}

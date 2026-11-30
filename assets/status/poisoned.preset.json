@@ -3,10 +3,16 @@
   "version": 1,
   "effectId": "status/poisoned",
   "parameters": {
-    "color": "#a1df66",
-    "radius": 27,
-    "bubbles": 24,
-    "actor": true,
-    "seed": 7
+    "light": 1,
+    "palette0": "#0e1d14",
+    "palette1": "#173320",
+    "palette2": "#23552e",
+    "palette3": "#318232",
+    "palette4": "#55b92f",
+    "palette5": "#8eea3f",
+    "palette6": "#cfff63",
+    "palette7": "#f6ffc2",
+    "veins": "#2c1a3a",
+    "seed": 5
   }
 }

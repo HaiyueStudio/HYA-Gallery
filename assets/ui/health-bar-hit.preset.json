@@ -1,0 +1,19 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ui/health-bar-hit",
+  "parameters": {
+    "light": 1,
+    "palette0": "#1a0508",
+    "palette1": "#4a0b12",
+    "palette2": "#8c1420",
+    "palette3": "#d42a2e",
+    "palette4": "#ff5a4a",
+    "palette5": "#ff9a86",
+    "palette6": "#ffd8cc",
+    "palette7": "#ffffff",
+    "from": 0.8,
+    "to": 0.45,
+    "seed": 3
+  }
+}

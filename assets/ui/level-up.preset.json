@@ -1,0 +1,18 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ui/level-up",
+  "parameters": {
+    "light": 1,
+    "palette0": "#2a1405",
+    "palette1": "#5c3008",
+    "palette2": "#9a5a0e",
+    "palette3": "#d48e18",
+    "palette4": "#f5b92c",
+    "palette5": "#ffde5e",
+    "palette6": "#fff4bc",
+    "palette7": "#ffffff",
+    "text": "LEVEL UP!",
+    "seed": 5
+  }
+}

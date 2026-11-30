@@ -1,0 +1,17 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "critters/slime",
+  "parameters": {
+    "light": 1,
+    "palette0": "#061412",
+    "palette1": "#0b2f2b",
+    "palette2": "#12594a",
+    "palette3": "#1f8f4f",
+    "palette4": "#47c752",
+    "palette5": "#a6f06a",
+    "palette6": "#f0ffd2",
+    "hop": 24,
+    "seed": 1
+  }
+}

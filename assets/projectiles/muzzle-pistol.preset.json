@@ -1,0 +1,30 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "projectiles/muzzle-pistol",
+  "parameters": {
+    "light": 1,
+    "palette0": "#4a1712",
+    "palette1": "#8a1f17",
+    "palette2": "#c9281f",
+    "palette3": "#f2561d",
+    "palette4": "#ff8a2a",
+    "palette5": "#ffc23d",
+    "palette6": "#ffe26b",
+    "palette7": "#fff3a6",
+    "palette8": "#ffffff",
+    "brass0": "#4a2e10",
+    "brass1": "#8c5c1c",
+    "brass2": "#d9a441",
+    "brass3": "#ffe39a",
+    "smoke0": "#26222e",
+    "smoke1": "#3b3644",
+    "smoke2": "#544e5e",
+    "smoke3": "#6f6979",
+    "smoke4": "#8c8596",
+    "smoke5": "#aca5b5",
+    "smoke6": "#cbc4d2",
+    "height": 26,
+    "seed": 3
+  }
+}

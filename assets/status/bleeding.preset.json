@@ -1,0 +1,15 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "status/bleeding",
+  "parameters": {
+    "light": 1,
+    "palette0": "#350711",
+    "palette1": "#5e0c1b",
+    "palette2": "#931327",
+    "palette3": "#c71e33",
+    "palette4": "#f2384a",
+    "palette5": "#ff8a7a",
+    "seed": 5
+  }
+}
