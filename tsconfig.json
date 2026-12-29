@@ -6,5 +6,5 @@
     "typeRoots": ["../Engine/node_modules/@types", "../Engine/node_modules/@webgpu"],
     "types": ["types"], "resolveJsonModule": true
   },
-  "include": ["src/**/*.ts"]
+  "include": ["src/**/*.ts", "examples/moon-card/main.ts"]
 }

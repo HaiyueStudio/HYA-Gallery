@@ -6,6 +6,12 @@
 
 ## 运行
 
+### 海月 · 立体卡牌
+
+[打开示例说明](examples/moon-card/README.md)。运行 `npm run dev` 后，在侧栏点「海月 · 立体卡牌示例」，也可以打开本地服务的 `/examples/moon-card/index.html`。运行 `npm run card:standalone` 可生成双击打开的 `dist/moon-card.html`。独立卡牌文件在 [moon-card.hya](examples/moon-card/moon-card.hya)，需要支持 WebGPU 和 `org.haiyue.shader-effect@1` 的播放器。此示例单独发布，不计入 246 项素材。
+
+### 素材库
+
 需要 Node.js 22.6 或更高版本，相邻 Engine、UI 仓库需要已有构建产物。本项目复用 Engine/node_modules 内的 TypeScript、Rollup 和插件。
 
 ~~~powershell

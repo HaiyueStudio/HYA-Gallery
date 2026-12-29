@@ -9,6 +9,8 @@
   },
   "scripts": {
     "dev": "node scripts/dev.mjs",
+    "card:standalone": "node examples/moon-card/standalone.mjs",
+    "test:moon-card": "npm run build && node examples/moon-card/check.mjs chrome && node examples/moon-card/check.mjs msedge",
     "build": "node scripts/build.mjs",
     "typecheck": "node scripts/typecheck.mjs",
     "test": "node --experimental-strip-types --test test/compiler.test.ts test/native-policy.test.ts test/weather-native.test.ts test/fire-native.test.ts test/ice-native.test.ts test/lightning-native.test.ts test/element-native.test.ts test/resources.test.ts test/portable-native.test.ts test/magic-native.test.ts test/complete-native.test.ts",
