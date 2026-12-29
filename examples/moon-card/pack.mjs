@@ -1,10 +1,10 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
-import {ANIMATION_SHADER_EFFECT_EXTENSION_ID as type, createAnimationShaderParseOptions,
-  encodeAnimationBinary,parseAnimation} from '@haiyue/animation-spec';
 
 const here=new URL('./',import.meta.url);
-export async function packCard(output=new URL('moon-card.hya',here)) {
+export async function packCard(output=new URL('moon-card.hya',here),spec='@haiyue/animation-spec') {
+  const {ANIMATION_SHADER_EFFECT_EXTENSION_ID:type, createAnimationShaderParseOptions,
+    encodeAnimationBinary,parseAnimation}=await import(spec);
   const size=[960,1260];
   const resources=await Promise.all(['moon','hero','ink'].map(async id=>{
     const bytes=await readFile(new URL('art/'+id+'.png',here));

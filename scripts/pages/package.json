@@ -1,0 +1,9 @@
+{
+  "name": "hya-gallery-pages-build",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "rollup": "4.62.4",
+    "typescript": "5.9.3"
+  }
+}

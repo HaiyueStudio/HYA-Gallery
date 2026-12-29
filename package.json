@@ -12,6 +12,8 @@
     "card:standalone": "node examples/moon-card/standalone.mjs",
     "test:moon-card": "npm run build && node examples/moon-card/check.mjs chrome && node examples/moon-card/check.mjs msedge",
     "build": "node scripts/build.mjs",
+    "pages:runtime": "node scripts/pages/runtime.mjs",
+    "build:pages": "node scripts/build.mjs --pages",
     "typecheck": "node scripts/typecheck.mjs",
     "test": "node --experimental-strip-types --test test/compiler.test.ts test/native-policy.test.ts test/weather-native.test.ts test/fire-native.test.ts test/ice-native.test.ts test/lightning-native.test.ts test/element-native.test.ts test/resources.test.ts test/portable-native.test.ts test/magic-native.test.ts test/complete-native.test.ts",
     "test:browser": "npm run build && node --experimental-strip-types scripts/complete-browser-qa.mjs",

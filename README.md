@@ -4,6 +4,14 @@
 
 **当前正式交付 246 项：固定原版全部 244 项特效、2 项独立角色/靶子，22 类，零原型、零待迁移项。** 本轮完成界面反馈 12 项、组合招式 12 项、科幻 12 项、命中 11 项、弹道 13 项、自然 13 项、小生物 12 项，共 85 项，替换最后 7 项旧原型。所有生产动效使用原生 HYA 算法与参数，不含 spritesheet、动画帧或逐帧烘焙数据。详见 [本轮实现与验收](docs/complete-native.md) 和 [迁移状态](docs/native-migration.md)。
 
+## GitHub Pages
+
+[在线素材库](https://haiyuestudio.github.io/HYA-Gallery/) · [海月立体卡牌](https://haiyuestudio.github.io/HYA-Gallery/examples/moon-card/) · [部署记录](https://github.com/HaiyueStudio/HYA-Gallery/actions/workflows/pages.yml)
+
+推送到 `main` 自动构建并发布，也可在 Actions 的「Deploy HYA Gallery to GitHub Pages」选择 `main` 并点击 Run workflow。仓库的 Settings → Pages → Source 选择 GitHub Actions。工作流只上传本次生成的 `dist/`，发布前会比对示例与在线下载文件的字节。
+
+独立构建使用 Node.js 22，运行 `npm ci --prefix scripts/pages` 和 `npm run build:pages`。CI 使用 `vendor/haiyue/` 中由公开 API 打包的运行时，包含尚未进入 Engine 主线的 Shader 扩展。升级运行时时，在已有 Engine、UI 构建产物的开发工作区运行 `npm run pages:runtime` 并提交更新后的依赖。修改卡牌图片或 WGSL 后，运行 `npm run card:standalone` 同步示例的 HYA 文件。
+
 ## 运行
 
 ### 海月 · 立体卡牌

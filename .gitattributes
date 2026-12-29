@@ -7,3 +7,4 @@
 *.wasm binary
 *.zip binary
 *.png binary
+vendor/haiyue/*.mjs linguist-generated=true -diff
