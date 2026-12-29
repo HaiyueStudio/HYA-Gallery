@@ -4,6 +4,7 @@ import {extname,resolve,sep} from 'node:path';
 import {readFile,mkdir} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
+import {checkPose} from './check-pose.mjs';
 
 const {chromium}=createRequire(new URL('../../../UI/package.json',import.meta.url))('playwright');
 const dist=fileURLToPath(new URL('../../dist/',import.meta.url));
@@ -35,6 +36,7 @@ try {
   }
   const snap=async name=>page.screenshot({path:resolve(dir,channel+'-'+name+'.png')});
   await open(.5);
+  await checkPose(page);
   console.log(channel,await page.evaluate(async()=>{
     const adapter=await navigator.gpu.requestAdapter();
     return [adapter.info.vendor,adapter.info.architecture,document.querySelector('canvas').width];

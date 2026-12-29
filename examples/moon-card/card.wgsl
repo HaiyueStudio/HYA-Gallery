@@ -185,6 +185,54 @@ fn emblem(p:vec2f,spec:f32) -> vec3f {
   return col*vec3f(1.,.993,.96);
 }
 
+// Fixed attachment points in the original portrait.
+const elbow=vec2f(.418,.482);
+const wrist=vec2f(.339,.366);
+const hand=vec2f(.285,.308);
+
+struct FigurePose {
+  uv:vec2f,
+  flowingHair:f32,
+}
+fn armAngles(a:f32) -> vec2f {
+  let lift=.156*sin(2.*a-1.95)+.037*sin(a-1.);
+  let wristTurn=.155*sin(2.*a-2.31);
+  return vec2f(lift,wristTurn);
+}
+
+fn figurePose(rest:vec2f, a:f32, look:vec2f, arm:vec2f) -> FigurePose {
+  let joint=around(rest,vec2f(.301,.328),vec2f(.218,.189));
+  var st=hinge(rest,elbow,arm.x,joint);
+  st=hinge(st,wrist,arm.y,around(st,hand,vec2f(.159,.108)));
+  let highHair=1.-smoothstep(.53,.75,rest.y);
+  let leftLocks=(1.-smoothstep(.044,.405,rest.x))*smoothstep(.401,.545,rest.y)*highHair;
+  let rightLocks=smoothstep(.698,.971,rest.x)*highHair;
+  let rootWave=2.*a+st.y*8.;
+  let drift=1.85*st.x+st.y*3.3;
+  st.y+=leftLocks*(.046*sin(rootWave+st.x*8.)+.021*sin(a-drift));
+  st.x+=leftLocks*(.025*cos(a*2.+st.y*7.)+.028*look.x);
+  st.y+=rightLocks*(.052*sin(a*2.-st.x*9.+rest.y*8.)+.018*sin(a*3.+drift));
+  st.x+=rightLocks*(.029*cos(rootWave+st.x)+.041*look.x);
+  st.y+=glow((rest-vec2f(.526,.39))/vec2f(.17,.21))*.008*sin(2.*a);
+  let trailing=smoothstep(.497,.771,st.y)*smoothstep(.641,.778,st.x);
+  st=hinge(st,vec2f(.713,.491),.084*sin(2.*a-.4)-.129*look.x,trailing);
+  let leftArm=vec2f(.343,.392);
+  let rightArm=vec2f(.707,.629);
+  st=cloth(st,leftArm,vec2f(.192,.564),2.*a+.64,look,.096);
+  st=cloth(st,rightArm,vec2f(.812,.897),2.*a+2.1,look,.124);
+  st.x+=smoothstep(.655,.962,rest.y)*.011*sin(2.*a-rest.y*7.);
+  st.x+=(max(.15-st.x,0.)-max(0.,st.x-.82))*.48*highHair;
+  // The face, bun, hairpins and earrings share the portrait's projection.
+  // Fade the arm, cloth and breathing offsets out before they reach them.
+  let head=smoothstep(.374,.449,rest.x)*(1.-smoothstep(.697,.789,rest.x))
+          *(1.-smoothstep(.309,.409,rest.y));
+  st=mix(st,rest,head);
+  // The loose strand starts above the bun (y = 0.086). Keep its root fixed.
+  let tip=head*(1.-smoothstep(.012,.082,rest.y));
+  st.x+=tip*.007*sin(2.*a-1.);
+  return FigurePose(st,leftLocks+rightLocks);
+}
+
 @fragment fn hy_fragment(@builtin(position) xy:vec4f) -> @location(0) vec4f {
   let seconds=f.sizeTime.w;
   let a=tau*seconds/6.;
@@ -252,39 +300,13 @@ fn emblem(p:vec2f,spec:f32) -> vec3f {
                    +.73*flight(p-look*37.,seconds,2.94,2.88,vec2f(283,32),.48,1.82));
     }
 
-    let lift=.156*sin(2.*a-1.95)+.037*sin(a-1.);
-    let wristTurn=.155*sin(2.*a-2.31);
+    let arm=armAngles(a);
     let origin=vec2f(57.,49.)-vec2f(137.,74.)*look+vec2f(3.*sin(a),4.*sin(2.*a));
     let scale=vec2f(678.,648.);
     let rest=(p-origin)/scale;
-    let elbow=vec2f(.418,.482);
-    let wrist=vec2f(.339,.366);
-    let hand=vec2f(.285,.308);
-    let palm=origin+scale*(elbow+rot(lift)*(wrist+rot(wristTurn)*(hand-wrist)-elbow));
-    let joint=around(rest,vec2f(.301,.328),vec2f(.218,.189));
-    var st=hinge(rest,elbow,lift,joint);
-    st=hinge(st,wrist,wristTurn,around(st,hand,vec2f(.159,.108)));
-    let highHair=1.-smoothstep(.53,.75,rest.y);
-    let leftLocks=(1.-smoothstep(.044,.405,rest.x))*smoothstep(.401,.545,rest.y)*highHair;
-    let rightLocks=smoothstep(.698,.971,rest.x)*highHair;
-    let rootWave=2.*a+st.y*8.;
-    let drift=1.85*st.x+st.y*3.3;
-    st.y+=leftLocks*(.046*sin(rootWave+st.x*8.)+.021*sin(a-drift));
-    st.x+=leftLocks*(.025*cos(a*2.+st.y*7.)+.028*look.x);
-    st.y+=rightLocks*(.052*sin(a*2.-st.x*9.+rest.y*8.)+.018*sin(a*3.+drift));
-    st.x+=rightLocks*(.029*cos(rootWave+st.x)+.041*look.x);
-    // Crown, breathing and trailing wrist move on different delays.
-    st.x+=around(rest,vec2f(.57,.04),vec2f(.17,.10))*.024*sin(2.*a-1.);
-    st.y+=glow((rest-vec2f(.526,.39))/vec2f(.17,.21))*.008*sin(2.*a);
-    let trailing=smoothstep(.497,.771,st.y)*smoothstep(.641,.778,st.x);
-    st=hinge(st,vec2f(.713,.491),.084*sin(2.*a-.4)-.129*look.x,trailing);
-    let leftArm=vec2f(.343,.392);
-    let rightArm=vec2f(.707,.629);
-    st=cloth(st,leftArm,vec2f(.192,.564),2.*a+.64,look,.096);
-    st=cloth(st,rightArm,vec2f(.812,.897),2.*a+2.1,look,.124);
-    st.x+=smoothstep(.655,.962,rest.y)*.011*sin(2.*a-rest.y*7.);
-    st.x+=(max(.15-st.x,0.)-max(0.,st.x-.82))*.48*highHair;
-
+    let palm=origin+scale*(elbow+rot(arm.x)*(wrist+rot(arm.y)*(hand-wrist)-elbow));
+    let pose=figurePose(rest,a,look,arm);
+    let st=pose.uv;
     let fg=readFigure(st);
     let curl=hairCurl(rest,a,look);
     let bodyAlpha=fg.a*(1.-curlRegion(st));
@@ -297,7 +319,7 @@ fn emblem(p:vec2f,spec:f32) -> vec3f {
     let fold=bell(sin(16.*st.x+8.*st.y+2.*a+look.x*2.)*3.5);
     let silkLight=vec3f(.11,.18,.22)*sleeve*fold;
     let hairLight=vec3f(.12,.18,.32)*bell((rest.x-.53-.39*sin(2.*a+rest.y*1.5))/.083)
-        *max(leftLocks+rightLocks,curl.a);
+        *max(pose.flowingHair,curl.a);
     let warm=pulse(a,1.77,7.)+.44*pulse(a,5.08,6.);
     let fairy=palm+vec2f(21.*cos(2.*a)+9.*sin(3.*a)+6.,-71.+29.*sin(2.*a-1.6)+8.*cos(a));
     let halo=glow((p-fairy)/88.);
