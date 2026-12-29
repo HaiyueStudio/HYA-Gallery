@@ -24,7 +24,6 @@ try{
   const read=(name,encoding='utf8')=>readFile(new URL(name,directory),encoding);
   const [css,template,hya]=await Promise.all([read('stage.css'),read('stage.html'),read('moon-card.hya','base64')]);
   const result=template.replace('<link rel="stylesheet" href="./stage.css">',()=>'<style>'+css+'</style>')
-    .replace(/<a class="back".*?<\/a>/,'')
     .replace('./moon-card.hya','data:application/vnd.haiyue.animation;base64,'+hya)
     .replace('<script type="module" src="../../moon-card.js"></script>',()=>'<script>'+code.replace(/<\/script/gi,'<\\/script')+'</script>');
   const out=new URL('../../dist/',directory);

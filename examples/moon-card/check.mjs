@@ -26,6 +26,14 @@ const browser=await chromium.launch({channel,headless:true});
 try {
   const page=await browser.newPage({viewport:{width:1024,height:858}});
   const errors=[];
+  await page.addInitScript(()=>{
+    const create=GPUDevice.prototype.createTexture;
+    GPUDevice.prototype.createTexture=function(desc){
+      if(desc.sampleCount===4 && desc.usage&GPUTextureUsage.RENDER_ATTACHMENT && !desc.format.startsWith('depth'))
+        window.hasMultisampleColor=true;
+      return create.call(this,desc);
+    };
+  });
   page.on('pageerror',e=>{errors.push(e.message);console.error(e.message);});
   page.on('console',msg=>{if(msg.type()==='error'){console.error(msg.text().slice(0,900));errors.push(msg.text());}});
   async function open(time){
@@ -41,8 +49,11 @@ try {
     const adapter=await navigator.gpu.requestAdapter();
     return [adapter.info.vendor,adapter.info.architecture,document.querySelector('canvas').width];
   }));
-  const original=await snap('front');
   const card=page.locator('canvas');
+  assert.equal(await card.count(),1);
+  assert.equal(await page.locator('button,a,header,footer,aside,output:visible').count(),0);
+  assert(await page.evaluate(()=>window.hasMultisampleColor),'No 4x MSAA colour target');
+  const original=await snap('front');
   const front=await card.screenshot();
   await page.keyboard.press('ArrowRight');
   await page.waitForTimeout(150);
@@ -50,27 +61,16 @@ try {
   await page.keyboard.press('ArrowLeft');
   await page.waitForTimeout(150);
   assert(original.equals(await page.screenshot()),'Backward seek did not restore the original pose');
-  await page.click('[data-level="1"]');
-  assert.equal(await page.getAttribute('[data-level="1"]','aria-pressed'),'true');
-  await page.mouse.move(500,420);await page.waitForTimeout(320);
-  await snap('low');
-  assert(!front.equals(await card.screenshot()),'Level preset only changed the UI');
-  await page.click('[data-level="5"]');
   await page.mouse.move(510,420);await page.mouse.down();await page.mouse.move(730,545,{steps:8});
   await page.waitForTimeout(230);await snap('drag');
   assert(!front.equals(await card.screenshot()),'Drag did not affect the rendered card');
   await page.mouse.up();
   await page.waitForTimeout(840);
   assert(front.equals(await card.screenshot()),'Drag release did not restore the original pose');
-  await page.click('#pause');
-  assert.equal(await page.getAttribute('#pause','aria-label'),'暂停');
+  await page.keyboard.press('Space');
   await page.waitForTimeout(800);
   await snap('running');
   assert(!front.equals(await card.screenshot()),'Playback clock did not advance');
-  await page.click('#focus');
-  assert(!await page.isVisible('header'));
-  await page.keyboard.press('Escape');
-  assert(await page.isVisible('header'));
   await open(0);
   const first=await card.screenshot();
   await page.keyboard.press('ArrowLeft');
@@ -90,18 +90,20 @@ try {
   }
   await open(3.55);
   await snap('back');
-  await page.setViewportSize({width:390,height:844});
-  await page.waitForTimeout(380);await snap('phone');
-  for(const [width,height] of [[390,844],[1040,1280],[1280,720]]){
+  for(const [width,height] of [[390,844],[1040,1280],[1280,720],[844,390]]){
     await page.setViewportSize({width,height});
-    await page.click('#focus');
-    const button=await page.locator('#focus').boundingBox();
-    assert(button && button.y>=0 && button.y+button.height<=height && button.x+button.width<=width);
-    await page.click('#focus');
-    assert(await page.isVisible('header'));
+    await page.waitForTimeout(320);
+    const box=await card.boundingBox();
+    assert(box && box.width>0 && box.height>0);
+    assert(Math.abs(box.x*2+box.width-width)<1 && Math.abs(box.y*2+box.height-height)<1,
+      'Card is not centered at '+width+'x'+height);
+    assert(box.x>=-.5 && box.y>=-.5 && Math.abs(box.width/box.height-960/1260)<.001);
+    if(width===390)await snap('phone');
+    if(width===1280)await snap('wide');
   }
-  const [save]=await Promise.all([page.waitForEvent('download'),page.locator('a[download]').click()]);
-  assert.deepEqual(await readFile(await save.path()),await readFile(new URL('moon-card.hya',import.meta.url)));
+  const hya=await page.request.get(new URL('./moon-card.hya',address).href);
+  assert(hya.ok());
+  assert.deepEqual(await hya.body(),await readFile(new URL('moon-card.hya',import.meta.url)));
   assert.deepEqual(errors,[]);
   console.log(channel,'passed');
 } finally {

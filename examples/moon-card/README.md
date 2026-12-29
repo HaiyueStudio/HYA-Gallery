@@ -10,11 +10,13 @@
 - `npm run card:standalone` 会在 `dist/moon-card.html` 内联播放器、样式和 HYA。可用支持 WebGPU 的 Chrome 或 Edge 直接打开。
 - 只需要素材时取 [moon-card.hya](moon-card.hya)。通用播放器需要显式注册下述能力。Gallery 普通导入和没有启用该扩展的编辑器不支持这张卡，使用独立示例入口即可。
 
-自动摆动周期为 6 秒。按住鼠标或触屏拖动改变卡面朝向，松开后回到自动运镜。1 到 5 级调节粒子、光蝶、流光与镭射反射强度。空格暂停或继续，左右方向键逐帧，Esc 退出纯净预览。页面地址追加 `?time=3.5` 可从指定秒数暂停查看。
+自动摆动周期为 6 秒。按住鼠标或触屏拖动改变卡面朝向，松开后回到自动运镜。预览只显示一张卡牌，默认使用 5 级光效。空格暂停或继续，左右方向键逐帧。页面地址追加 `?time=3.5` 可从指定秒数暂停查看。
+
+预览画布启用 4× MSAA。卡面内部的发丝和文字在 WGSL 中按透视投影做四点采样，卡框边缘的过渡宽度随视角调整。
 
 ## 动效观察点
 
-在地址末尾加上对应的 `?time=` 参数，暂停后仍能拖动卡面。可用 5 级查看全部细节。
+在地址末尾加上对应的 `?time=` 参数，暂停后仍能拖动卡面。
 
 | 时间 | 观察位置 |
 | --- | --- |
@@ -35,4 +37,4 @@
 - [pack.mjs](pack.mjs) 将三张静态 PNG、五套参数预设和 WGSL 写入一个 960 × 1260 的 HYA 文件，重新解析并检查。卡面是多深度图层，供正面有限角度观赏，无法转到角色背面。
 - [main.ts](main.ts) 通过 `createAnimationShaderEffects` 注册解析及运行能力。使用 `parseAnimation(binary, shaders.parse)` 和 `new Animation2DComponent(doc, {runtimeExtensions: shaders.runtimeExtensions, loop: true})`。HYA 动画系统推进时间。宿主通过 `effect.setMouse(yaw, pitch, weight)` 输入弧度与混合权重，权重 0 采用自动镜头。光效使用 `effect.applyPreset('5级')`。只对可信来源的 WGSL 启用此能力。
 - [ink.mjs](ink.mjs) 是静态文字版的绘制源，使用本机微软雅黑和 Chrome。修改文案后运行 `node examples/moon-card/ink.mjs`。修改着色器或图片后运行 `npm run card:standalone` 刷新本目录的 HYA 和离线版，再用 `npm run build` 生成站点。
-- `npm run test:moon-card` 在本机 Chrome、Edge 运行渲染、逐帧定位、交互、布局与下载检查，截图放在 `.artifacts/moon-card/`。
+- `npm run test:moon-card` 在本机 Chrome、Edge 运行渲染、逐帧定位、交互、单卡布局、抗锯齿和素材一致性检查，截图放在 `.artifacts/moon-card/`。

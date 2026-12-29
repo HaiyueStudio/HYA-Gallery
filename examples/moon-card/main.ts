@@ -5,17 +5,13 @@ import {Animation2DComponent, Animation2DSystem, Animation2DRenderSystem,
 
 const canvas=document.querySelector('canvas')!;
 const statusLine=document.querySelector('output')!;
-const pause=document.querySelector<HTMLButtonElement>('#pause')!;
-const focus=document.querySelector<HTMLButtonElement>('#focus')!;
-const screen=document.querySelector<HTMLButtonElement>('#screen')!;
-const levels=document.querySelectorAll<HTMLButtonElement>('[data-level]');
 const lifetime=new AbortController();
 const {signal}=lifetime;
-const engine=new HaiyueEngine({canvas,msaaSamples:1,devicePixelRatio:Math.min(devicePixelRatio,2),
+const engine=new HaiyueEngine({canvas,msaaSamples:4,devicePixelRatio:Math.min(devicePixelRatio,2),
   renderProfile:'simple',timestampQuery:false,alphaMode:'premultiplied',clearColor:{r:0,g:0,b:0,a:0}});
 let shaders:ReturnType<typeof createAnimationShaderEffects>|undefined;
 let effect:AnimationShaderEffect|undefined, player:Animation2DComponent|undefined;
-let level=5, drag:number | undefined, returnFrame=0, blend=0, yaw=0, pitch=0;
+let drag:number | undefined, returnFrame=0, blend=0, yaw=0, pitch=0;
 
 function fail(error:unknown){
   if(signal.aborted)return;
@@ -31,23 +27,6 @@ function dispose(){
   engine.destroy();
   shaders?.dispose();
   effect=undefined;
-}
-function selectLevel(n:number){
-  level=n;
-  for(const button of levels)button.setAttribute('aria-pressed',String(Number(button.dataset.level)===n));
-  effect?.applyPreset(n+'级');
-}
-function toggle(){
-  if(!player)return;
-  if(player.playing)player.pause();else player.play();
-  pause.setAttribute('aria-label',player.playing?'暂停':'播放');
-  pause.title=pause.getAttribute('aria-label')!;
-  document.body.classList.toggle('paused',!player.playing);
-}
-function solo(){
-  const clean=document.body.classList.toggle('clean');
-  focus.setAttribute('aria-pressed',String(clean));
-  focus.title=clean?'退出纯净预览':'纯净预览';
 }
 function move(e:PointerEvent){
   if(e.pointerId!==drag||!effect)return;
@@ -69,18 +48,6 @@ function release(e:PointerEvent){
   returnFrame=requestAnimationFrame(relax);
 }
 function setupInput(){
-  for(const button of levels)button.addEventListener('click',()=>selectLevel(Number(button.dataset.level)),{signal});
-  pause.addEventListener('click',toggle,{signal});
-  focus.addEventListener('click',solo,{signal});
-  screen.hidden=!document.fullscreenEnabled;
-  screen.addEventListener('click',async()=>{
-    try {if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}
-    catch {screen.hidden=true;}
-  },{signal});
-  document.addEventListener('fullscreenchange',()=>{
-    screen.title=document.fullscreenElement?'退出全屏':'全屏';
-    screen.setAttribute('aria-label',screen.title);
-  },{signal});
   canvas.addEventListener('pointerdown',e=>{
     if(!effect||drag!==undefined||e.button!==0)return;
     e.preventDefault();
@@ -104,22 +71,22 @@ function setupInput(){
     if(e.altKey||e.ctrlKey||e.metaKey)return;
     if(player && (e.key==='ArrowLeft'||e.key==='ArrowRight')){
       e.preventDefault();
-      if(player.playing)toggle();
+      if(player.playing)player.pause();
       const {duration,frameRate=60}=player.animation;
       const step=e.key==='ArrowRight'?1:-1;
       const count=Math.round(duration*frameRate);
       player.seek(((Math.round(player.currentTime*frameRate)+step+count)%count)/frameRate);
       return;
     }
-    if(e.repeat)return;
-    if(e.code==='Space' && !(e.target instanceof HTMLButtonElement)){e.preventDefault();toggle();}
-    if(e.key==='Escape' && document.body.classList.contains('clean'))solo();
-    if(/^[1-5]$/.test(e.key))selectLevel(Number(e.key));
+    if(!e.repeat && e.code==='Space' && player){
+      e.preventDefault();
+      if(player.playing)player.pause();else player.play();
+    }
   },{signal});
 }
 async function start(){
   const [binary]=await Promise.all([
-    fetch(document.querySelector<HTMLAnchorElement>('a[download]')!.href,{signal}).then(r=>{
+    fetch(canvas.dataset.src!,{signal}).then(r=>{
       if(!r.ok)throw Error('HYA '+r.status);
       return r.arrayBuffer();
     }),
@@ -148,9 +115,7 @@ async function start(){
     const instance=[...shaders.instances][0];
     if(!instance||instance.pending||instance.destroyed)return;
     effect=instance;
-    selectLevel(level);
-    if(fixed){pause.title='播放';pause.setAttribute('aria-label','播放');document.body.classList.add('paused');}
-    if(!document.body.dataset.failed)statusLine.hidden=true;
+    effect.applyPreset('5级');
     document.body.dataset.ready='true';
   });
   engine.switchScene(scene);

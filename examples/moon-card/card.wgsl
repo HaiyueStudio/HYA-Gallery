@@ -33,6 +33,20 @@ fn random2(p:vec2f) -> vec2f {
 fn readImage(tex:texture_2d<f32>,uv:vec2f) -> vec4f {
   return textureSampleLevel(tex,linearSampler,clamp(uv,vec2f(.001),vec2f(.999)),0.);
 }
+// MSAA on the final quad cannot resolve the artwork inside this texture.
+// Integrate four subpixel samples in the projected card plane, weighting
+// colour by coverage so transparent texels don't darken thin hair or glyphs.
+fn readArtwork(tex:texture_2d<f32>,uv:vec2f,extent:vec2f,pixel:mat2x2f) -> vec4f {
+  let u=(pixel*vec2f(.375,.125))/extent;
+  let v=(pixel*vec2f(-.125,.375))/extent;
+  let a=readImage(tex,uv+u);
+  let b=readImage(tex,uv-u);
+  let c=readImage(tex,uv+v);
+  let d=readImage(tex,uv-v);
+  let weight=a.a+b.a+c.a+d.a;
+  let rgb=a.rgb*a.a+b.rgb*b.a+c.rgb*c.a+d.rgb*d.a;
+  return vec4f(rgb/max(weight,.00001),weight*.25);
+}
 fn star(p:vec2f,r:f32) -> f32 {
   let a=abs(p)/r;
   let crossBeam=max(bell(a.x*15.)*bell(a.y*1.6),bell(a.y*15.)*bell(a.x*1.6));
@@ -109,13 +123,14 @@ fn curlRegion(uv:vec2f) -> f32 {
   let edge=.298-.112*smoothstep(.24,.296,uv.y);
   return (1.-smoothstep(edge-.008,edge,uv.x))*(1.-smoothstep(.342,.435,uv.y));
 }
-fn readFigure(st:vec2f) -> vec4f {
-  let c=readImage(figureMap,st);
+const figureSize=vec2f(678.,648.);
+fn readFigure(st:vec2f,pixel:mat2x2f) -> vec4f {
+  let c=readArtwork(figureMap,st,figureSize,pixel);
   let alpha=c.a*smoothstep(0.,.027,.5-abs(st.x-.5))*smoothstep(0.,.006,.5-abs(st.y-.5));
   return vec4f(c.rgb,alpha);
 }
 // The upper curl has its own pivot; strand tips lag the base of the lock.
-fn hairCurl(rest:vec2f,a:f32,look:vec2f) -> vec4f {
+fn hairCurl(rest:vec2f,a:f32,look:vec2f,pixel:mat2x2f) -> vec4f {
   let root=vec2f(.161,.416);
   let bend=1.-smoothstep(.213,.367,rest.y);
   let swing=.198*sin(2.*a-1.28)+.097*sin(a-.41)+.115*look.x;
@@ -123,8 +138,10 @@ fn hairCurl(rest:vec2f,a:f32,look:vec2f) -> vec4f {
   st.y+=bend*(.022*sin(2.*a-7.*st.x)+.012*sin(3.*a+6.*st.x));
   st.x+=.016*bend*sin(2.*a+8.*st.y);
   st.x+=max(.15-st.x,0.)*.48;
-  let hair=readFigure(st);
-  return vec4f(hair.rgb,hair.a*curlRegion(st));
+  let mask=curlRegion(st);
+  if(mask<=0.) {return vec4f(0);}
+  let hair=readFigure(st,pixel);
+  return vec4f(hair.rgb,hair.a*mask);
 }
 // Bend a sleeve along its length. At a grazing angle the folds shorten in
 // projection and their highlights drift in the opposite direction.
@@ -255,7 +272,10 @@ fn figurePose(rest:vec2f, a:f32, look:vec2f, arm:vec2f) -> FigurePose {
   let slope=vec2f(dot(ray,right),dot(ray,down))/dot(ray,normal);
   let dist=rounded(face,halfCard,31.);
   let sideDist=rounded(face+15.*slope,halfCard,31.);
-  let opacity=inside(min(dist,sideDist));
+  let pixel=mat2x2f(dpdx(face),dpdy(face));
+  let edge=min(dist,sideDist);
+  let feather=max(.85,.65*fwidth(edge));
+  let opacity=1.-smoothstep(-feather,feather,edge);
   if(opacity<=0.) {return vec4f(0);}
   let p=face+halfCard;
   let uv=p/(halfCard*2.);
@@ -302,13 +322,12 @@ fn figurePose(rest:vec2f, a:f32, look:vec2f, arm:vec2f) -> FigurePose {
 
     let arm=armAngles(a);
     let origin=vec2f(57.,49.)-vec2f(137.,74.)*look+vec2f(3.*sin(a),4.*sin(2.*a));
-    let scale=vec2f(678.,648.);
-    let rest=(p-origin)/scale;
-    let palm=origin+scale*(elbow+rot(arm.x)*(wrist+rot(arm.y)*(hand-wrist)-elbow));
+    let rest=(p-origin)/figureSize;
+    let palm=origin+figureSize*(elbow+rot(arm.x)*(wrist+rot(arm.y)*(hand-wrist)-elbow));
     let pose=figurePose(rest,a,look,arm);
     let st=pose.uv;
-    let fg=readFigure(st);
-    let curl=hairCurl(rest,a,look);
+    let fg=readFigure(st,pixel);
+    let curl=hairCurl(rest,a,look,pixel);
     let bodyAlpha=fg.a*(1.-curlRegion(st));
     let fgAlpha=min(1.,bodyAlpha+curl.a);
     let hairMix=clamp(curl.a/max(.0001,bodyAlpha+curl.a),0.,1.);
@@ -350,17 +369,18 @@ fn figurePose(rest:vec2f, a:f32, look:vec2f, arm:vec2f) -> FigurePose {
     }
     scene*=1.-.155*smoothstep(474.,674.,p.y);
     col=scene;
-    if(p.y>674.){
+    if(p.y>673.){
       let grid=fract(rot(.38)*p/6.)-.5;
       let screen=inside((length(grid)-.19)*10.);
       let panel=vec3f(.094,.078,.136)+.074*scene;
       let dots=screen*(.012+.07*(1.-metalLight)*bell((uv.x-.51+azimuth)*2.3));
-      col=panel+.027*cos(uv.x*7.+azimuth*9.)+dots;
-      if(p.y<697. || p.y>983.){col=foil;}
+      let printedPanel=panel+.027*cos(uv.x*7.+azimuth*9.)+dots;
+      let strip=inside(697.-p.y)*inside(p.y-983.);
+      col=mix(scene,mix(foil,printedPanel,strip),inside(674.-p.y));
       let lineDist=min(abs(p.y-697.),abs(p.y-983.));
       col+=.36*bell(lineDist/1.2);
     }
-    let ink=readImage(inkMap,uv);
+    let ink=readArtwork(inkMap,uv,halfCard*2.,pixel);
     let bottomInk=mix(ink.rgb,vec3f(.64,.65,.7),.76*metalLight);
     let printed=select(ink.rgb*(.885+.115*lit),bottomInk,p.y>674. && (p.y<697.||p.y>983.));
     col=mix(col,printed,ink.a);

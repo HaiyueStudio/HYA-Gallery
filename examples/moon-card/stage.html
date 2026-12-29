@@ -9,35 +9,8 @@
 </head>
 <body>
 <main>
-  <div class="ground"></div>
-  <header>
-    <a class="back" href="../../index.html" title="返回动效素材库" aria-label="返回动效素材库"><svg viewBox="0 0 24 24"><path d="m13 4-8 8 8 8M5 12h16"/></svg></a>
-    <strong>英雄卡牌</strong>
-    <nav>
-      <button id="pause" aria-label="暂停" title="暂停"><svg viewBox="0 0 24 24"><path class="stop" d="M8 5v14M16 5v14" stroke-width="3.3"/><path class="play" d="M6 4v16l13-8Z"/></svg></button>
-      <a download="moon-card.hya" href="./moon-card.hya" title="下载 HYA 文件" aria-label="下载 HYA 文件"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
-      <button id="screen" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
-    </nav>
-  </header>
-  <div class="viewer">
-    <canvas aria-label="海月动态卡牌，按住拖动以改变视角"></canvas>
-    <output>正在唤醒月光…</output>
-    <aside aria-label="月光强度">
-      <div class="label">等级</div>
-      <div class="levels">
-        <button data-level="5" aria-pressed="true">5级</button>
-        <button data-level="4">4级</button>
-        <button data-level="3">3级</button>
-        <button data-level="2">2级</button>
-        <button data-level="1">1级</button>
-      </div>
-      <button id="focus" aria-label="纯净预览" title="纯净预览" aria-pressed="false">
-        <svg viewBox="0 0 24 24"><path d="M18 5V3H3v16h9m1-1 1-1"/><circle cx="13" cy="12" r="6"/><path d="m17 16 5 5"/></svg>
-        <span>纯净预览</span>
-      </button>
-    </aside>
-  </div>
-  <footer><svg viewBox="0 0 34 20"><path d="m6 5-5 5 5 5m22-10 5 5-5 5M1 10h9m14 0h9"/><rect x="12" y="2" width="10" height="16" rx="2"/></svg>拖动卡牌查看光影</footer>
+  <canvas data-src="./moon-card.hya" aria-label="海月立体卡牌，拖动改变视角，空格暂停或播放"></canvas>
+  <output hidden></output>
 </main>
 <script type="module" src="../../moon-card.js"></script>
 </body>
