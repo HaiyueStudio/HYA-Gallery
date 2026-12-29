@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "armory/moon-hunt",
+  "parameters": {
+    "color": "#79ceff",
+    "accent": "#c7fffa",
+    "power": 1,
+    "particles": 1,
+    "seed": 33446
+  }
+}

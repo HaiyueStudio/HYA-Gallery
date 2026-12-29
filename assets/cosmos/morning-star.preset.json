@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "cosmos/morning-star",
+  "parameters": {
+    "color": "#f68147",
+    "accent": "#fff7c3",
+    "power": 1,
+    "particles": 1,
+    "seed": 50235
+  }
+}

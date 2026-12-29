@@ -44,6 +44,7 @@ export class HyaPreview {
     const player=new Animation2DComponent(parsed,{autoplay,loop:this.repeat,speed:this.speed});next.addComponent(player);
     const old=this.entity;this.scene.add(next);this.entity=next;this.player=player;this.transform=next.getComponent(Transform2D)!;old?.destroy();
     const meta=parsed.extensions['org.haiyue.gallery-authoring@1'] as {source?:{pixelArt?:boolean}}|undefined;
+    this.engine.msaaSamples=meta?.source?.pixelArt?1:4;
     this.pixelSize=meta?.source?.pixelArt?[parsed.canvas.width,parsed.canvas.height]:null;
     // Full-screen pixel scenes use the same edge-to-edge 16:9 presentation as the source gallery.
     this.fullScene=!!this.pixelSize&&parsed.canvas.width>=320&&Math.abs(parsed.canvas.width/parsed.canvas.height-16/9)<.05;
@@ -53,7 +54,7 @@ export class HyaPreview {
   /** A separate HYA entity aligned by authored origins; never merged into the skill resource. */
   setSubject(binary:ArrayBuffer|null):void{if(binary===this.subject)return;if(binary){const doc=parseAnimation(binary);assertNativeAnimation(doc);validateEmbeddedResources(doc);}this.subject=binary;if(this.binary){const time=this.player?.currentTime??0,playing=this.player?.playing??false;this.load(this.binary,playing);this.player?.seek(time);this.subjectPlayer?.seek(time%this.subjectPlayer.animation.duration);if(!playing){this.player?.pause();this.subjectPlayer?.pause();}}}
   private layout():void {
-    const c=this.canvas;if(!this.pixelSize){c.style.cssText='';this.engine.devicePixelRatio=1;return;}
+    const c=this.canvas;if(!this.pixelSize){c.style.cssText='image-rendering:auto';this.engine.devicePixelRatio=Math.max(1,Math.min(2,1440/Math.max(1,c.clientWidth),960/Math.max(1,c.clientHeight)));return;}
     const [w,h]=this.pixelSize,parent=c.parentElement!,box=parent.getBoundingClientRect();
     const width=this.fullScene?box.width-(parent.offsetWidth-parent.clientWidth):parent.clientWidth,height=this.fullScene?box.height-(parent.offsetHeight-parent.clientHeight):parent.clientHeight;
     const fit=Math.min(width/w,height/h);if(fit<=0)return;

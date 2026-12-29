@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "detonation/core-collapse",
+  "parameters": {
+    "color": "#6167ff",
+    "accent": "#f295ff",
+    "power": 1,
+    "particles": 1,
+    "seed": 24085
+  }
+}

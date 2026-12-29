@@ -6,3 +6,7 @@ export const parseHya=(source:AnimationSource)=>parseAnimation(source,HYA_PARSE_
 export function encodeHya(document:AnimationDocument|ParsedAnimation):ArrayBuffer {
   const binary=encodeAnimationBinary(document,HYA_PARSE_OPTIONS);if(binary.byteLength>MAX_HYA_BYTES)throw Error('HYA 文件超过 32 MB 预算');return binary;
 }
+
+// Allow a full library plus one edited, media-bearing effect. Individual entries keep the standalone limit.
+export const MAX_PACK_BYTES=64*1024*1024;
+export const HYA_PACK_OPTIONS=Object.freeze({...HYA_PARSE_OPTIONS,maxInputBytes:MAX_PACK_BYTES});

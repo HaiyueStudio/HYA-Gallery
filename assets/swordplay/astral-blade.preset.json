@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "swordplay/astral-blade",
+  "parameters": {
+    "color": "#c78738",
+    "accent": "#fce399",
+    "power": 1,
+    "particles": 1,
+    "seed": 10491
+  }
+}

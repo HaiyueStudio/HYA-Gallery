@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "specters/infernal-wheel",
+  "parameters": {
+    "color": "#e9193c",
+    "accent": "#ffa7a0",
+    "power": 1,
+    "particles": 1,
+    "seed": 52346
+  }
+}

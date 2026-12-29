@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "relics/find-clue",
+  "parameters": {
+    "color": "#119b9f",
+    "accent": "#f2dc8f",
+    "power": 1,
+    "particles": 1,
+    "seed": 64816
+  }
+}

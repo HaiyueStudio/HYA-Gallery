@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scrolls/parasol-shadow",
+  "parameters": {
+    "color": "#ac1667",
+    "accent": "#ff7464",
+    "power": 1,
+    "particles": 1,
+    "seed": 61155
+  }
+}

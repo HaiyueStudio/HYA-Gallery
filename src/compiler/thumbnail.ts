@@ -32,11 +32,12 @@ export function thumbnailSvg(doc:AnimationDocument,t:number,background=true,post
       } else if(comp.type==='org.haiyue.vector-shape@1'){
         const c=comp as AnimationVectorShapeComponent;let k=0;const d=[...c.commands].map(op=>op==='Z'?'Z':`${op}${Array.from({length:op==='C'?6:op==='Q'?4:2},()=>c.values[k++]).join(' ')}`).join(' ');let fill='none',alpha=1;
         if(c.fill?.kind==='solid'){fill=color(c.fill.color);alpha=c.fill.color[3];}
-        else if(c.fill?.kind==='radial-gradient'){
+        else if(c.fill?.kind==='radial-gradient'||c.fill?.kind==='linear-gradient'){
           const id=`rad${serial++}`,f=c.fill;let stops='';for(let i=0;i<f.stops.length;i+=5)stops+=`<stop offset="${f.stops[i]}" stop-color="${color(Array.from(f.stops).slice(i+1,i+5))}" stop-opacity="${f.stops[i+4]}"/>`;
-          defs.push(`<radialGradient id="${id}" gradientUnits="userSpaceOnUse" cx="${f.start[0]}" cy="${f.start[1]}" r="${Math.hypot(f.end[0]-f.start[0],f.end[1]-f.start[1])}">${stops}</radialGradient>`);fill=`url(#${id})`;
+          if(f.kind==='linear-gradient')defs.push(`<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${f.start[0]}" y1="${f.start[1]}" x2="${f.end[0]}" y2="${f.end[1]}">${stops}</linearGradient>`);
+          else defs.push(`<radialGradient id="${id}" gradientUnits="userSpaceOnUse" cx="${f.start[0]}" cy="${f.start[1]}" r="${Math.hypot(f.end[0]-f.start[0],f.end[1]-f.start[1])}">${stops}</radialGradient>`);fill=`url(#${id})`;
         }
-        body+=`<path d="${esc(d)}" fill="${fill}" opacity="${alpha}"/>`;
+        body+=`<path d="${esc(d)}" fill="${fill}" opacity="${alpha}"${c.blendMode==='additive'?' style="mix-blend-mode:screen"':''}/>`;
       }
     }
     for(const child of byParent.get(n.id)??[])body+=render(child);

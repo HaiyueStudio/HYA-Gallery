@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "machines/data-tunnel",
+  "parameters": {
+    "color": "#5472ff",
+    "accent": "#53eeff",
+    "power": 1,
+    "particles": 1,
+    "seed": 59090
+  }
+}

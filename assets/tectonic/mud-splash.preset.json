@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "tectonic/mud-splash",
+  "parameters": {
+    "color": "#a44624",
+    "accent": "#fcb553",
+    "power": 1,
+    "particles": 1,
+    "seed": 43737
+  }
+}

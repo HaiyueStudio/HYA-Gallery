@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "auras/toxic-aura",
+  "parameters": {
+    "color": "#87df46",
+    "accent": "#ac4bff",
+    "power": 1,
+    "particles": 1,
+    "seed": 31718
+  }
+}

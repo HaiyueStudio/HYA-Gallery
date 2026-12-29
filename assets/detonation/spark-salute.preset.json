@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "detonation/spark-salute",
+  "parameters": {
+    "color": "#ff552b",
+    "accent": "#ffd956",
+    "power": 1,
+    "particles": 1,
+    "seed": 22373
+  }
+}

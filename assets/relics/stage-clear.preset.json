@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "relics/stage-clear",
+  "parameters": {
+    "color": "#ff6686",
+    "accent": "#ffe1ae",
+    "power": 1,
+    "particles": 1,
+    "seed": 17407
+  }
+}

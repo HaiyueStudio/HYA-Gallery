@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "guardian/lotus-haven",
+  "parameters": {
+    "color": "#119b9f",
+    "accent": "#f2dc8f",
+    "power": 1,
+    "particles": 1,
+    "seed": 8899
+  }
+}

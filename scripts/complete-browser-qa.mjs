@@ -82,14 +82,14 @@ try{
   await check('desktop and mobile controls remain reachable',async()=>{
     await page.setViewportSize({width:390,height:844});await page.locator('#category-filter select').selectOption('critters');assert.equal(await page.locator('hy-card').count(),12);await page.locator('hy-card[data-effect="critters/butterfly"]').waitFor();await page.locator('#category-filter select').selectOption('all');await choose(EFFECTS[2]);await page.getByRole('button',{name:'下载 .hya 素材',exact:true}).scrollIntoViewIfNeeded();assert.ok(await page.getByRole('button',{name:'下载 .hya 素材',exact:true}).isVisible());await screenshot('mobile-inspector');await page.setViewportSize({width:1280,height:900});await choose(UI_EFFECT);const box=await page.locator('.app-header').boundingBox();assert.ok(Math.abs(box.y)<1);await page.locator('.workspace').evaluate(el=>el.scrollTo(0,0));await page.locator('.inspector-scroll').evaluate(el=>el.scrollTo(0,0));await seek(UI_EFFECT.posterTime,UI_EFFECT.duration);const layout=await page.evaluate(()=>({height:innerHeight,elements:['html','body','.app-shell','.sidebar','.workspace','.inspector'].map(selector=>{const el=document.querySelector(selector),r=el.getBoundingClientRect();return {selector,top:r.top,bottom:r.bottom,scrollTop:el.scrollTop};})}));assert.equal(layout.elements.find(e=>e.selector==='.app-shell').scrollTop,0);for(const e of layout.elements.slice(2)){assert.equal(e.top,72,e.selector);assert.equal(e.bottom,layout.height,e.selector);}await screenshot('gallery-desktop');return layout;
   });
-  await check('search, loop filters and all 22 categories expose pending migration honestly',async()=>{
+  await check('search, loop filters and all categories include original vector effects',async()=>{
     const search=page.getByRole('searchbox',{name:'搜索动效',exact:true});
     for(const [query,id]of [['buterfly','critters/butterfly'],['治愈','holy/heal'],['fire throw','moves/fireball-throw']]){await search.fill(query);await page.waitForFunction(id=>document.querySelector('hy-card')?.dataset.effect===id,id);}
     await search.fill('sowrd');await page.waitForFunction(()=>document.querySelector('hy-card')?.dataset.effect==='melee/sword-slash');await search.fill('');
-    await page.locator('#loop-filter select').selectOption('loop');assert.equal(await page.locator('hy-card').count(),EFFECTS.filter(e=>e.loop).length);await page.locator('#loop-filter select').selectOption('all');
+    await page.locator('#loop-filter select').selectOption('loop');await page.waitForFunction(n=>document.querySelectorAll('hy-card').length===n,EFFECTS.filter(e=>e.loop).length);await page.locator('#loop-filter select').selectOption('all');
     for(const category of CATEGORIES){await page.locator(`#categories hy-button[data-category="${category.id}"]`).click();const count=EFFECTS.filter(e=>e.category===category.id).length;assert.equal(await page.locator('hy-card').count(),count);if(!count)assert.match(await page.locator('#empty').innerText(),/原生迁移/);}
-    await page.locator('#categories hy-button[data-category="all"]').click();assert.equal(await page.locator('hy-card').count(),EFFECTS.length);assert.match(await page.locator('#migration-status').innerText(),/0 项待原生迁移/);
-    return {active:EFFECTS.length,pending:0,categories:22};
+    await page.locator('#categories hy-button[data-category="all"]').click();await page.waitForFunction(n=>document.querySelectorAll('hy-card').length===n,EFFECTS.length);assert.match(await page.locator('#migration-status').innerText(),/756 项原创矢量/);
+    return {active:EFFECTS.length,pending:0,categories:CATEGORIES.length};
   });
   await check('all 85 new effects preserve every editable parameter through cold HYA and preset imports',async()=>{
     const results=[];
@@ -116,13 +116,13 @@ try{
     for(const [label,value]of [['标题文字','HYA TITLE'],['显示文字','LEVEL UP!']]){const input=page.getByRole('textbox',{name:label,exact:true});assert.equal(await input.getAttribute('maxlength'),'24');await input.fill(value);await input.press('Tab');}
     await generated();await ready(UI_EFFECT.id);const out=await download('下载 .hya 素材','independent-text.hya'),p=parse(out.bytes).extensions[AUTHORING].parameters;assert.equal(p.title,'HYA TITLE');assert.equal(p.text,'LEVEL UP!');await importEditable(out.path);await ready(UI_EFFECT.id);assert.equal(await page.getByRole('textbox',{name:'标题文字',exact:true}).inputValue(),'HYA TITLE');return p;
   });
-  await check('invalid inputs preserve valid data and ZIP contains all 246 native effects',async()=>{
+  await check('invalid inputs preserve valid data and ZIP contains all native assets',async()=>{
     await choose(UI_EFFECT);const input=page.getByRole('spinbutton',{name:'光照强度数值',exact:true});await input.fill('');
     assert.equal(await page.getByRole('button',{name:'下载 .hya 素材',exact:true}).isEnabled(),false);assert.equal(await page.getByRole('button',{name:'下载素材包',exact:true}).isEnabled(),false);
     await input.fill('1');await input.press('Tab');await generated();await ready(UI_EFFECT.id);const valid=await download('下载 .hya 素材','before-atlas-rejection.hya');
     await importFile(resolve(output,'rejected-atlas.hya'));await page.waitForFunction(()=>document.querySelector('#toast').textContent.includes('Error'));assert.equal(sha((await download('下载 .hya 素材','after-atlas-rejection.hya')).bytes),sha(valid.bytes));
-    const zip=await download('下载素材包','native-library.zip'),files=unzip(zip.bytes);assert.equal(files.size,496);assert.equal(JSON.parse(files.get('catalog.json')).effects.length,246);
-    for(const e of EFFECTS){const doc=parse(files.get(e.id+'.hya'));assertNativeAnimation(doc);assert.equal(doc.resources.length,0);assert.equal(doc.nodes[0].components[0].type,'org.haiyue.procedural-raster@1');}return {entries:files.size,bytes:zip.bytes.length,sha256:sha(zip.bytes)};
+    const zip=await download('下载素材包','native-library.zip'),files=unzip(zip.bytes);assert.equal(files.size,EFFECTS.length*2+4);assert.equal(JSON.parse(files.get('catalog.json')).effects.length,EFFECTS.length);
+    for(const e of EFFECTS){const doc=parse(files.get(e.id+'.hya'));assertNativeAnimation(doc);assert.equal(doc.resources.length,0);if(e.sourceMatched)assert.equal(doc.nodes[0].components[0].type,'org.haiyue.procedural-raster@1');else assert.ok(doc.nodes.some(n=>n.components?.some(c=>c.type==='org.haiyue.vector-shape@1'))&&doc.tracks.length>0);}return {entries:files.size,bytes:zip.bytes.length,sha256:sha(zip.bytes)};
   });
   await check('6 new custom silhouettes and an independent actor survive PNG HYA and preset imports',async()=>{
     const results=[];

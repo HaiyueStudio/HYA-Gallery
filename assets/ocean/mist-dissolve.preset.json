@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ocean/mist-dissolve",
+  "parameters": {
+    "color": "#657a9a",
+    "accent": "#adfff9",
+    "power": 1,
+    "particles": 1,
+    "seed": 63274
+  }
+}

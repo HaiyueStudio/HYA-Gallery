@@ -40,8 +40,8 @@ test('Chinese aliases, English transpositions, token intersection and loop/categ
 });
 
 test('Native catalog retains planned categories without presenting pending effects as complete',()=>{
-  assert.equal(EFFECTS.length,246);assert.equal(CATEGORIES.length,22);assert.equal(new Set(EFFECTS.map(e=>e.id)).size,EFFECTS.length);assert.equal(EFFECTS.filter(e=>e.batch===2).length,0);
-  for(const c of CATEGORIES){const found=searchEffects('',c.id);assert.equal(found.length,c.id==='impacts'?11:c.id==='projectiles'||c.id==='nature'?13:['ui','moves','scifi','critters'].includes(c.id)?12:c.id==='melee'||c.id==='water'?12:c.id==='transitions'?10:c.id==='arcane'?12:c.id==='holy'||c.id==='spawn'?10:c.id==='pickups'?11:c.id==='status'?13:c.id==='ice'?10:c.id==='lightning'?11:c.id==='actors'?2:['weather','fire','shadow','explosions'].includes(c.id)?12:1);if(found.length){assert.equal(found[0].category,c.id);assert.equal(searchEffects(found[0].id)[0].id,found[0].id);}}
+  assert.equal(EFFECTS.length,1002);assert.equal(CATEGORIES.length,40);assert.equal(new Set(EFFECTS.map(e=>e.id)).size,EFFECTS.length);assert.equal(EFFECTS.filter(e=>e.batch===2).length,0);
+  for(const c of CATEGORIES){const found=searchEffects('',c.id);assert.equal(found.length,!found[0]?.sourceMatched?42:c.id==='impacts'?11:c.id==='projectiles'||c.id==='nature'?13:['ui','moves','scifi','critters'].includes(c.id)?12:c.id==='melee'||c.id==='water'?12:c.id==='transitions'?10:c.id==='arcane'?12:c.id==='holy'||c.id==='spawn'?10:c.id==='pickups'?11:c.id==='status'?13:c.id==='ice'?10:c.id==='lightning'?11:c.id==='actors'?2:['weather','fire','shadow','explosions'].includes(c.id)?12:1);if(found.length){assert.equal(found[0].category,c.id);assert.equal(searchEffects(found[0].id)[0].id,found[0].id);}}
 });
 
 test('Missing recipes fail explicitly instead of exporting an empty animation',()=>{
@@ -65,7 +65,7 @@ test('Compiled metadata regenerates exactly the exported resource',()=>{
 });
 
 test('Current recipe versions reject stale editable metadata',()=>{
-  for(const effect of EFFECTS){const compiled=compileEffect(effect),meta=compiled.document.extensions![AUTHORING] as {recipeVersion:number};assert.equal(meta.recipeVersion,COMPLETE_CATEGORIES.includes(effect.category)?15:['arcane','holy','spawn','pickups','status'].includes(effect.category)?14:['water','melee','transitions'].includes(effect.category)?13:['shadow','explosions'].includes(effect.category)?12:effect.category==='lightning'?11:effect.category==='fire'?9:effect.category==='weather'?8:['ice','actors'].includes(effect.category)?10:effect.id==='fire/flamethrower'?5:effect.sourceMatched?(effect.category==='fire'?4:3):effect.batch===2?2:1);assert.ok(restoreEditable(compiled.binary));}
+  for(const effect of EFFECTS){const compiled=compileEffect(effect),meta=compiled.document.extensions![AUTHORING] as {recipeVersion:number};assert.equal(meta.recipeVersion,!effect.sourceMatched?16:COMPLETE_CATEGORIES.includes(effect.category)?15:['arcane','holy','spawn','pickups','status'].includes(effect.category)?14:['water','melee','transitions'].includes(effect.category)?13:['shadow','explosions'].includes(effect.category)?12:effect.category==='lightning'?11:effect.category==='fire'?9:effect.category==='weather'?8:['ice','actors'].includes(effect.category)?10:effect.id==='fire/flamethrower'?5:effect.sourceMatched?(effect.category==='fire'?4:3):effect.batch===2?2:1);assert.ok(restoreEditable(compiled.binary));}
   const doc=structuredClone(compileEffect(EFFECTS.find(e=>e.id==='ui/damage-number')!).document);(doc.extensions![AUTHORING] as {recipeVersion:number}).recipeVersion=1;assert.equal(restoreEditable(encodeAnimationBinary(doc)),null);
 });
 test('ZIP contains real binaries and re-editable presets with UTF-8 names',()=>{

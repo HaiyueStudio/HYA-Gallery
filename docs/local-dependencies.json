@@ -2,50 +2,50 @@
   "dependencies": [
     {
       "name": "@haiyue/engine",
-      "version": "0.2.4",
+      "version": "0.3.0",
       "source": {
-        "sha256": "aeda955bacffa8375002a28e9bd442a9f36f84f0c0e95866fe5f601f08474f39",
-        "files": 684
+        "sha256": "da097eeaba956084f9138f7fa088b8ecb35217ea9f829074ef6f43ab218f150f",
+        "files": 685
       },
       "dist": {
-        "sha256": "76374d2b58fa715ef2d13c55e3117e8c0dfafd611875c533e790d8d7c4408c47",
+        "sha256": "a92832e9c9548444384640b548eb88d3da557d00c0a21ef0c49e4a82d304ea0f",
         "files": 166
       }
     },
     {
       "name": "@haiyue/animation-spec",
-      "version": "0.2.2",
+      "version": "0.3.0",
       "source": {
-        "sha256": "92fbe90da39057376fc9b7f0c95faf9b996d995c238278d69687f57545bb23fc",
-        "files": 98
+        "sha256": "c748e31fb8c5a2b24553f068fe2326fd70db24834792b5f4b4d82f3b2879486a",
+        "files": 99
       },
       "dist": {
-        "sha256": "4a9385d2ee83faf63924164f108b3545d23339206f3fb3a7f0b756e9b3ba2e1d",
+        "sha256": "ca33542a31903618759f7f9909bbfc44ae71c0a84adf50609f533176e1ce09ea",
         "files": 15
       }
     },
     {
       "name": "@haiyue/extensions",
-      "version": "0.2.4",
+      "version": "0.3.0",
       "source": {
-        "sha256": "f3888e7b6b131adc92e0c082684b85f2f61c153b121a4c247cf4cb17e711987f",
-        "files": 520
+        "sha256": "070b36c3fc816fa82afdbc98415ae96b7f8d6380c04f209b672f5195e5207581",
+        "files": 553
       },
       "dist": {
-        "sha256": "8498418acc6f59782a559e5eacda8cc73676e49e48ec81c284034e4a97f4924a",
+        "sha256": "bd8b8f7bb177941e3b95b58a172ceb547af27905271c93fb2341aa297a4246a5",
         "files": 106
       }
     },
     {
       "name": "@haiyue/ui",
-      "version": "0.4.1",
+      "version": "0.6.0",
       "source": {
-        "sha256": "bbb785145d4b0aa7db58c627887d1fb80e7faadc623070af5da392d7bd9c10bc",
-        "files": 114
+        "sha256": "a6e0291c01a48336a99367380626c687e3afc155cdbba4d78f71eb308d93377c",
+        "files": 193
       },
       "dist": {
-        "sha256": "fd6f9b949b7f5ccfc9f0f6e3ac4cbcb69dfd2c55b3afb8fadc4b9dcd8afda68f",
-        "files": 114
+        "sha256": "8d77f3cb91395ad83ef95a2e79a2e47b15ac719df3d1551401119a1cc468f346",
+        "files": 193
       }
     }
   ]

@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "rites/spirit-altar",
+  "parameters": {
+    "color": "#12c9aa",
+    "accent": "#b7ff7d",
+    "power": 1,
+    "particles": 1,
+    "seed": 15218
+  }
+}

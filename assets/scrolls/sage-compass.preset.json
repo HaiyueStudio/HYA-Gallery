@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scrolls/sage-compass",
+  "parameters": {
+    "color": "#e69a3d",
+    "accent": "#fff1a3",
+    "power": 1,
+    "particles": 1,
+    "seed": 12858
+  }
+}

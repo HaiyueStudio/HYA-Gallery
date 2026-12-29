@@ -1,8 +1,8 @@
 import {COMPLETE_MASK_EFFECTS} from './complete-catalog.ts';
 import {MAGIC_MASK_EFFECTS} from './magic-catalog.ts';
-import {encodeHyaResourcePack,decodeHyaResourcePack,isHyaResourcePack,encodeHyaDataUri,hyaResourceSha256,type HyaResourcePack} from '@haiyue/animation-spec';
+import {decodeHyaResourcePack,isHyaResourcePack,encodeHyaDataUri,hyaResourceSha256,type HyaResourcePack} from '@haiyue/animation-spec';
 import {inspectEmbeddedMedia,normalizeAttachments,MEDIA_LIMITS,type MediaAttachment} from './media.ts';
-import {HYA_PARSE_OPTIONS,MAX_HYA_BYTES} from './hya-format.ts';
+import {HYA_PACK_OPTIONS,MAX_HYA_BYTES,MAX_PACK_BYTES} from './hya-format.ts';
 import {defineButtonComponents,type HYButton} from '@haiyue/ui/button';
 import {defineInputComponents,type HYInput} from '@haiyue/ui/input';
 import {defineRangeComponents,type HYRange} from '@haiyue/ui/range';
@@ -17,21 +17,27 @@ import {assertNativeAnimation} from './native-policy.ts';
 import {validateActor,type ActorImage} from './compiler/actor.ts';
 import {HyaPreview} from './preview.ts';
 import {compileInteractive,restoreInteractive,cancelCompilation} from './compile-async.ts';
-import {download,bundle} from './export.ts';
+import {download} from './export.ts';
 for(const define of [defineButtonComponents,defineInputComponents,defineRangeComponents,defineSelectComponents,defineSwitchComponents,defineCardComponents,defineFormItemComponents])define();
 const $=<T extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as T;
 const set=(id:string,value:string)=>{$(id).textContent=value;};
-const disable=(id:string,value:boolean)=>$(id).toggleAttribute('disabled',value);
+let exporting=false;
+const disable=(id:string,value:boolean)=>$(id).toggleAttribute('disabled',value||(id==='export-all'&&exporting));
 const detail=<T>(e:Event)=>(e as CustomEvent<T>).detail;
 const onInput=(input:HYInput,change:(value:string)=>void)=>{input.addEventListener('input',()=>change(input.value));input.addEventListener('value-change',()=>change(input.value));};
 const urlEffect=new URLSearchParams(location.search).get('effect');
-let effect=EFFECTS.find(e=>e.id===urlEffect)??EFFECTS[0],params:Parameters=defaults(effect),actor:ActorImage|undefined;
+const vectorCategories=new Set(EFFECTS.filter(e=>!e.sourceMatched).map(e=>e.category));
+const categories=[...CATEGORIES].sort((a,b)=>Number(vectorCategories.has(b.id))-Number(vectorCategories.has(a.id)));
+const actorCount=EFFECTS.filter(e=>e.category==='actors').length;
+const vectorCount=EFFECTS.filter(e=>!e.sourceMatched).length;
+const total=EFFECTS.length-actorCount;
+let effect=EFFECTS.find(e=>e.id===urlEffect)??EFFECTS.find(e=>e.id==='swordplay/swallow-return')??EFFECTS[0],params:Parameters=defaults(effect),actor:ActorImage|undefined;
 let category='all',query='',loopFilter='all',compiled:Compiled|null=null,revision=0,gpuReady=false,imported=false;
 let attachments:MediaAttachment[]=[],mediaSequence=0,resourcePack:HyaResourcePack|null=null;
 let importSequence=0,actorSequence=0,invalidParameters=false,loadedRevision=0;
 let importedResource:{binary:ArrayBuffer;filename:string}|null=null;
 let timer:ReturnType<typeof setTimeout>|undefined,toastTimer:ReturnType<typeof setTimeout>|undefined,lastTime=0,lastUi=0;
-const thumbnailUrls:string[]=[];
+let renderFrame=0,filterKey='';
 function toast(message:string):void{set('toast',message);$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,3500);}
 function selectOptions(id:string,options:{label:string;value:string}[],value:string):void{const el=$<HYSelect>(id);el.options=options;el.value=value;}
 selectOptions('speed',[.25,.5,1,1.5,2].map(n=>({label:`${n}×`,value:String(n)})),'1');
@@ -39,8 +45,8 @@ selectOptions('loop-filter',[{label:'全部播放方式',value:'all'},{label:'�
 selectOptions('background',[{label:'网格',value:'grid'},{label:'深色',value:'dark'},{label:'浅色',value:'light'},{label:'透明棋盘',value:'checker'}],'grid');
 selectOptions('zoom',[.75,1,1.5,2].map(n=>({label:`${n}×`,value:String(n)})),'1');
 selectOptions('preview-subject',[{label:'纯特效',value:''},...EFFECTS.filter(e=>e.category==='actors').map(e=>({label:e.name,value:e.id}))],'');
-selectOptions('category-filter',[{label:`全部分类（${EFFECTS.length}）`,value:'all'},...CATEGORIES.map(c=>({label:c.name,value:c.id}))],'all');
-set('effect-total',String(EFFECTS.length));set('migration-status',`244 项原版原生还原 · 2 项独立角色/靶子 · ${EFFECTS.filter(e=>!e.sourceMatched).length} 项原生原型 · ${PENDING_EFFECTS.length} 项待原生迁移`);set('library-description',`${EFFECTS.length} 项原生素材 · ${PENDING_EFFECTS.length} 项待原生迁移`);
+selectOptions('category-filter',[{label:`全部分类（${EFFECTS.length}）`,value:'all'},...categories.map(c=>({label:c.name,value:c.id}))],'all');
+set('effect-total',String(total));set('migration-status',`${vectorCount} 项原创矢量 · ${total-vectorCount} 项像素特效 · ${actorCount} 项独立角色 / 靶子`);set('library-description',`${total} 项特效 · ${actorCount} 项角色素材`);
 const preview=new HyaPreview($<HTMLCanvasElement>('canvas'));
 function syncSubject():void{const id=$<HYSelect>('preview-subject').value;preview.setSubject(id?compileEffect(EFFECTS.find(e=>e.id===id)!,{},id==='actors/ice-caster'?actor:undefined).binary:null);document.body.dataset.subject=id;}
 $('preview-subject').addEventListener('value-change',syncSubject);
@@ -55,22 +61,49 @@ preview.onFrame=(time,duration,playing)=>{
   $<HYRange>('timeline').value=time;set('time',`${time.toFixed(2)} / ${duration.toFixed(2)} s`);$<HYButton>('play').icon=playing?'Ⅱ':'▷';$<HYButton>('play').setAttribute('aria-label',playing?'暂停预览':'播放预览');
     if(preview.player){if(document.body.dataset.renderState!=='error'){const pending=preview.player.runtimeStats.pendingResourceCount>0;$('gpu-message').hidden=!pending;if(pending)set('gpu-message','正在准备原生动效…');}document.body.dataset.proceduralPending=String(preview.player.runtimeStats.proceduralPendingCount??0);document.body.dataset.proceduralTime=String(preview.player.runtimeStats.proceduralFrameTime??-1);document.body.dataset.previewRevision=String(loadedRevision);document.body.dataset.pendingResources=String(preview.player.runtimeStats.pendingResourceCount);document.body.dataset.subjectVisualCount=String(preview.subjectPlayer?.runtimeStats.visualCount??0);document.body.dataset.subjectPending=String(preview.subjectPlayer?.runtimeStats.pendingResourceCount??0);document.body.dataset.visualCount=String(preview.player.runtimeStats.visualCount);document.body.dataset.unsupported=String(preview.player.runtimeStats.unsupportedComponentCount);const origin=preview.originPosition();if(origin){$('origin').style.left=origin[0]+'px';$('origin').style.top=origin[1]+'px';}}
 };
-const icons:Record<string,string>={all:'▦',melee:'╱',fire:'♧',ice:'❄',actors:'♙',weather:'☂',ui:'✦',transitions:'◧',moves:'◎',explosions:'✺',water:'≋',lightning:'ϟ',scifi:'⬡',impacts:'✶',projectiles:'➝',spawn:'↟',arcane:'⌘',holy:'✚',shadow:'◉',status:'◌',nature:'❧',pickups:'◆',critters:'⋈'};
+const icons:Record<string,string>={all:'▦',swordplay:'╳',armory:'⚔',detonation:'✹',rites:'✡',guardian:'✚',petals:'✿',forge:'♨',polar:'❅',ocean:'≋',tectonic:'▲',tempest:'ϟ',cosmos:'✧',specters:'◉',barrage:'➶',machines:'⬡',scrolls:'❖',auras:'◎',relics:'◆',melee:'╱',fire:'♧',ice:'❄',actors:'♙',weather:'☂',ui:'✦',transitions:'◧',moves:'◎',explosions:'✺',water:'≋',lightning:'ϟ',scifi:'⬡',impacts:'✶',projectiles:'➝',spawn:'↟',arcane:'⌘',holy:'✚',shadow:'◉',status:'◌',nature:'❧',pickups:'◆',critters:'⋈'};
 function renderCategories():void{
-  $('categories').replaceChildren();for(const c of [{id:'all',name:'全部动效'},...CATEGORIES]){
+  $('categories').replaceChildren();for(const c of [{id:'all',name:'全部素材'},...categories]){
     const button=document.createElement('hy-button') as HYButton;button.className='category'+(category===c.id?' active':'');button.setAttribute('aria-pressed',String(category===c.id));button.dataset.category=c.id;button.innerHTML=`<span class="cat-icon">${icons[c.id]??'◇'}</span><span>${c.name}</span><span class="cat-count">${c.id==='all'?EFFECTS.length:EFFECTS.filter(e=>e.category===c.id).length}</span>`;
     button.addEventListener('click',()=>{category=c.id;$<HYSelect>('category-filter').value=category;renderCategories();renderCards();});$('categories').append(button);
   }
 }
 function renderCards():void{
-  for(const url of thumbnailUrls)URL.revokeObjectURL(url);thumbnailUrls.length=0;
-  const list=searchEffects(query,category,loopFilter);$('cards').replaceChildren();set('result-count',`${list.length} 项素材`);$('empty').hidden=list.length>0;set('empty','没有匹配的动效');if(!list.length&&PENDING_EFFECTS.some(e=>e.category===category))set('empty','该分类正在原生迁移，图集版本已停止交付');
-  for(const e of list){
-    const card=document.createElement('hy-card');card.className='effect-card'+(effect.id===e.id?' selected':'');card.setAttribute('hoverable','');card.setAttribute('role','button');card.setAttribute('aria-label',`选择${e.name}`);card.setAttribute('aria-pressed',String(effect.id===e.id));card.tabIndex=0;card.dataset.effect=e.id;
-    const url=new URL(`./assets/${e.id}.svg`,document.baseURI).href;
-    card.innerHTML=`<div slot="cover" class="card-image"><img src="${url}" alt="${e.name}关键帧" loading="lazy"><span>${e.loop?'循环':'单次'}</span></div><div class="card-description"><strong>${e.name}</strong><span>${e.english}</span><small>${e.categoryName} <i>·</i> ${e.duration.toFixed(1)}s</small></div>`;
-    const select=()=>selectEffect(e);card.addEventListener('click',select);card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();select();}});$('cards').append(card);
+  const key=JSON.stringify([query,category,loopFilter]),grid=$('cards');
+  if(key===filterKey){
+    for(const el of grid.querySelectorAll<HTMLElement>('.selected,[data-effect="'+effect.id+'"]')){
+      const active=el.dataset.effect===effect.id;
+      el.classList.toggle('selected',active);el.setAttribute('aria-pressed',String(active));
+    }
+    return;
   }
+  filterKey=key;
+  cancelAnimationFrame(renderFrame);
+  const list=searchEffects(query,category,loopFilter);$('cards').replaceChildren();set('result-count',`${list.length} 项素材`);$('empty').hidden=list.length>0;set('empty','没有匹配的动效');if(!list.length&&PENDING_EFFECTS.some(e=>e.category===category))set('empty','该分类正在原生迁移，图集版本已停止交付');
+  // A cross-section for the first screen. Library and pack order stay stable.
+  if(!query.trim()&&category==='all'){
+    const picks=['swordplay/swallow-return','cosmos/planet-cradle','scrolls/painted-dragon','tempest/lightning-strike',
+      'specters/puppet-master','guardian/blessing','ocean/sea-dragon','armory/folding-moon','forge/heartfire',
+      'melee/sword-slash','barrage/peacock-fan','machines/launch-bay','polar/polar-rift','critters/butterfly',
+      'petals/thousand-petals','auras/starlight-ward','rites/luminous-crane','relics/gem-vault','detonation/fusion-star','tectonic/desert-sunset'];
+    const rank=new Map(picks.map((id,i)=>[id,i]));
+    list.sort((a,b)=>(rank.get(a.id)??999)-(rank.get(b.id)??999));
+  }
+  let cursor=0;
+  function appendBatch(){
+    const block=document.createDocumentFragment();
+    const end=Math.min(cursor+48,list.length);
+    for(;cursor<end;cursor++){
+      const e=list[cursor];
+      const card=document.createElement('hy-card');card.className='effect-card'+(effect.id===e.id?' selected':'');card.setAttribute('hoverable','');card.setAttribute('role','button');card.setAttribute('aria-label',`选择${e.name}`);card.setAttribute('aria-pressed',String(effect.id===e.id));card.tabIndex=0;card.dataset.effect=e.id;
+      const url=new URL(`./assets/${e.id}.svg`,document.baseURI).href;
+      card.innerHTML=`<div slot="cover" class="card-image${e.sourceMatched?'':' vector'}"><img decoding="async" src="${url}" alt="${e.name}关键帧" loading="lazy"><span>${e.loop?'循环':'单次'}</span></div><div class="card-description"><strong>${e.name}</strong><span>${e.english}</span><small>${e.categoryName} <i>·</i> ${e.duration.toFixed(1)}s</small></div>`;
+      const select=()=>selectEffect(e);card.addEventListener('click',select);card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();select();}});block.append(card);
+    }
+    grid.append(block);
+    if(cursor<list.length)renderFrame=requestAnimationFrame(appendBatch);
+  }
+  appendBatch();
 }
 function readSaved(e:Effect):void{
   try{const text=localStorage.getItem(`hya-preset:${e.id}`);if(text){const p=parsePreset(JSON.parse(text));params=normalizeParameters(e,p.parameters);actor=p.actorImage?validateActor(p.actorImage):undefined;attachments=normalizeAttachments(p.attachments);}}
@@ -111,7 +144,7 @@ function commitCompiled(next:Compiled,request:number,started=performance.now()):
     set('file-size',`${(next.binary.byteLength/1024).toFixed(1)} KB`);set('generation-status',`已生成 · ${(performance.now()-started).toFixed(0)} ms`);disable('export-hya',false);disable('export-all',false);disable('save-preset',false);disable('copy-preset',false);
     $<HYRange>('timeline').max=next.document.duration;
     set('duration',`${next.document.duration.toFixed(2)} s`);
-    set('canvas-size',`${next.document.canvas.width} × ${next.document.canvas.height}`);set('representation-tag',attachments.length?'原生动效 · 附加媒体':effect.category==='actors'?'独立角色素材':effect.nativeBackend?(effect.id==='fire/flamethrower'&&Number(next.parameters.tipBlend)>0?'原生还原 · 末端优化':'原版原生还原'):'原生原型');
+    set('canvas-size',`${next.document.canvas.width} × ${next.document.canvas.height}`);set('representation-tag',attachments.length?'原生动效 · 附加媒体':effect.category==='actors'?'独立角色素材':effect.nativeBackend?(effect.id==='fire/flamethrower'&&Number(next.parameters.tipBlend)>0?'原生还原 · 末端优化':'原版原生还原'):'原创矢量特效');
     set('resource-info',(attachments.length?`${attachments.length} 项附加媒体 · HYA v3 字节池\n`:'')+(effect.nativeBackend?`实时程序化绘制 · ${effect.loop?'完整循环':'完整单次动效'}\n自包含 HYA，不含图片帧序列`:`${next.document.nodes.length} 个节点 · ${next.document.tracks?.length??0} 条轨道\n自包含 HYA，无外部图片或字体`));
     $('cues').innerHTML=next.cues.length?`<div class="section-label">招式时序</div>${next.cues.map(c=>`<span class="cue" data-type="${c.type}"><i></i>${c.label}<small>${c.time.toFixed(2)}s</small></span>`).join('')}`:'';
     document.body.dataset.resourceMode='editable';document.body.dataset.compiledEffect=effect.id;document.body.dataset.binaryBytes=String(next.binary.byteLength);document.body.dataset.parameters=JSON.stringify(next.parameters);document.body.dataset.generationRevision=String(revision);
@@ -142,17 +175,62 @@ $('reset').addEventListener('click',()=>{actorSequence++;params=defaults(effect)
 $('export-hya').addEventListener('click',()=>{if(importedResource){download(importedResource.filename,importedResource.binary,'application/vnd.haiyue.animation');toast('已原样导出导入的 HYA');return;}if(!compiled){toast('请等待当前参数生成成功');return;}download(effect.id.split('/')[1]+'.hya',compiled.binary,'application/vnd.haiyue.animation');toast('已导出当前参数的 HYA 素材');});
 $('save-preset').addEventListener('click',()=>{if(!compiled){toast('请先生成有效参数');return;}try{localStorage.setItem(`hya-preset:${effect.id}`,JSON.stringify(presetOf(compiled)));}catch{toast('浏览器无法保存预设，已提供文件下载');}download(effect.id.split('/')[1]+'.preset.json',JSON.stringify(presetOf(compiled),null,2),'application/json');toast('预设已保存，可重新导入');});
 $('copy-preset').addEventListener('click',async()=>{if(!compiled)return;try{await navigator.clipboard.writeText(JSON.stringify(presetOf(compiled),null,2));toast('已复制参数');}catch{toast('剪贴板不可用，请使用保存预设');}});
-$('export-all').addEventListener('click',()=>{if(invalidParameters){toast('当前参数无效，请先修正后导出');return;}disable('export-all',true);try{if(!compiled&&!imported)generate();if(!compiled&&!imported){toast('当前参数无效，请先修正后导出');return;}download('hya-gallery-library.zip',bundle(EFFECTS.map(e=>e.id===effect.id&&compiled?compiled:compileEffect(e))).buffer as ArrayBuffer,'application/zip');toast(`已导出 ${EFFECTS.length} 项素材与预设，包含当前已生成的修改`);}finally{disable('export-all',invalidParameters);}});
-$('export-pack').addEventListener('click',()=>{if(!compiled||invalidParameters){toast('请等待当前参数生成成功');return;}try{const entries=EFFECTS.map(e=>({id:e.id,data:(e.id===effect.id?compiled!:compileEffect(e)).binary}));download('hya-gallery-library.hyap',encodeHyaResourcePack(entries,HYA_PARSE_OPTIONS),'application/vnd.haiyue.resource-pack');toast('已导出共享资源包，包含当前素材的修改');}catch(error){toast(String(error));}});
+async function prebuiltLibrary(format:'zip'|'hyap'):Promise<ArrayBuffer|null>{
+  // A static host may return HTTP 204 or its HTML entry point for an
+  // unavailable archive. Rebuild locally instead of saving an empty file.
+  try{
+    const response=await fetch('./assets/library.'+format);
+    if(response.status!==200)return null;
+    const bytes=await response.arrayBuffer();
+    if(format==='hyap')return isHyaResourcePack(bytes)?bytes:null;
+    if(bytes.byteLength<22)return null;
+    const view=new DataView(bytes),end=bytes.byteLength-22;
+    return view.getUint32(0,true)===0x04034b50&&view.getUint32(end,true)===0x06054b50&&
+      view.getUint16(end+10,true)===EFFECTS.length*2+4?bytes:null;
+  }catch{return null}
+}
+async function exportLibrary(format:'zip'|'hyap'){
+  if(exporting||invalidParameters)return;
+  exporting=true;disable('export-all',true);disable('export-pack',true);
+  let worker:Worker|undefined;
+  try{
+    if(!compiled&&!imported)await generate();
+    if(!compiled&&!imported)throw Error('当前参数无效，请先修正后导出');
+    const current=compiled;
+    const filename='hya-gallery-library.'+format;
+    const mime=format==='zip'?'application/zip':'application/vnd.haiyue.resource-pack';
+    const edited=current&&(current.actorImage||current.attachments?.length||
+      JSON.stringify(current.parameters)!==JSON.stringify(defaults(current.effect)));
+    let bytes=edited?null:await prebuiltLibrary(format);
+    if(!bytes){
+      toast(edited?'正在打包素材，将包含当前已生成的修改':'正在本地生成素材包');
+      const job=worker=new Worker(new URL('./export-worker.js',document.baseURI),{type:'module'});
+      bytes=await new Promise<ArrayBuffer>((resolve,reject)=>{
+        job.onmessage=({data})=>data.error?reject(Error(data.error)):resolve(data.bytes);
+        job.onerror=e=>reject(Error(e.message||'打包进程启动失败'));
+        job.postMessage({current:edited?current:null,format});
+      });
+    }
+    download(filename,bytes,mime);
+    toast('已导出 '+EFFECTS.length+' 项素材');
+  }catch(error){toast(String(error))}
+  finally{
+    worker?.terminate();exporting=false;
+    disable('export-all',invalidParameters||(!imported&&!compiled));
+    disable('export-pack',false);
+  }
+}
+$('export-all').addEventListener('click',()=>void exportLibrary('zip'));
+$('export-pack').addEventListener('click',()=>void exportLibrary('hyap'));
 $('sound').addEventListener('checked-change',event=>{const enabled=detail<{checked:boolean}>(event).checked;void preview.setSound(enabled).catch(error=>{$<HYSwitch>('sound').checked=false;toast(String(error));});});
 $('import').addEventListener('click',()=>$<HTMLInputElement>('file-input').click());
 $('file-input').addEventListener('change',async()=>{const input=$<HTMLInputElement>('file-input'),file=input.files?.[0];input.value='';if(!file)return;
   clearTimeout(timer);cancelCompilation();revision++;const sequence=++importSequence;actorSequence++;
-  try{const jsonFile=/\.json$/i.test(file.name),limit=jsonFile?MEDIA_LIMITS.maxPresetBytes:MAX_HYA_BYTES;if(file.size>limit)throw new Error(jsonFile?'预设上限为 48 MiB':'HYA / HYAP 上限为 32 MiB');const bytes=await file.arrayBuffer();if(sequence!==importSequence)return;
+  try{const jsonFile=/\.json$/i.test(file.name),limit=jsonFile?MEDIA_LIMITS.maxPresetBytes:/\.hyap$/i.test(file.name)?MAX_PACK_BYTES:MAX_HYA_BYTES;if(file.size>limit)throw new Error(jsonFile?'预设上限为 48 MiB':'单个 HYA 上限为 32 MiB，共享包上限为 64 MiB');const bytes=await file.arrayBuffer();if(sequence!==importSequence)return;
     if(jsonFile){
       const preset=parsePreset(JSON.parse(new TextDecoder().decode(bytes))),e=EFFECTS.find(e=>e.id===preset.effectId);if(!e)throw new Error('预设的动效尚未加入本素材库');selectEffect(e,normalizeParameters(e,preset.parameters),preset.actorImage?validateActor(preset.actorImage):undefined,preset.attachments);toast('已载入预设');return;
     }
-    if(isHyaResourcePack(bytes)){const next=decodeHyaResourcePack(bytes,HYA_PARSE_OPTIONS);if(!next.entries.length)throw Error('共享资源包为空');await acceptHyaBytes(next.read(next.entries[0]),next.entries[0]+'.hya',sequence);resourcePack=next;selectOptions('pack-entry',next.entries.map(value=>({label:value,value})),next.entries[0]);$('pack-tools').hidden=false;toast(`已载入共享包 · ${next.entries.length} 项 · ${next.blobCount} 个共享字节块`);return;}
+    if(isHyaResourcePack(bytes)){const next=decodeHyaResourcePack(bytes,HYA_PACK_OPTIONS);if(!next.entries.length)throw Error('共享资源包为空');await acceptHyaBytes(next.read(next.entries[0]),next.entries[0]+'.hya',sequence);resourcePack=next;selectOptions('pack-entry',next.entries.map(value=>({label:value,value})),next.entries[0]);$('pack-tools').hidden=false;toast(`已载入共享包 · ${next.entries.length} 项 · ${next.blobCount} 个共享字节块`);return;}
     await acceptHyaBytes(bytes,file.name,sequence);
   }catch(error){if(sequence!==importSequence)return;toast(String(error));if(!compiled&&!imported&&!invalidParameters)generate();}
 });
@@ -202,7 +280,7 @@ $('media-input').addEventListener('change',async()=>{
 
 document.addEventListener('keydown',event=>{if(event.key==='/'&&!['INPUT','TEXTAREA'].includes((event.composedPath()[0] as HTMLElement)?.tagName)){event.preventDefault();$<HYInput>('search').focus();}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)preview.engine.stop();else if(gpuReady)preview.engine.run();});
-window.addEventListener('pagehide',()=>{clearTimeout(timer);cancelCompilation();preview.dispose();thumbnailUrls.forEach(url=>URL.revokeObjectURL(url));},{once:true});
+window.addEventListener('pagehide',()=>{clearTimeout(timer);cancelCompilation();preview.dispose();cancelAnimationFrame(renderFrame);},{once:true});
 readSaved(effect);renderCategories();renderDetails();renderCards();
 void generate();
 if(PENDING_EFFECTS.some(e=>e.id===urlEffect))toast('该动效正在原生迁移，图集版已停止交付');

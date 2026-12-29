@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "specters/toxic-cloud",
+  "parameters": {
+    "color": "#7ac531",
+    "accent": "#cfff56",
+    "power": 1,
+    "particles": 1,
+    "seed": 4699
+  }
+}

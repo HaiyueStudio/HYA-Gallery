@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "tempest/thunder-drake",
+  "parameters": {
+    "color": "#1f96fd",
+    "accent": "#ff397c",
+    "power": 1,
+    "particles": 1,
+    "seed": 55336
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "auras/recharge",
+  "parameters": {
+    "color": "#156dff",
+    "accent": "#47fff2",
+    "power": 1,
+    "particles": 1,
+    "seed": 59826
+  }
+}

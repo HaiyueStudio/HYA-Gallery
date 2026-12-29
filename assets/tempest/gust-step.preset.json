@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "tempest/gust-step",
+  "parameters": {
+    "color": "#27bafa",
+    "accent": "#68ffe2",
+    "power": 1,
+    "particles": 1,
+    "seed": 25056
+  }
+}

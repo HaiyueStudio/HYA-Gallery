@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "barrage/full-draw",
+  "parameters": {
+    "color": "#c78738",
+    "accent": "#fce399",
+    "power": 1,
+    "particles": 1,
+    "seed": 54800
+  }
+}

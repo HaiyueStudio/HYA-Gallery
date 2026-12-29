@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "tempest/ground-zero",
+  "parameters": {
+    "color": "#5472ff",
+    "accent": "#53eeff",
+    "power": 1,
+    "particles": 1,
+    "seed": 62180
+  }
+}

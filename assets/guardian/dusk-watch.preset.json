@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "guardian/dusk-watch",
+  "parameters": {
+    "color": "#45438b",
+    "accent": "#8aafff",
+    "power": 1,
+    "particles": 1,
+    "seed": 9187
+  }
+}

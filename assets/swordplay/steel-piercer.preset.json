@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "swordplay/steel-piercer",
+  "parameters": {
+    "color": "#aa5343",
+    "accent": "#7efffa",
+    "power": 1,
+    "particles": 1,
+    "seed": 11642
+  }
+}

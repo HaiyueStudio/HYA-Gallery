@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "machines/meltdown",
+  "parameters": {
+    "color": "#d92345",
+    "accent": "#ff902d",
+    "power": 1,
+    "particles": 1,
+    "seed": 31260
+  }
+}

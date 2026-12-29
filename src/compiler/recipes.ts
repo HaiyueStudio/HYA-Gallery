@@ -1,3 +1,5 @@
+import {compose} from '../vfx/compose.ts';
+import {scores} from '../vfx/catalog.ts';
 import type {Effect,Parameters} from '../catalog.ts';
 import {Builder,rgba,mix,random,ring,clamp,lerp,type XY,type RGBA} from './builder.ts';
 import {drawActor,DEFAULT_ACTOR,type ActorImage} from './actor.ts';
@@ -6,6 +8,7 @@ const WHITE:RGBA=[.95,.98,1,1];
 const fract=(n:number)=>n-Math.floor(n);
 const pulse=(t:number,a:number,b:number)=>clamp((t-a)/.08)*clamp((b-t)/.22);
 export function buildRecipe(effect:Effect,p:Parameters,actor?:ActorImage):Pick<Builder,'finish'> {
+  if(scores.has(effect.id))return compose(effect,p);
   if(effect.sourceMatched)throw new Error(effect.name+' 尚未完成原生迁移');
   const b=new Builder(effect.name,effect.duration,effect.loop),C=rgba(p.color as string),R=random(p.seed as number),D=b.duration;
   const n=(key:string)=>p[key] as number;

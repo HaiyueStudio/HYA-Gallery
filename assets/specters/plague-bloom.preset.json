@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "specters/plague-bloom",
+  "parameters": {
+    "color": "#87df46",
+    "accent": "#ac4bff",
+    "power": 1,
+    "particles": 1,
+    "seed": 55603
+  }
+}

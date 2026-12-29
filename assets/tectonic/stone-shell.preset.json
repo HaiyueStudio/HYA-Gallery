@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "tectonic/stone-shell",
+  "parameters": {
+    "color": "#657a9a",
+    "accent": "#adfff9",
+    "power": 1,
+    "particles": 1,
+    "seed": 13331
+  }
+}

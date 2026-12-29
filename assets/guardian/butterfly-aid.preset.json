@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "guardian/butterfly-aid",
+  "parameters": {
+    "color": "#a35bff",
+    "accent": "#ff99da",
+    "power": 1,
+    "particles": 1,
+    "seed": 57475
+  }
+}

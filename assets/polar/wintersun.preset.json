@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "polar/wintersun",
+  "parameters": {
+    "color": "#95bcdc",
+    "accent": "#fff2db",
+    "power": 1,
+    "particles": 1,
+    "seed": 1673
+  }
+}

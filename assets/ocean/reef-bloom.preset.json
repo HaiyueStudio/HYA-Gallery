@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "ocean/reef-bloom",
+  "parameters": {
+    "color": "#ff2e80",
+    "accent": "#b64aff",
+    "power": 1,
+    "particles": 1,
+    "seed": 8360
+  }
+}

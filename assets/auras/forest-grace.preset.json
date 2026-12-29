@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "auras/forest-grace",
+  "parameters": {
+    "color": "#6eaf4f",
+    "accent": "#f3ed73",
+    "power": 1,
+    "particles": 1,
+    "seed": 19700
+  }
+}

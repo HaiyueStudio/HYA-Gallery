@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "cosmos/planetary-shatter",
+  "parameters": {
+    "color": "#6167ff",
+    "accent": "#f295ff",
+    "power": 1,
+    "particles": 1,
+    "seed": 26047
+  }
+}

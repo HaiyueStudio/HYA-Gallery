@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "swordplay/sand-waltz",
+  "parameters": {
+    "color": "#d92345",
+    "accent": "#ff902d",
+    "power": 1,
+    "particles": 1,
+    "seed": 42959
+  }
+}

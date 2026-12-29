@@ -1,0 +1,12 @@
+{
+  "format": "hya-gallery-preset",
+  "version": 1,
+  "effectId": "scrolls/dry-brush",
+  "parameters": {
+    "color": "#455881",
+    "accent": "#f54b35",
+    "power": 1,
+    "particles": 1,
+    "seed": 35126
+  }
+}

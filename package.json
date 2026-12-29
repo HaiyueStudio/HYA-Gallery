@@ -15,7 +15,7 @@
     "pages:runtime": "node scripts/pages/runtime.mjs",
     "build:pages": "node scripts/build.mjs --pages",
     "typecheck": "node scripts/typecheck.mjs",
-    "test": "node --experimental-strip-types --test test/compiler.test.ts test/native-policy.test.ts test/weather-native.test.ts test/fire-native.test.ts test/ice-native.test.ts test/lightning-native.test.ts test/element-native.test.ts test/resources.test.ts test/portable-native.test.ts test/magic-native.test.ts test/complete-native.test.ts",
+    "test": "node --experimental-strip-types --test test/vector-library.test.ts test/compiler.test.ts test/native-policy.test.ts test/weather-native.test.ts test/fire-native.test.ts test/ice-native.test.ts test/lightning-native.test.ts test/element-native.test.ts test/resources.test.ts test/portable-native.test.ts test/magic-native.test.ts test/complete-native.test.ts",
     "test:browser": "npm run build && node --experimental-strip-types scripts/complete-browser-qa.mjs",
     "test:paths": "npm run build && node scripts/path-qa.mjs",
     "generate": "npm run build:weather && npm run build:fire && npm run build:ice && npm run build:lightning && npm run build:shadow && npm run build:explosions && npm run build:portable && npm run build:magic && npm run build:complete && node --experimental-strip-types scripts/generate.ts",

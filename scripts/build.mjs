@@ -22,7 +22,7 @@ function dependencyPlugins(){
 }
 export async function build(){
   await mkdir(new URL('../dist',import.meta.url),{recursive:true});
-  const graph=await rollup({input:{gallery:root+'src/app.ts',consumer:root+'src/consumer.ts','moon-card':root+'examples/moon-card/main.ts'},plugins:[{
+  const graph=await rollup({input:{gallery:root+'src/app.ts','export-worker':root+'src/export-worker.ts',consumer:root+'src/consumer.ts','moon-card':root+'examples/moon-card/main.ts'},plugins:[{
     name:'gallery-typescript',transform(code,id){if(!id.endsWith('.ts'))return null;return {code:ts.transpileModule(code,{compilerOptions:{target:ts.ScriptTarget.ES2023,module:ts.ModuleKind.ESNext,verbatimModuleSyntax:true}}).outputText,map:null};},
   },...dependencyPlugins()],onwarn(warning,defaultHandler){
     if(warning.code==='UNRESOLVED_IMPORT')throw Error(warning.message);
