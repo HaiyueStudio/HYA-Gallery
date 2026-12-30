@@ -22,8 +22,25 @@ export const showcase=[
     knobs:[power,slider('撕裂方向',-85,85,1,32,'°'),slider('裂口宽度',.3,1.4,.01,.92,'×'),environment,
       slider('引力强度',.2,2,.01,1,'×'),slider('碎片数量',0,82,1,53),smoke,spray]},
 ].map(entry=>({...entry,arena:true,featured:true}));
+export const winter=[
+  {id:'glacier',name:'霜脊',caption:'冰川破阵',duration:3.25,pitch:.34,at:1.19,
+    knobs:[power,slider('推进方向',-180,180,1,-16,'°'),slider('冰脊高度',.45,1.12,.01,.94,'×'),environment,
+      slider('冰簇数量',3,9,1,7),slider('推进时长',.3,1.13,.01,.73,'s'),smoke,spray]},
+  {id:'salvo',name:'寒矢',caption:'冰枪齐射',duration:3.24,pitch:.22,at:1.13,
+    knobs:[power,slider('射击方位',-180,180,1,14,'°'),slider('冰枪数量',2,7,1,5),environment,
+      slider('扇面半径',.26,.94,.01,.76),slider('飞行时长',.28,.82,.01,.54,'s'),smoke,spray]},
+  {id:'seal',name:'霰华',caption:'六芒霜印',duration:3.86,pitch:.79,at:1.57,
+    knobs:[power,slider('法印半径',.62,1.35,.01,1.12),slider('旋转速度',-2,2,.01,.46,'×'),environment,
+      slider('光柱高度',.25,1.62,.01,1.16),slider('蓄力时长',.55,1.65,.01,1.12,'s'),smoke,spray]},
+  {id:'aegis',name:'凝镜',caption:'冰盾碎裂',duration:3.58,pitch:.24,at:1.59,
+    knobs:[power,slider('受击方位',-180,180,1,32,'°'),slider('护盾半径',.54,1.12,.01,.97),environment,
+      slider('受击仰角',-28,72,1,17,'°'),slider('受击时刻',.79,1.73,.01,1.32,'s'),smoke,spray]},
+  {id:'whiteout',name:'凛风',caption:'暴雪龙卷',duration:4.12,pitch:.29,at:1.88,
+    knobs:[power,slider('风眼半径',.48,1.18,.01,.92),slider('旋转速度',-1.8,1.8,.01,1,'×'),environment,
+      slider('冰刃数量',3,12,1,8),slider('爆散时刻',2.1,2.94,.01,2.64,'s'),smoke,spray]}
+].map(entry=>({...entry,lib:'winter',arena:true,featured:true,winter:true}));
 // The optional pitch also opts the effect into the world-space camera.
-export const skills = [...showcase,
+export const skills = [...showcase,...winter,
   {id:'eruption',name:'焚星坠地',duration:5.5,pitch:.405,arena:true,lib:'vapor'},
   {id:'hoarfrost',name:'霜华千刃',duration:4.85,pitch:.50,arena:true,lib:'prism'},
   {id:'rift', name:'蚀星引力场', duration:5.8, pitch:.22},

@@ -1,6 +1,27 @@
-# HYA 技能工坊 · 五款试作
+# HYA 技能工坊 · 冰系魔法与元素战技
 
 在支持 WebGPU 的 Chrome 或 Edge 中打开 HYA Gallery 的「3D 技能工坊」。本地开发用 `npm run dev`，部署使用 HTTPS。点击顶部名称切换技能，拖动画面旋转镜头，暂停后可用方向键逐帧查看。橙色刻线标记当前动作的关键时刻。
+
+## 冰系魔法
+
+| 技能 | 文件 | 可调动作与表现 | 默认关键时刻 |
+| --- | --- | --- | --- |
+| 霜脊 | glacier.hya | 推进方向、高度、冰簇数量、推进时长 | 第一次破土在 0.340 秒，最后一次在 1.070 秒 |
+| 寒矢 | salvo.hya | 射击方位、枪数、扇面半径、飞行时长 | 1.100 秒起每隔 0.137 秒命中一次，共五次 |
+| 霰华 | seal.hya | 法印半径、旋转速度、光柱高度、蓄力时长 | 1.120 秒释放冲击波 |
+| 凝镜 | aegis.hya | 受击方位、仰角、护盾半径、受击时刻 | 1.320 秒受击，1.940 秒开始碎裂 |
+| 凛风 | whiteout.hya | 风眼半径、转速和转向、冰刃数量、爆散时刻 | 2.640 秒爆散 |
+
+每款均可调节辉光、烟雾和粒子密度。霜脊和寒矢使用地面方向角，0° 朝右，90° 朝默认镜头。凝镜的受击方位 0° 朝默认镜头，仰角 0° 在赤道。霰华和凛风可用负转速反向旋转。工坊橙色刻线指向第一次命中。多段攻击应遍历 events 中所有 impact 事件。凝镜另有 shatter 事件。
+
+冰系示例使用实时光线与局部几何求交、冰晶材质、球面裂纹、冷雾、冰屑和雪尘。以公开展示的机制为设计参考，使用本项目原创 WGSL。未导入第三方模型、贴图、代码或预制体。
+
+- [UE Niagara · Ice Spikes Attacks](https://www.fab.com/listings/e2d8fabf-95a2-4a17-88bb-5b906176558a) 展示地刺的方向和排布。
+- [Unity · Frost & Ice Stylized VFX Starter Kit](https://assetstore.unity.com/packages/vfx/particles/spells/frost-ice-stylized-vfx-starter-kit-326764) 展示飞弹、命中、范围法术与护盾。
+- [Godot Shaders · Ice Spike Shader](https://godotshaders.com/shader/ice-spike-shader-crystals-that-grow-out-of-the-mesh-and-retract/) 展示分批生长、驻留和回缩。
+- [UE · FrostFX](https://www.fab.com/listings/45792c0b-6131-4fe0-8530-52bfa3a7b0dc) 展示冻结扩散、冰屑和冷雾。
+
+## 元素战技
 
 | 技能 | 文件 | 可调动作与表现 | 默认关键时刻 |
 | --- | --- | --- | --- |
@@ -44,7 +65,7 @@ const startSeconds = 30 / 60 - cue.time;
 
 ## 开发与验证
 
-- 入口在 `main.mjs`，五款试作与参数定义见 `catalog.mjs`，导出与时间标记见 `controls.mjs`、`timing.mjs`。
+- 入口在 `main.mjs`，两组技能与参数定义见 `catalog.mjs`，导出与时间标记见 `controls.mjs`、`timing.mjs`。
 - 使用 `node examples/skill-lab/pack.mjs` 从 WGSL 刷新示例 HYA。常规和 Pages 构建都会独立打包到 dist 并验证着色器内容。
 - `npm run test:skills` 在本地 Chrome、Edge 验证视角、时间轴、地面切换、参数导出及重载后的画面。截图写入 `.artifacts/skill-lab`。
-- 先前的九个三维样片仍可从「更多 3D 样片」查看。五款试作与旧实验均单独提供，像素库的 244 个特效、两个角色和批量导出保持独立。
+- 先前的九个三维样片仍可从「更多 3D 样片」查看。两组技能与旧实验均单独提供，像素库的 244 个特效、两个角色和批量导出保持独立。

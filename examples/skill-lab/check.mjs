@@ -33,7 +33,10 @@ try {
   page.on('console',m=>{if(m.type()==='error')errors.push(m.text().slice(0,600))});
   const canvas=page.locator('canvas');
   const wait=()=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(()=>done())))));
-  for(const {id,pitch,duration,arena,knobs,at:sample} of skills){
+  const subset=process.argv.slice(3);
+  for(const name of subset)assert(skills.some(s=>s.id===name),'Unknown skill '+name);
+  for(const {id,pitch,duration,arena,knobs,at:sample,winter} of skills){
+    if(subset.length&&!subset.includes(id))continue;
     const at=sample??duration*(id==='burst' ? .165 : .344);
     await page.goto(address+'?fx='+id+'&time='+at);
     await page.waitForFunction(()=>document.body.dataset.ready||document.body.dataset.failed,null,{timeout:20000});
@@ -80,12 +83,20 @@ try {
     }
     if(knobs){
       // Exercise the edit -> binary download -> fresh HYA player path.
-      const alternative={tide:40,comet:-37,judgment:-27,bloom:1,riftcut:-43};
+      const alternative={tide:40,comet:-37,judgment:-27,bloom:1,riftcut:-43,glacier:34,salvo:38,seal:.79,aegis:-41,whiteout:.62};
       const change=async(slot,value)=>{
         const input=page.locator('#param'+slot);
         await input.fill(String(value));await input.press('Enter');
       };
       await change(1,alternative[id]);
+      if(winter){
+        assert.equal(await page.locator('nav a').count(),5);
+        assert.equal(await page.locator('#winter').getAttribute('aria-current'),'page');
+        const altTime={glacier:.69,salvo:.48,seal:1.33,aegis:1.23,whiteout:2.36};
+        await change(5,altTime[id]);
+        if(id==='glacier')await change(4,6);
+        if(id==='salvo')await change(2,4);
+      }
       if(id==='tide'){
         await change(2,155);await change(7,.48);
         await page.locator('#cue').click();
@@ -111,6 +122,13 @@ try {
         assert.equal(params[2].initial,155);
         assert.equal(impact.time,.384);
       }
+      const events=parsed.extensions[AUTHORING].events;
+      if(id==='glacier'||id==='salvo'){
+        const expected=id==='glacier'?[.34,.478,.616,.754,.892,1.03]:[1.04,1.177,1.314,1.451];
+        assert.deepEqual(events.filter(e=>e.type==='impact').map(e=>e.time),expected);
+      }
+      if(id==='aegis')assert.equal(events.find(e=>e.type==='shatter').time,1.85);
+      if(winter)assert(events.every(e=>e.time>=0&&e.time<duration));
       await page.route('**/'+id+'.hya',r=>r.fulfill({body:bytes,contentType:types['.hya']}),{times:1});
       await page.goto(address+'?fx='+id+'&time='+time);
       await page.waitForFunction(()=>document.body.dataset.ready||document.body.dataset.failed);

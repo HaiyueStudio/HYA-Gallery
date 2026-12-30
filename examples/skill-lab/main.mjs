@@ -6,7 +6,7 @@ import {navigation,configure} from './controls.mjs';
 import {skills} from './catalog.mjs';
 
 const args=new URLSearchParams(location.search);
-const skill=skills.find(item=>item.id===args.get('fx'))??skills[0];
+const skill=skills.find(item=>item.id===args.get('fx'))??skills.find(item=>item.winter);
 const {id,pitch:basePitch,arena}=skill;
 const $=q=>document.querySelector(q),canvas=$('canvas'),button=$('#play'),range=$('#time');
 navigation(skills,skill);

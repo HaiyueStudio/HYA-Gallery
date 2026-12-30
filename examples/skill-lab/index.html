@@ -19,7 +19,10 @@ header a{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px
 header a::before{content:'';width:16px;height:16px;transform:rotate(45deg);border-radius:4px;background:linear-gradient(135deg,#acffe3,#61a7cc)}
 header b{font-weight:400;color:var(--sub);border-left:1px solid #374152;padding-left:16px}
 header select{margin-left:auto;font-size:13px;color:#b6c6da}
-nav{margin:20px 0;gap:10px;display:grid;grid-template-columns:repeat(5,1fr)}
+.series{display:flex;gap:24px;margin-top:15px;font-weight:600;color:var(--sub)}
+.series a{padding:4px 2px 7px;border-bottom:2px solid transparent}
+.series a[aria-current]{border-color:#89dcff;color:#c5eeff}
+nav{margin:12px 0;gap:10px;display:grid;grid-template-columns:repeat(5,1fr)}
 nav a{display:flex;align-items:center;padding:14px 16px;background:#101620;border:1px solid #222b39;border-radius:10px;gap:14px}
 nav svg{width:34px;height:34px;flex:none;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
 nav a b{font-size:16px;letter-spacing:1px;color:#d6dfec;display:block}nav small{color:#8496ad;font-size:12px}
@@ -73,6 +76,7 @@ a[download]:hover{background:#c2fff4}
 </style>
 <main>
 <header><a href="../../index.html">HYA Gallery</a><b>技能工坊</b><select aria-label="更多三维样片" id="more"><option value="" disabled selected>更多 3D 样片</option></select></header>
+<div class="series"><a href="?fx=glacier" id="winter">冰系魔法</a><a href="?fx=tide" id="classic">元素战技</a></div>
 <nav aria-label="本期技能"></nav>
 <div class="layout">
 <div class="stage">

@@ -8,12 +8,18 @@ const icons=[
  ['#ffad76','M4 34L31 7L29 16L37 3L21 9L30 8M4 26L17 13M15 33L26 23M5 18L11 12'],
  ['#bfaaff','M24 3L9 23H19L15 37L32 15H22ZM7 8L13 12M30 29L36 32M32 5L30 9'],
  ['#ffabc9','M20 32C9 21 14 12 20 4C26 12 31 21 20 32ZM20 32Q1 34 3 15Q10 16 14 20M20 32Q39 34 37 15Q30 16 26 20M8 35Q20 39 32 35'],
- ['#f286ae','M3 34L13 19L20 18L24 12L37 5L23 22L16 23ZM8 12L11 16L5 16ZM29 29L35 24L34 32Z']
+ ['#f286ae','M3 34L13 19L20 18L24 12L37 5L23 22L16 23ZM8 12L11 16L5 16ZM29 29L35 24L34 32Z'],
+ ['#8edfff','M2 33L11 14L13 24L22 3L23 25L34 12L29 32ZM11 31L20 11M5 9L7 12M30 5L28 9'],
+ ['#74fff0','M3 36L25 14L28 7L37 3L33 12L26 15ZM4 22L17 9L19 5L24 3L21 9ZM16 36L31 21L37 17L35 23Z'],
+ ['#d9baff','M20 2V38M4 11L36 29M4 29L36 11M15 6L20 11L25 6M15 34L20 29L25 34M5 17L12 15L10 8M30 32L28 25L35 23M5 23L12 25L10 32M30 8L28 15L35 17M20 14L26 17V23L20 26L14 23V17Z'],
+ ['#a3caff','M20 3L35 9L33 25L20 37L7 25L5 9ZM20 3L14 14L21 21L17 28L20 37M7 24L21 21L35 9'],
+ ['#90f4ff','M32 12C42 0 1 4 3 11S33 17 36 11M8 17C15 23 38 20 32 17M29 22C29 27 11 25 11 22M14 28Q22 31 25 27L17 37']
 ];
 export function navigation(skills,active){
   $('#name').textContent=active.name+(active.caption?' · '+active.caption:'');
   $('.tools span').textContent=active.id==='ward'?'点击护盾触发冲击':'3D  /  拖动旋转';
   $('.layout').classList.toggle('legacy',!active.featured);
+  $(active.winter?'#winter':'#classic').setAttribute('aria-current','page');
   $('#more').onchange=e=>{location.search='?fx='+e.target.value};
   for(const [i,item] of skills.entries()){
     if(!item.featured){
@@ -22,6 +28,7 @@ export function navigation(skills,active){
       if(active===item)opt.selected=true;
       continue;
     }
+    if(Boolean(item.winter)!==Boolean(active.winter))continue;
     const link=document.createElement('a');
     link.href='?fx='+item.id;
     if(active===item)link.setAttribute('aria-current','true');
