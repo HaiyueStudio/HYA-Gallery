@@ -1,4 +1,3 @@
-import {originals} from './vfx/catalog.ts';
 import {COMPLETE_EFFECTS} from './complete-catalog.ts';
 import {MAGIC_EFFECTS} from './magic-catalog.ts';
 import {WATER_EFFECTS,TRANSITION_EFFECTS} from './portable-catalog.ts';
@@ -33,7 +32,6 @@ export const PLANNED_EFFECTS: Effect[] = [
   ...ACTOR_EFFECTS,
   ...WEATHER_EFFECTS,
   ...COMPLETE_EFFECTS,
-  ...originals,
 ];
 export const PENDING_EFFECTS=PLANNED_EFFECTS.filter(e=>e.sourceMatched&&!e.nativeBackend);
 export const EFFECTS=PLANNED_EFFECTS.filter(e=>!e.sourceMatched||e.nativeBackend);

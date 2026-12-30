@@ -111,13 +111,13 @@ try{
     for(const effect of PENDING_EFFECTS)assert.ok(!files.has(effect.id+'.hya'));
     return {entries:files.size,bytes:exported.bytes.length,sha256:sha(exported.bytes)};
   });
-  await check('search, loop filters and all categories include original vector effects',async()=>{
+  await check('search, loop filters and all pixel categories',async()=>{
     const search=page.getByRole('searchbox',{name:'搜索动效',exact:true});
     for(const [query,id]of [['buterfly','critters/butterfly'],['治愈','holy/heal'],['fire throw','moves/fireball-throw']]){await search.fill(query);await page.waitForFunction(id=>document.querySelector('hy-card')?.dataset.effect===id,id);}
     await search.fill('sowrd');await page.waitForFunction(()=>document.querySelector('hy-card')?.dataset.effect==='melee/sword-slash');await search.fill('');
     await page.locator('#loop-filter select').selectOption('loop');await page.waitForFunction(n=>document.querySelectorAll('hy-card').length===n,EFFECTS.filter(e=>e.loop).length);await page.locator('#loop-filter select').selectOption('all');
     for(const category of CATEGORIES){await page.locator(`#categories hy-button[data-category="${category.id}"]`).click();const count=EFFECTS.filter(e=>e.category===category.id).length;assert.equal(await page.locator('hy-card').count(),count);if(!count)assert.match(await page.locator('#empty').innerText(),/原生迁移/);}
-    await page.locator('#categories hy-button[data-category="all"]').click();await page.waitForFunction(n=>document.querySelectorAll('hy-card').length===n,EFFECTS.length);assert.match(await page.locator('#migration-status').innerText(),/756 项原创矢量/);
+    await page.locator('#categories hy-button[data-category="all"]').click();await page.waitForFunction(n=>document.querySelectorAll('hy-card').length===n,EFFECTS.length);assert.match(await page.locator('#migration-status').innerText(),/244 项像素特效/);
     return {active:EFFECTS.length,pending:0,categories:CATEGORIES.length};
   });
   await check('atlas HYA and unknown presets cannot replace or export the current native effect',async()=>{

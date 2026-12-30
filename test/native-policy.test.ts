@@ -46,7 +46,7 @@ test('ZIP export rejects a withdrawn document instead of silently including it',
   assert.throws(()=>bundle([{...compileEffect(EFFECTS[0]),document:parseHya(binary),binary}]),/图集版/);
 });
 
-test('Native archive contains 1002 HYA resources, editable presets and explicit migration notice',()=>{
+test('Native archive contains 246 HYA resources, editable presets and explicit migration notice',()=>{
   const bytes=bundle(EFFECTS.map(e=>compileEffect(e))),v=new DataView(bytes.buffer);let offset=0,count=0,hya=0;
   while(v.getUint32(offset,true)===0x04034b50){
     const size=v.getUint32(offset+18,true),n=v.getUint16(offset+26,true),extra=v.getUint16(offset+28,true),name=new TextDecoder().decode(bytes.subarray(offset+30,offset+30+n)),start=offset+30+n+extra,data=bytes.slice(start,start+size);

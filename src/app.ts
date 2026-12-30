@@ -26,12 +26,10 @@ const disable=(id:string,value:boolean)=>$(id).toggleAttribute('disabled',value|
 const detail=<T>(e:Event)=>(e as CustomEvent<T>).detail;
 const onInput=(input:HYInput,change:(value:string)=>void)=>{input.addEventListener('input',()=>change(input.value));input.addEventListener('value-change',()=>change(input.value));};
 const urlEffect=new URLSearchParams(location.search).get('effect');
-const vectorCategories=new Set(EFFECTS.filter(e=>!e.sourceMatched).map(e=>e.category));
-const categories=[...CATEGORIES].sort((a,b)=>Number(vectorCategories.has(b.id))-Number(vectorCategories.has(a.id)));
+const categories=CATEGORIES;
 const actorCount=EFFECTS.filter(e=>e.category==='actors').length;
-const vectorCount=EFFECTS.filter(e=>!e.sourceMatched).length;
 const total=EFFECTS.length-actorCount;
-let effect=EFFECTS.find(e=>e.id===urlEffect)??EFFECTS.find(e=>e.id==='swordplay/swallow-return')??EFFECTS[0],params:Parameters=defaults(effect),actor:ActorImage|undefined;
+let effect=EFFECTS.find(e=>e.id===urlEffect)??EFFECTS[0],params:Parameters=defaults(effect),actor:ActorImage|undefined;
 let category='all',query='',loopFilter='all',compiled:Compiled|null=null,revision=0,gpuReady=false,imported=false;
 let attachments:MediaAttachment[]=[],mediaSequence=0,resourcePack:HyaResourcePack|null=null;
 let importSequence=0,actorSequence=0,invalidParameters=false,loadedRevision=0;
@@ -46,7 +44,7 @@ selectOptions('background',[{label:'网格',value:'grid'},{label:'深色',value:
 selectOptions('zoom',[.75,1,1.5,2].map(n=>({label:`${n}×`,value:String(n)})),'1');
 selectOptions('preview-subject',[{label:'纯特效',value:''},...EFFECTS.filter(e=>e.category==='actors').map(e=>({label:e.name,value:e.id}))],'');
 selectOptions('category-filter',[{label:`全部分类（${EFFECTS.length}）`,value:'all'},...categories.map(c=>({label:c.name,value:c.id}))],'all');
-set('effect-total',String(total));set('migration-status',`${vectorCount} 项原创矢量 · ${total-vectorCount} 项像素特效 · ${actorCount} 项独立角色 / 靶子`);set('library-description',`${total} 项特效 · ${actorCount} 项角色素材`);
+set('effect-total',String(total));set('migration-status',`${total} 项像素特效 · ${actorCount} 项独立角色 / 靶子`);set('library-description',`${total} 项特效 · ${actorCount} 项角色素材`);
 const preview=new HyaPreview($<HTMLCanvasElement>('canvas'));
 function syncSubject():void{const id=$<HYSelect>('preview-subject').value;preview.setSubject(id?compileEffect(EFFECTS.find(e=>e.id===id)!,{},id==='actors/ice-caster'?actor:undefined).binary:null);document.body.dataset.subject=id;}
 $('preview-subject').addEventListener('value-change',syncSubject);
@@ -61,7 +59,7 @@ preview.onFrame=(time,duration,playing)=>{
   $<HYRange>('timeline').value=time;set('time',`${time.toFixed(2)} / ${duration.toFixed(2)} s`);$<HYButton>('play').icon=playing?'Ⅱ':'▷';$<HYButton>('play').setAttribute('aria-label',playing?'暂停预览':'播放预览');
     if(preview.player){if(document.body.dataset.renderState!=='error'){const pending=preview.player.runtimeStats.pendingResourceCount>0;$('gpu-message').hidden=!pending;if(pending)set('gpu-message','正在准备原生动效…');}document.body.dataset.proceduralPending=String(preview.player.runtimeStats.proceduralPendingCount??0);document.body.dataset.proceduralTime=String(preview.player.runtimeStats.proceduralFrameTime??-1);document.body.dataset.previewRevision=String(loadedRevision);document.body.dataset.pendingResources=String(preview.player.runtimeStats.pendingResourceCount);document.body.dataset.subjectVisualCount=String(preview.subjectPlayer?.runtimeStats.visualCount??0);document.body.dataset.subjectPending=String(preview.subjectPlayer?.runtimeStats.pendingResourceCount??0);document.body.dataset.visualCount=String(preview.player.runtimeStats.visualCount);document.body.dataset.unsupported=String(preview.player.runtimeStats.unsupportedComponentCount);const origin=preview.originPosition();if(origin){$('origin').style.left=origin[0]+'px';$('origin').style.top=origin[1]+'px';}}
 };
-const icons:Record<string,string>={all:'▦',swordplay:'╳',armory:'⚔',detonation:'✹',rites:'✡',guardian:'✚',petals:'✿',forge:'♨',polar:'❅',ocean:'≋',tectonic:'▲',tempest:'ϟ',cosmos:'✧',specters:'◉',barrage:'➶',machines:'⬡',scrolls:'❖',auras:'◎',relics:'◆',melee:'╱',fire:'♧',ice:'❄',actors:'♙',weather:'☂',ui:'✦',transitions:'◧',moves:'◎',explosions:'✺',water:'≋',lightning:'ϟ',scifi:'⬡',impacts:'✶',projectiles:'➝',spawn:'↟',arcane:'⌘',holy:'✚',shadow:'◉',status:'◌',nature:'❧',pickups:'◆',critters:'⋈'};
+const icons:Record<string,string>={all:'▦',melee:'╱',fire:'♧',ice:'❄',actors:'♙',weather:'☂',ui:'✦',transitions:'◧',moves:'◎',explosions:'✺',water:'≋',lightning:'ϟ',scifi:'⬡',impacts:'✶',projectiles:'➝',spawn:'↟',arcane:'⌘',holy:'✚',shadow:'◉',status:'◌',nature:'❧',pickups:'◆',critters:'⋈'};
 function renderCategories():void{
   $('categories').replaceChildren();for(const c of [{id:'all',name:'全部素材'},...categories]){
     const button=document.createElement('hy-button') as HYButton;button.className='category'+(category===c.id?' active':'');button.setAttribute('aria-pressed',String(category===c.id));button.dataset.category=c.id;button.innerHTML=`<span class="cat-icon">${icons[c.id]??'◇'}</span><span>${c.name}</span><span class="cat-count">${c.id==='all'?EFFECTS.length:EFFECTS.filter(e=>e.category===c.id).length}</span>`;
@@ -82,10 +80,7 @@ function renderCards():void{
   const list=searchEffects(query,category,loopFilter);$('cards').replaceChildren();set('result-count',`${list.length} 项素材`);$('empty').hidden=list.length>0;set('empty','没有匹配的动效');if(!list.length&&PENDING_EFFECTS.some(e=>e.category===category))set('empty','该分类正在原生迁移，图集版本已停止交付');
   // A cross-section for the first screen. Library and pack order stay stable.
   if(!query.trim()&&category==='all'){
-    const picks=['swordplay/swallow-return','cosmos/planet-cradle','scrolls/painted-dragon','tempest/lightning-strike',
-      'specters/puppet-master','guardian/blessing','ocean/sea-dragon','armory/folding-moon','forge/heartfire',
-      'melee/sword-slash','barrage/peacock-fan','machines/launch-bay','polar/polar-rift','critters/butterfly',
-      'petals/thousand-petals','auras/starlight-ward','rites/luminous-crane','relics/gem-vault','detonation/fusion-star','tectonic/desert-sunset'];
+    const picks=['melee/sword-slash','fire/flamethrower','critters/butterfly','moves/fireball-throw','holy/heal'];
     const rank=new Map(picks.map((id,i)=>[id,i]));
     list.sort((a,b)=>(rank.get(a.id)??999)-(rank.get(b.id)??999));
   }
@@ -144,7 +139,7 @@ function commitCompiled(next:Compiled,request:number,started=performance.now()):
     set('file-size',`${(next.binary.byteLength/1024).toFixed(1)} KB`);set('generation-status',`已生成 · ${(performance.now()-started).toFixed(0)} ms`);disable('export-hya',false);disable('export-all',false);disable('save-preset',false);disable('copy-preset',false);
     $<HYRange>('timeline').max=next.document.duration;
     set('duration',`${next.document.duration.toFixed(2)} s`);
-    set('canvas-size',`${next.document.canvas.width} × ${next.document.canvas.height}`);set('representation-tag',attachments.length?'原生动效 · 附加媒体':effect.category==='actors'?'独立角色素材':effect.nativeBackend?(effect.id==='fire/flamethrower'&&Number(next.parameters.tipBlend)>0?'原生还原 · 末端优化':'原版原生还原'):'原创矢量特效');
+    set('canvas-size',`${next.document.canvas.width} × ${next.document.canvas.height}`);set('representation-tag',attachments.length?'原生动效 · 附加媒体':effect.category==='actors'?'独立角色素材':effect.nativeBackend?(effect.id==='fire/flamethrower'&&Number(next.parameters.tipBlend)>0?'原生还原 · 末端优化':'原版原生还原'):'矢量特效');
     set('resource-info',(attachments.length?`${attachments.length} 项附加媒体 · HYA v3 字节池\n`:'')+(effect.nativeBackend?`实时程序化绘制 · ${effect.loop?'完整循环':'完整单次动效'}\n自包含 HYA，不含图片帧序列`:`${next.document.nodes.length} 个节点 · ${next.document.tracks?.length??0} 条轨道\n自包含 HYA，无外部图片或字体`));
     $('cues').innerHTML=next.cues.length?`<div class="section-label">招式时序</div>${next.cues.map(c=>`<span class="cue" data-type="${c.type}"><i></i>${c.label}<small>${c.time.toFixed(2)}s</small></span>`).join('')}`:'';
     document.body.dataset.resourceMode='editable';document.body.dataset.compiledEffect=effect.id;document.body.dataset.binaryBytes=String(next.binary.byteLength);document.body.dataset.parameters=JSON.stringify(next.parameters);document.body.dataset.generationRevision=String(revision);
